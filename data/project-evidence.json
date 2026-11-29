@@ -3689,6 +3689,20 @@
       "readmeUrl": "https://github.com/jamesenh/mp-news-studio/blob/7cf61d00f5bb3dcfb438448d431d0a365df82ccc/README.md",
       "readmeSha256": "7596b43aa0c04e16c37a11b99b3499c61d91f5ddd5cd296bc3831f49afb33576",
       "files": []
+    },
+    {
+      "repository": "cpheinrich/dot-message",
+      "repositoryId": 1476201237,
+      "description": "Simple utility that lets your OpenAI Dot send text messages on your behalf",
+      "url": "https://github.com/cpheinrich/dot-message",
+      "stars": 0,
+      "updatedAt": "2026-11-29T02:56:57Z",
+      "license": "NOASSERTION",
+      "commit": "39594d01215e9337fe2c06538baa93e3269934ef",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/cpheinrich/dot-message/blob/39594d01215e9337fe2c06538baa93e3269934ef/README.md",
+      "readmeSha256": "4a035751e5f01e3ed69152efe6d492d73b111e6618f157d2f7a2a409936543ef",
+      "files": []
     }
   ]
 }

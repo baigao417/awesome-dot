@@ -1721,3 +1721,10 @@
 - README: https://github.com/jamesenh/mp-news-studio/blob/7cf61d00f5bb3dcfb438448d431d0a365df82ccc/README.md
 - Inspected paths: README only; no code review
 - Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## cpheinrich/dot-message
+
+- Commit: `39594d01215e9337fe2c06538baa93e3269934ef`
+- README: https://github.com/cpheinrich/dot-message/blob/39594d01215e9337fe2c06538baa93e3269934ef/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.

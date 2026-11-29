@@ -1,6 +1,6 @@
 # Awesome Dot 收录清单
 
-更新日期：2026-11-28。共 267 条。
+更新日期：2026-11-29。共 268 条。
 
 | 名称 | 类型 | Dot 的具体角色 | 出处 |
 | --- | --- | --- | --- |
@@ -271,3 +271,4 @@
 | ai-harness-usage-reports | community_project | I built the same app (Maybe) with three agent harnesses: Grok Bot, Claude Duet and ChatGPT Dot. | [来源](https://github.com/rodrigorivera-telos/ai-harness-usage-reports) |
 | django-glass | community_project | Django is an Android client for Meta smart glasses with conversational AI, cloud speech, a separate OpenAI Dots call mode and selectable spoken notifications. | [来源](https://github.com/marouane53/django-glass) |
 | mp-news-studio | building_block | Agent 自主搜索与新闻回传：Hermes、ChatGPT Dot 等 Agent 每轮读取圈子的共享采集指南，自行选择网页搜索、浏览器、RSS / Atom 或新闻 API。提交新闻时可附上采集观测，验证过的方式会自动进入指南，供下一轮 Agent 复用。 | [来源](https://github.com/jamesenh/mp-news-studio) |
+| dot-message | community_project | Simple utility that lets your OpenAI Dot send text messages on your behalf | [来源](https://github.com/cpheinrich/dot-message) |
