@@ -3703,6 +3703,20 @@
       "readmeUrl": "https://github.com/cpheinrich/dot-message/blob/39594d01215e9337fe2c06538baa93e3269934ef/README.md",
       "readmeSha256": "4a035751e5f01e3ed69152efe6d492d73b111e6618f157d2f7a2a409936543ef",
       "files": []
+    },
+    {
+      "repository": "HangYu04/shanghaitech-mail-digest",
+      "repositoryId": 1476853290,
+      "description": "上科大校邮每日简报 Skill，跟踪课程作业、截止时间和重要通知。",
+      "url": "https://github.com/HangYu04/shanghaitech-mail-digest",
+      "stars": 1,
+      "updatedAt": "2026-11-29T17:20:42Z",
+      "license": "MIT",
+      "commit": "b32db025bc871dc53a97159d02d1f6afe4097272",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/HangYu04/shanghaitech-mail-digest/blob/b32db025bc871dc53a97159d02d1f6afe4097272/README.md",
+      "readmeSha256": "ded15e35614758076c12914151c6cba2cd340d628a8124cae81cfe473c5cd962",
+      "files": []
     }
   ]
 }

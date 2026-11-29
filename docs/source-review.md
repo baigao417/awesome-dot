@@ -1728,3 +1728,10 @@
 - README: https://github.com/cpheinrich/dot-message/blob/39594d01215e9337fe2c06538baa93e3269934ef/README.md
 - Inspected paths: README only; no code review
 - Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## HangYu04/shanghaitech-mail-digest
+
+- Commit: `b32db025bc871dc53a97159d02d1f6afe4097272`
+- README: https://github.com/HangYu04/shanghaitech-mail-digest/blob/b32db025bc871dc53a97159d02d1f6afe4097272/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
