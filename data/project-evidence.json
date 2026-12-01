@@ -3717,6 +3717,20 @@
       "readmeUrl": "https://github.com/HangYu04/shanghaitech-mail-digest/blob/b32db025bc871dc53a97159d02d1f6afe4097272/README.md",
       "readmeSha256": "ded15e35614758076c12914151c6cba2cd340d628a8124cae81cfe473c5cd962",
       "files": []
+    },
+    {
+      "repository": "laikrodiz/telegram_dots",
+      "repositoryId": 1478545631,
+      "description": "Telegram connector for OpenAI dot",
+      "url": "https://github.com/laikrodiz/telegram_dots",
+      "stars": 0,
+      "updatedAt": "2026-12-01T01:06:29Z",
+      "license": "NOASSERTION",
+      "commit": "eed015ed4ea0909169a47063c023dda0f3178f21",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/laikrodiz/telegram_dots/blob/eed015ed4ea0909169a47063c023dda0f3178f21/README.md",
+      "readmeSha256": "2fdd21462fe4c44c70361e38facc54e949edc16df5fb38190fb88c8da4fa276a",
+      "files": []
     }
   ]
 }
