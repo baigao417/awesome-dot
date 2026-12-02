@@ -1,6 +1,6 @@
 # Awesome Dot 收录清单
 
-更新日期：2026-12-01。共 270 条。
+更新日期：2026-12-02。共 273 条。
 
 | 名称 | 类型 | Dot 的具体角色 | 出处 |
 | --- | --- | --- | --- |
@@ -274,3 +274,6 @@
 | dot-message | community_project | Simple utility that lets your OpenAI Dot send text messages on your behalf | [来源](https://github.com/cpheinrich/dot-message) |
 | shanghaitech-mail-digest | community_project | 用自己的 ChatGPT Dot，只读整理上科大 Coremail 收件箱里的作业截止、项目变更、考试和重要教务通知。复制下方提示词即可开始，每位同学在自己的 Dot 私聊里完成登录和试查。 | [来源](https://github.com/HangYu04/shanghaitech-mail-digest) |
 | telegram_dots | community_project | You need a VPS, a ChatGPT Dot with MCP Events and private Sites, and a dedicated Telegram bot from BotFather. | [来源](https://github.com/laikrodiz/telegram_dots) |
+| aigit | community_project | Orca sessions, Claude Code (app and terminal), Codex, Antigravity, Gemini CLI, Cursor, Kimi Code, Pickle, Meta Muse, Aside and ChatGPT Dots. | [来源](https://github.com/beyondworks/aigit) |
+| kwant | alternative | Grok Bot, Claude Duet and OpenAI Dots, but yours: self-hosted, on accounts you already pay for. | [来源](https://github.com/alexsergivan/kwant) |
+| ensemble | building_block | namespace club in protocol and code) brings your scattered personal AI accounts — Gemini Tasks, Claude Duet, Grok Bot, ChatGPT Dots, Muse, Cue (Manus), Groq, and muse2api — into a single, stateful conversational interface. | [来源](https://github.com/nwverse/ensemble) |

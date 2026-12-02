@@ -1396,6 +1396,24 @@
       "file": "laikrodiz.png",
       "source": "https://avatars.githubusercontent.com/u/1918420?s=96",
       "sha256": "1e240cca2f3b4478ddc2df2e226cf4541e29df344a89adb68a720f5c70ce4497"
+    },
+    {
+      "owner": "beyondworks",
+      "file": "beyondworks.jpg",
+      "source": "https://avatars.githubusercontent.com/u/184477031?s=96",
+      "sha256": "b96694bee85d0d4c4cfc9d89e199dc4315d88d58b7e5e771526eb2ec80fb1fe5"
+    },
+    {
+      "owner": "alexsergivan",
+      "file": "alexsergivan.jpg",
+      "source": "https://avatars.githubusercontent.com/u/7488348?s=96",
+      "sha256": "f46cbba8163fd9da37e088ba5201c4967942260428a75d823e334d96607a3d6c"
+    },
+    {
+      "owner": "nwverse",
+      "file": "nwverse.jpg",
+      "source": "https://avatars.githubusercontent.com/u/351336523?s=96",
+      "sha256": "12ce1cf46e1f4a1337c51b0de994cc9ac7c20f011f2b8f8b9f28e5ef32076ef4"
     }
   ]
 }

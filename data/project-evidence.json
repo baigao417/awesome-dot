@@ -3731,6 +3731,48 @@
       "readmeUrl": "https://github.com/laikrodiz/telegram_dots/blob/eed015ed4ea0909169a47063c023dda0f3178f21/README.md",
       "readmeSha256": "2fdd21462fe4c44c70361e38facc54e949edc16df5fb38190fb88c8da4fa276a",
       "files": []
+    },
+    {
+      "repository": "beyondworks/aigit",
+      "repositoryId": 1479490141,
+      "description": "All your agents, one room. A local group chat for Claude Code, Codex, Orca, Pickle, Muse, Aside and ChatGPT Dots.",
+      "url": "https://github.com/beyondworks/aigit",
+      "stars": 17,
+      "updatedAt": "2026-12-02T09:46:45Z",
+      "license": "MIT",
+      "commit": "7da558b8d64995444981fd154e06a59e8564e6f1",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/beyondworks/aigit/blob/7da558b8d64995444981fd154e06a59e8564e6f1/README.md",
+      "readmeSha256": "4a768a3f6626de9ea6f2b690504bcaddbe79d2379178315d135b30bcfda9076a",
+      "files": []
+    },
+    {
+      "repository": "alexsergivan/kwant",
+      "repositoryId": 1430140009,
+      "description": "Your own team of AI bots in one self-hosted binary: spaces, every account you have, handoffs, approvals and routines. Open-source, self-hosted alternative to Grok Bot, Claude Duet and OpenAI dots. Rust + React.",
+      "url": "https://github.com/alexsergivan/kwant",
+      "stars": 699,
+      "updatedAt": "2026-12-02T10:35:21Z",
+      "license": "AGPL-3.0",
+      "commit": "fe817855c15004464e0682fe7649147a01b73f4b",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/alexsergivan/kwant/blob/fe817855c15004464e0682fe7649147a01b73f4b/README.md",
+      "readmeSha256": "d2311274af28bfc2edb2235ad68b3c73b2218b61cd085138c775f063d8db2d62",
+      "files": []
+    },
+    {
+      "repository": "nwverse/ensemble",
+      "repositoryId": 1458095942,
+      "description": "Personal agents in one place: a Persona extension and a standalone server",
+      "url": "https://github.com/nwverse/ensemble",
+      "stars": 0,
+      "updatedAt": "2026-12-02T07:23:58Z",
+      "license": "NOASSERTION",
+      "commit": "2bcb65b334695a0617c1a3f85bf45df4a5a79ba8",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/nwverse/ensemble/blob/2bcb65b334695a0617c1a3f85bf45df4a5a79ba8/README.md",
+      "readmeSha256": "85c1fe7fbc66df8bbe339ba83fe88c96ea963206c3ce3a6f6b3e6384e7c75d1d",
+      "files": []
     }
   ]
 }

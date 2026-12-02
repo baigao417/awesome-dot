@@ -1742,3 +1742,24 @@
 - README: https://github.com/laikrodiz/telegram_dots/blob/eed015ed4ea0909169a47063c023dda0f3178f21/README.md
 - Inspected paths: README only; no code review
 - Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## beyondworks/aigit
+
+- Commit: `7da558b8d64995444981fd154e06a59e8564e6f1`
+- README: https://github.com/beyondworks/aigit/blob/7da558b8d64995444981fd154e06a59e8564e6f1/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## alexsergivan/kwant
+
+- Commit: `fe817855c15004464e0682fe7649147a01b73f4b`
+- README: https://github.com/alexsergivan/kwant/blob/fe817855c15004464e0682fe7649147a01b73f4b/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## nwverse/ensemble
+
+- Commit: `2bcb65b334695a0617c1a3f85bf45df4a5a79ba8`
+- README: https://github.com/nwverse/ensemble/blob/2bcb65b334695a0617c1a3f85bf45df4a5a79ba8/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
