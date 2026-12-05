@@ -5932,6 +5932,11 @@
       "pushedAt": "2026-12-03T12:52:05Z",
       "reason": "no_dot_signal",
       "at": "2026-12-05"
+    },
+    "OpenAI-Dots/OpenAI-Dots": {
+      "blocked": true,
+      "reason": "误收：第三方 Windows 压缩包被描述为官方下载，来源已不可访问，未验证为官方分发。",
+      "at": "2026-12-05"
     }
   },
   "reported": {
