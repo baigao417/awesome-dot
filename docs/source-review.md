@@ -245,13 +245,6 @@
 - Inspected paths: README only; no code review
 - Scope: bounded excerpts only; not installed, executed or security-audited.
 
-## OpenAI-Dots/OpenAI-Dots
-
-- Commit: `0a81edcba454e9af5864982fc0f64c5e71a5c75f`
-- README: https://github.com/OpenAI-Dots/OpenAI-Dots/blob/0a81edcba454e9af5864982fc0f64c5e71a5c75f/README.md
-- Inspected paths: README only; no code review
-- Scope: bounded excerpts only; not installed, executed or security-audited.
-
 ## esper256/pantry-wizard-dots-connector
 
 - Commit: `0774963711ac8718f19460c320f78aeade255dc2`
