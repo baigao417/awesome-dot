@@ -3857,6 +3857,62 @@
       "readmeUrl": "https://github.com/ARDev1161/dot_voice_launcher/blob/fdf89cd223a31b47e66342174c5e593ded7aafa2/README.md",
       "readmeSha256": "1db60d9be09a31fd8a7e681c24ed36f7619433fbaf21794add64481b47aaa204",
       "files": []
+    },
+    {
+      "repository": "Yu-yu0202/Dotcordia",
+      "repositoryId": 1484605329,
+      "description": "A Discord connector for ChatGPT Dot using MCP Events.",
+      "url": "https://github.com/Yu-yu0202/Dotcordia",
+      "stars": 0,
+      "updatedAt": "2026-12-05T16:17:14Z",
+      "license": "NOASSERTION",
+      "commit": "03e2dc3b2c10e3be7fd1658e4a3ed69e715c9fcd",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/Yu-yu0202/Dotcordia/blob/03e2dc3b2c10e3be7fd1658e4a3ed69e715c9fcd/README.md",
+      "readmeSha256": "fec4b4c1650ff94fb21d0254ca04d7062b167dccd3d10bec8f347f05ad612e2f",
+      "files": []
+    },
+    {
+      "repository": "poisdahl/meal-concierge",
+      "repositoryId": 1352286044,
+      "description": "Weekly meal planning and grocery ordering for agents, with Oda, Mathem and MENY support",
+      "url": "https://github.com/poisdahl/meal-concierge",
+      "stars": 5,
+      "updatedAt": "2026-12-05T20:31:15Z",
+      "license": "MIT",
+      "commit": "e3f7f5cdcd30442305651da3556a6e05d33b8800",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/poisdahl/meal-concierge/blob/e3f7f5cdcd30442305651da3556a6e05d33b8800/README.md",
+      "readmeSha256": "cd7afb318c22cbfa6811e8c04535583ce8dad1b70ce7af63f7303d36624359e5",
+      "files": []
+    },
+    {
+      "repository": "jfairfaxball-348/Earth-Moon-problem",
+      "repositoryId": 1415870164,
+      "description": null,
+      "url": "https://github.com/jfairfaxball-348/Earth-Moon-problem",
+      "stars": 0,
+      "updatedAt": "2026-12-05T20:28:25Z",
+      "license": "NOASSERTION",
+      "commit": "f15d54dfcbac0543983003f905cb1d8cbd25734c",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/jfairfaxball-348/Earth-Moon-problem/blob/f15d54dfcbac0543983003f905cb1d8cbd25734c/README.md",
+      "readmeSha256": "9334a33e1ae34f67bf31487621ef6a8aec0cda8c7bf3fa8bef76d222adb79788",
+      "files": []
+    },
+    {
+      "repository": "Virlez/dot-to-discord",
+      "repositoryId": 1484666416,
+      "description": "Connect your dot to discord with you custom bot",
+      "url": "https://github.com/Virlez/dot-to-discord",
+      "stars": 0,
+      "updatedAt": "2026-12-05T15:07:08Z",
+      "license": "MIT",
+      "commit": "12d0ff096bb47345ed1d40ba9d831b3e86a7881d",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/Virlez/dot-to-discord/blob/12d0ff096bb47345ed1d40ba9d831b3e86a7881d/README.md",
+      "readmeSha256": "3c7e6a3fdaf0ded3164b9bfbc880386fd01bfce28eb2e1e1990727f48fe840b3",
+      "files": []
     }
   ]
 }

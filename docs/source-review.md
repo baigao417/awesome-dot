@@ -1805,3 +1805,31 @@
 - README: https://github.com/ARDev1161/dot_voice_launcher/blob/fdf89cd223a31b47e66342174c5e593ded7aafa2/README.md
 - Inspected paths: README only; no code review
 - Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## Yu-yu0202/Dotcordia
+
+- Commit: `03e2dc3b2c10e3be7fd1658e4a3ed69e715c9fcd`
+- README: https://github.com/Yu-yu0202/Dotcordia/blob/03e2dc3b2c10e3be7fd1658e4a3ed69e715c9fcd/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## poisdahl/meal-concierge
+
+- Commit: `e3f7f5cdcd30442305651da3556a6e05d33b8800`
+- README: https://github.com/poisdahl/meal-concierge/blob/e3f7f5cdcd30442305651da3556a6e05d33b8800/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## jfairfaxball-348/Earth-Moon-problem
+
+- Commit: `f15d54dfcbac0543983003f905cb1d8cbd25734c`
+- README: https://github.com/jfairfaxball-348/Earth-Moon-problem/blob/f15d54dfcbac0543983003f905cb1d8cbd25734c/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## Virlez/dot-to-discord
+
+- Commit: `12d0ff096bb47345ed1d40ba9d831b3e86a7881d`
+- README: https://github.com/Virlez/dot-to-discord/blob/12d0ff096bb47345ed1d40ba9d831b3e86a7881d/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.

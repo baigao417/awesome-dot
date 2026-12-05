@@ -1,6 +1,6 @@
 # Awesome Dot 收录清单
 
-更新日期：2026-12-05。共 279 条。
+更新日期：2026-12-05。共 283 条。
 
 | 名称 | 类型 | Dot 的具体角色 | 出处 |
 | --- | --- | --- | --- |
@@ -283,3 +283,7 @@
 | pile-in | community_project | Personal connectors for ChatGPT Dots, Muse, Grok Bot, and Cue run in your own Mac workspace. | [来源](https://github.com/getyak/pile-in) |
 | Aexus-Bot | community_project | 原生协议直连 Grok Bots（单聊与多人群组）与 OpenAI Dot：无需切出应用，支持软件内点击 + New Group 实时建群同步官方，1:1 还原官方 25 种形状 × 11 种配色动态形象、2/3/4 人重叠挖空群头像与 Dot 原生动画形象，并支持长篇研报整理与站外参考链接直达。 | [来源](https://github.com/Daijunfan/Aexus-Bot) |
 | dot_voice_launcher | community_project | Experimental Linux + Firefox add-on for an existing ChatGPT Dot conversation. | [来源](https://github.com/ARDev1161/dot_voice_launcher) |
+| Dotcordia | building_block | A Discord connector for ChatGPT Dot using MCP Events. | [来源](https://github.com/Yu-yu0202/Dotcordia) |
+| meal-concierge | community_project | ChatGPT Dots can run meal planning and shopping lists on their own cloud computer through the foreground runner. | [来源](https://github.com/poisdahl/meal-concierge) |
+| Earth-Moon-problem | community_project | urrent research model (5 December 2026): this repository is a shared mathematical research workspace for two autonomous ChatGPT Dots, operating from two separate ChatGPT accounts. | [来源](https://github.com/jfairfaxball-348/Earth-Moon-problem) |
+| dot-to-discord | community_project | A small, self-hosted bridge between Discord and your own ChatGPT Dot. | [来源](https://github.com/Virlez/dot-to-discord) |
