@@ -1756,3 +1756,45 @@
 - README: https://github.com/nwverse/ensemble/blob/2bcb65b334695a0617c1a3f85bf45df4a5a79ba8/README.md
 - Inspected paths: README only; no code review
 - Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## derquoos/chatgpt-dot-wegweiser
+
+- Commit: `539ba38a47e00481aa838098682b0974fae2e383`
+- README: https://github.com/derquoos/chatgpt-dot-wegweiser/blob/539ba38a47e00481aa838098682b0974fae2e383/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## openai-dots-free/openai-dots-free
+
+- Commit: `d1fb189ce278621cfb84ac9eed3c09018b618d6d`
+- README: https://github.com/openai-dots-free/openai-dots-free/blob/d1fb189ce278621cfb84ac9eed3c09018b618d6d/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## xgirls-dev/awesome-dots
+
+- Commit: `0d0b86e6fbb00a585fd5a6ad5a4025641168c4a4`
+- README: https://github.com/xgirls-dev/awesome-dots/blob/0d0b86e6fbb00a585fd5a6ad5a4025641168c4a4/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## getyak/pile-in
+
+- Commit: `4008e8108a985963bc1822ea717d757b4fb94c06`
+- README: https://github.com/getyak/pile-in/blob/4008e8108a985963bc1822ea717d757b4fb94c06/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## Daijunfan/Aexus-Bot
+
+- Commit: `db19c1fea54a9c3c943528e7e2f1ed17f8868ccd`
+- README: https://github.com/Daijunfan/Aexus-Bot/blob/db19c1fea54a9c3c943528e7e2f1ed17f8868ccd/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## ARDev1161/dot_voice_launcher
+
+- Commit: `fdf89cd223a31b47e66342174c5e593ded7aafa2`
+- README: https://github.com/ARDev1161/dot_voice_launcher/blob/fdf89cd223a31b47e66342174c5e593ded7aafa2/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.

@@ -1,6 +1,6 @@
 # Awesome Dot 收录清单
 
-更新日期：2026-12-02。共 272 条。
+更新日期：2026-12-05。共 278 条。
 
 | 名称 | 类型 | Dot 的具体角色 | 出处 |
 | --- | --- | --- | --- |
@@ -276,3 +276,9 @@
 | aigit | community_project | Orca sessions, Claude Code (app and terminal), Codex, Antigravity, Gemini CLI, Cursor, Kimi Code, Pickle, Meta Muse, Aside and ChatGPT Dots. | [来源](https://github.com/beyondworks/aigit) |
 | kwant | alternative | Grok Bot, Claude Duet and OpenAI Dots, but yours: self-hosted, on accounts you already pay for. | [来源](https://github.com/alexsergivan/kwant) |
 | ensemble | building_block | namespace club in protocol and code) brings your scattered personal AI accounts — Gemini Tasks, Claude Duet, Grok Bot, ChatGPT Dots, Muse, Cue (Manus), Groq, and muse2api — into a single, stateful conversational interface. | [来源](https://github.com/nwverse/ensemble) |
+| chatgpt-dot-wegweiser | community_project | Aus diesem Wegweiser soll ein großes, gemeinsames Wissensarchiv für ChatGPT Dot werden. | [来源](https://github.com/derquoos/chatgpt-dot-wegweiser) |
+| openai-dots-free | community_project | Background task manifest and connector scheduler for OpenAI Dots—the always-on personal agent architecture powered by GPT-6 Astra and GPT-6.2 Sol, giving each Dot its own cloud container, browser instance, time budget, and 4,000+ app integ… | [来源](https://github.com/openai-dots-free/openai-dots-free) |
+| awesome-dots | community_project | A community showcase of projects built with ChatGPT Dots and workflows people actually use. | [来源](https://github.com/xgirls-dev/awesome-dots) |
+| pile-in | community_project | Personal connectors for ChatGPT Dots, Muse, Grok Bot, and Cue run in your own Mac workspace. | [来源](https://github.com/getyak/pile-in) |
+| Aexus-Bot | community_project | 原生协议直连 Grok Bots（单聊与多人群组）与 OpenAI Dot：无需切出应用，支持软件内点击 + New Group 实时建群同步官方，1:1 还原官方 25 种形状 × 11 种配色动态形象、2/3/4 人重叠挖空群头像与 Dot 原生动画形象，并支持长篇研报整理与站外参考链接直达。 | [来源](https://github.com/Daijunfan/Aexus-Bot) |
+| dot_voice_launcher | community_project | Experimental Linux + Firefox add-on for an existing ChatGPT Dot conversation. | [来源](https://github.com/ARDev1161/dot_voice_launcher) |
