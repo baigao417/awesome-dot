@@ -737,20 +737,6 @@
       "files": []
     },
     {
-      "repository": "OpenAI-Dots/OpenAI-Dots",
-      "repositoryId": 1398398244,
-      "description": "OpenAI Dots is the always-on agent: openai dots, gpt dots, chatgpt dots, 4000 apps, cloud computer. DevDay Sep 29 2026. Pro plan. Windows 10/11 zip, extract and run. Official free download. Download:🡇",
-      "url": "https://github.com/OpenAI-Dots/OpenAI-Dots",
-      "stars": 1,
-      "updatedAt": "2026-09-30T15:48:54Z",
-      "license": "MIT",
-      "commit": "0a81edcba454e9af5864982fc0f64c5e71a5c75f",
-      "readmePath": "README.md",
-      "readmeUrl": "https://github.com/OpenAI-Dots/OpenAI-Dots/blob/0a81edcba454e9af5864982fc0f64c5e71a5c75f/README.md",
-      "readmeSha256": "89ff83dd68a5f8e2fb57cc3af244d4ed87b4ced4d81a1dda351934dd79f7b73e",
-      "files": []
-    },
-    {
       "repository": "esper256/pantry-wizard-dots-connector",
       "repositoryId": 1398458783,
       "description": "A template project meant to be forked into your local github in order to hold the environment variables required for ChatGPT dots",
