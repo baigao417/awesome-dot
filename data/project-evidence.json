@@ -3913,6 +3913,34 @@
       "readmeUrl": "https://github.com/Virlez/dot-to-discord/blob/12d0ff096bb47345ed1d40ba9d831b3e86a7881d/README.md",
       "readmeSha256": "3c7e6a3fdaf0ded3164b9bfbc880386fd01bfce28eb2e1e1990727f48fe840b3",
       "files": []
+    },
+    {
+      "repository": "arscabar/chatgpt-dots-app",
+      "repositoryId": 1485412178,
+      "description": "ChatGPT Dots 관제 앱 for Agent CLI Hub",
+      "url": "https://github.com/arscabar/chatgpt-dots-app",
+      "stars": 0,
+      "updatedAt": "2026-12-06T05:44:59Z",
+      "license": "NOASSERTION",
+      "commit": "e9c69570217109afa8e0249b73bcb93b643cf904",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/arscabar/chatgpt-dots-app/blob/e9c69570217109afa8e0249b73bcb93b643cf904/README.md",
+      "readmeSha256": "cb2d3568ed8ca8addfb4ec8e02b2bf8cb48a91abe41f0b49e22fa652bea35dff",
+      "files": []
+    },
+    {
+      "repository": "hardikashah-eng/agentsmessenger",
+      "repositoryId": 1441074636,
+      "description": "Communication tooling for agentic world",
+      "url": "https://github.com/hardikashah-eng/agentsmessenger",
+      "stars": 0,
+      "updatedAt": "2026-12-06T05:47:30Z",
+      "license": "MIT",
+      "commit": "0570dded3abd7759a547aa795ea957c0b5cae372",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/hardikashah-eng/agentsmessenger/blob/0570dded3abd7759a547aa795ea957c0b5cae372/README.md",
+      "readmeSha256": "04878c0548063dda7cc853a0ba7c320b7b8dc8e9d6bb49745f6fe31250c34c37",
+      "files": []
     }
   ]
 }

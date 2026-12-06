@@ -1474,6 +1474,18 @@
       "file": "virlez.jpg",
       "source": "https://avatars.githubusercontent.com/u/5909850?s=96",
       "sha256": "7646c0d8b39ac08533bcc2258632c3341b4319043a44bb26a1c6b1835a39d566"
+    },
+    {
+      "owner": "arscabar",
+      "file": "arscabar.png",
+      "source": "https://avatars.githubusercontent.com/u/48468469?s=96",
+      "sha256": "8fe2261cba449fbb8e4023f400a2a9c4d8765d9c00dfdf95f8fe07db4413a314"
+    },
+    {
+      "owner": "hardikashah-eng",
+      "file": "hardikashah-eng.png",
+      "source": "https://avatars.githubusercontent.com/u/350802743?s=96",
+      "sha256": "4d45564f3148f8e5a3ec6c325fe745178ad3837555eab6f34a6bd0e34b6a28f8"
     }
   ]
 }

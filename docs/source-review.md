@@ -1833,3 +1833,17 @@
 - README: https://github.com/Virlez/dot-to-discord/blob/12d0ff096bb47345ed1d40ba9d831b3e86a7881d/README.md
 - Inspected paths: README only; no code review
 - Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## arscabar/chatgpt-dots-app
+
+- Commit: `e9c69570217109afa8e0249b73bcb93b643cf904`
+- README: https://github.com/arscabar/chatgpt-dots-app/blob/e9c69570217109afa8e0249b73bcb93b643cf904/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## hardikashah-eng/agentsmessenger
+
+- Commit: `0570dded3abd7759a547aa795ea957c0b5cae372`
+- README: https://github.com/hardikashah-eng/agentsmessenger/blob/0570dded3abd7759a547aa795ea957c0b5cae372/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.

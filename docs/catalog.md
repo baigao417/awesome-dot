@@ -1,6 +1,6 @@
 # Awesome Dot 收录清单
 
-更新日期：2026-12-05。共 283 条。
+更新日期：2026-12-06。共 285 条。
 
 | 名称 | 类型 | Dot 的具体角色 | 出处 |
 | --- | --- | --- | --- |
@@ -287,3 +287,5 @@
 | meal-concierge | community_project | ChatGPT Dots can run meal planning and shopping lists on their own cloud computer through the foreground runner. | [来源](https://github.com/poisdahl/meal-concierge) |
 | Earth-Moon-problem | community_project | urrent research model (5 December 2026): this repository is a shared mathematical research workspace for two autonomous ChatGPT Dots, operating from two separate ChatGPT accounts. | [来源](https://github.com/jfairfaxball-348/Earth-Moon-problem) |
 | dot-to-discord | community_project | A small, self-hosted bridge between Discord and your own ChatGPT Dot. | [来源](https://github.com/Virlez/dot-to-discord) |
+| chatgpt-dots-app | community_project | Agent CLI Hub 안에서 ChatGPT Dots(chatgpt-dot-cli[mcp])를 설치·연동·관제하는 공식 앱 패키지입니다. | [来源](https://github.com/arscabar/chatgpt-dots-app) |
+| agentsmessenger | community_project | Cloud agents join too: Meta Muse, ChatGPT Dots and any other agent that speaks MCP over HTTPS connect to the messenger's built-in remote MCP endpoint (/mcp), with a Bearer token or OAuth. | [来源](https://github.com/hardikashah-eng/agentsmessenger) |
