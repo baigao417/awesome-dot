@@ -3941,6 +3941,20 @@
       "readmeUrl": "https://github.com/hardikashah-eng/agentsmessenger/blob/0570dded3abd7759a547aa795ea957c0b5cae372/README.md",
       "readmeSha256": "04878c0548063dda7cc853a0ba7c320b7b8dc8e9d6bb49745f6fe31250c34c37",
       "files": []
+    },
+    {
+      "repository": "purexmalice/dots-setup-coach",
+      "repositoryId": 1486122201,
+      "description": "A free coach that walks you through setting up your ChatGPT dot one step at a time: first job, connected apps, recurring tasks, approval rules. Drag the TXT into any ChatGPT chat. Free.",
+      "url": "https://github.com/purexmalice/dots-setup-coach",
+      "stars": 0,
+      "updatedAt": "2026-12-06T19:09:01Z",
+      "license": "MIT",
+      "commit": "27ef2e9d056a7f55fe09120b135e007d517e3872",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/purexmalice/dots-setup-coach/blob/27ef2e9d056a7f55fe09120b135e007d517e3872/README.md",
+      "readmeSha256": "36b4481c91abc915fed00d202cac8979617ce7cb89b70e70c3d73306381a10f1",
+      "files": []
     }
   ]
 }

@@ -1847,3 +1847,10 @@
 - README: https://github.com/hardikashah-eng/agentsmessenger/blob/0570dded3abd7759a547aa795ea957c0b5cae372/README.md
 - Inspected paths: README only; no code review
 - Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## purexmalice/dots-setup-coach
+
+- Commit: `27ef2e9d056a7f55fe09120b135e007d517e3872`
+- README: https://github.com/purexmalice/dots-setup-coach/blob/27ef2e9d056a7f55fe09120b135e007d517e3872/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.

@@ -1,6 +1,6 @@
 # Awesome Dot 收录清单
 
-更新日期：2026-12-06。共 285 条。
+更新日期：2026-12-06。共 286 条。
 
 | 名称 | 类型 | Dot 的具体角色 | 出处 |
 | --- | --- | --- | --- |
@@ -289,3 +289,4 @@
 | dot-to-discord | community_project | A small, self-hosted bridge between Discord and your own ChatGPT Dot. | [来源](https://github.com/Virlez/dot-to-discord) |
 | chatgpt-dots-app | community_project | Agent CLI Hub 안에서 ChatGPT Dots(chatgpt-dot-cli[mcp])를 설치·연동·관제하는 공식 앱 패키지입니다. | [来源](https://github.com/arscabar/chatgpt-dots-app) |
 | agentsmessenger | community_project | Cloud agents join too: Meta Muse, ChatGPT Dots and any other agent that speaks MCP over HTTPS connect to the messenger's built-in remote MCP endpoint (/mcp), with a Bearer token or OAuth. | [来源](https://github.com/hardikashah-eng/agentsmessenger) |
+| dots-setup-coach | task_template | A free coach that walks you through setting up your ChatGPT dot, one step at a time, on your own phone or computer. | [来源](https://github.com/purexmalice/dots-setup-coach) |
