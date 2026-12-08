@@ -1854,3 +1854,59 @@
 - README: https://github.com/purexmalice/dots-setup-coach/blob/27ef2e9d056a7f55fe09120b135e007d517e3872/README.md
 - Inspected paths: README only; no code review
 - Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## ainikechan/agent-field-notes
+
+- Commit: `48cb186f837e41230a0e3606981ae7d1b31f732c`
+- README: https://github.com/ainikechan/agent-field-notes/blob/48cb186f837e41230a0e3606981ae7d1b31f732c/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## zer0devexe/dotmuse-acp
+
+- Commit: `328fc780fc25c16d32e4fb0ec4e09f243eda74b2`
+- README: https://github.com/zer0devexe/dotmuse-acp/blob/328fc780fc25c16d32e4fb0ec4e09f243eda74b2/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## tkfka1/hkaimcp
+
+- Commit: `80092e2cdfac9dd911166c284e7c29bfcbd2610f`
+- README: https://github.com/tkfka1/hkaimcp/blob/80092e2cdfac9dd911166c284e7c29bfcbd2610f/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## Wanneshey/ClassiCube-dot
+
+- Commit: `e7511413576c2e416485a97b3d0a2fb45eb3f60a`
+- README: https://github.com/Wanneshey/ClassiCube-dot/blob/e7511413576c2e416485a97b3d0a2fb45eb3f60a/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## bamiboy237/delta-agent-bridge
+
+- Commit: `17a77efe087f1d177dd1d0e9b93a398e80d66cc3`
+- README: https://github.com/bamiboy237/delta-agent-bridge/blob/17a77efe087f1d177dd1d0e9b93a398e80d66cc3/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## sherazkhanbaloch/chatgpt-dot-customer-support-skills
+
+- Commit: `91a60533462b6b5352d5c11c2edb7b8e3a4be454`
+- README: https://github.com/sherazkhanbaloch/chatgpt-dot-customer-support-skills/blob/91a60533462b6b5352d5c11c2edb7b8e3a4be454/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## jimmyjiang910/naiwa-dot-pet
+
+- Commit: `b0757950c5e58681bd259f5928226a5cb77b2528`
+- README: https://github.com/jimmyjiang910/naiwa-dot-pet/blob/b0757950c5e58681bd259f5928226a5cb77b2528/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## mohitagw15856/pm-claude-skills
+
+- Commit: `c736aa8564f20b42dc4a921375974ad1918291f0`
+- README: https://github.com/mohitagw15856/pm-claude-skills/blob/c736aa8564f20b42dc4a921375974ad1918291f0/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.

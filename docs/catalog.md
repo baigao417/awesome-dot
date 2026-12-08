@@ -1,6 +1,6 @@
 # Awesome Dot 收录清单
 
-更新日期：2026-12-06。共 286 条。
+更新日期：2026-12-08。共 294 条。
 
 | 名称 | 类型 | Dot 的具体角色 | 出处 |
 | --- | --- | --- | --- |
@@ -290,3 +290,11 @@
 | chatgpt-dots-app | community_project | Agent CLI Hub 안에서 ChatGPT Dots(chatgpt-dot-cli[mcp])를 설치·연동·관제하는 공식 앱 패키지입니다. | [来源](https://github.com/arscabar/chatgpt-dots-app) |
 | agentsmessenger | community_project | Cloud agents join too: Meta Muse, ChatGPT Dots and any other agent that speaks MCP over HTTPS connect to the messenger's built-in remote MCP endpoint (/mcp), with a Bearer token or OAuth. | [来源](https://github.com/hardikashah-eng/agentsmessenger) |
 | dots-setup-coach | task_template | A free coach that walks you through setting up your ChatGPT dot, one step at a time, on your own phone or computer. | [来源](https://github.com/purexmalice/dots-setup-coach) |
+| agent-field-notes | community_project | 358 short records on how to use personal AI agents: Meta Muse, ChatGPT dots, Gemini Tasks, Pickle, and Claude Duet. | [来源](https://github.com/ainikechan/agent-field-notes) |
+| dotmuse-acp | community_project | Usa tus asistentes de ChatGPT Dot (chatgpt.com/dots) y Muse (muse.ai, Meta) dentro de T3 Code o cualquier cliente ACP desde un único agente y selector de modelos. | [来源](https://github.com/zer0devexe/dotmuse-acp) |
+| hkaimcp | building_block | MCP 서비스를 Grok Bot, OpenAI dots, Meta Muse, Paseo Hub, Codex, Claude Code에 연결하는 도구 모음과 서비스 템플릿입니다. | [来源](https://github.com/tkfka1/hkaimcp) |
+| ClassiCube-dot | community_project | Classicube dot is a test to see how well OpenAI's Dots would fare against minecraft building, or in this case, ClassiCube (chosen for performance limitations). | [来源](https://github.com/Wanneshey/ClassiCube-dot) |
+| delta-agent-bridge | building_block | Bidirectional Delta thread and worktree bridge for Antigravity, Codex CLI, Zed, ChatGPT Dots, and MCP coding agents | [来源](https://github.com/bamiboy237/delta-agent-bridge) |
+| chatgpt-dot-customer-support-skills | building_block | Open-source ChatGPT Dot skills for regular and Business WhatsApp, Tawk.to live chat, Outlook email drafts, owner approvals, website knowledge, and mobile, desktop and web support. | [来源](https://github.com/sherazkhanbaloch/chatgpt-dot-customer-support-skills) |
+| naiwa-dot-pet | community_project | 奶娃 · ChatGPT Dot 动态形象｜办公打字、九种动作、16 个朝向和可编辑源文件 | [来源](https://github.com/jimmyjiang910/naiwa-dot-pet) |
+| pm-claude-skills | task_template | Works with Claude, ChatGPT, Gemini, Cursor and Codex, and as paste cards for agent apps such as Meta Muse, ChatGPT Dots and Tasks in Gemini. | [来源](https://github.com/mohitagw15856/pm-claude-skills) |
