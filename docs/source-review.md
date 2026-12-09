@@ -1910,3 +1910,17 @@
 - README: https://github.com/mohitagw15856/pm-claude-skills/blob/c736aa8564f20b42dc4a921375974ad1918291f0/README.md
 - Inspected paths: README only; no code review
 - Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## DaBinBinah/chatgpt-dot-bridge
+
+- Commit: `d194c1c7909f54f893b3ad520a227acdb7c5689f`
+- README: https://github.com/DaBinBinah/chatgpt-dot-bridge/blob/d194c1c7909f54f893b3ad520a227acdb7c5689f/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## muhammadaldy198/kampung-agent
+
+- Commit: `e606486e16bcd8bdb6fcfda1eebd2b04fb2b9233`
+- README: https://github.com/muhammadaldy198/kampung-agent/blob/e606486e16bcd8bdb6fcfda1eebd2b04fb2b9233/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.

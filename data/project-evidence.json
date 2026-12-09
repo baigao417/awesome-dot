@@ -4067,6 +4067,34 @@
       "readmeUrl": "https://github.com/mohitagw15856/pm-claude-skills/blob/c736aa8564f20b42dc4a921375974ad1918291f0/README.md",
       "readmeSha256": "c52108b34ac86143f35289f74c9eac7a16458b5175d802f8c843e26903894da6",
       "files": []
+    },
+    {
+      "repository": "DaBinBinah/chatgpt-dot-bridge",
+      "repositoryId": 1489297401,
+      "description": "Magpie 插件：用 ChatGPT（Codex）账号调用 ChatGPT Dot 模型，自带本地 OpenAI/Anthropic 转发网关和测试页。",
+      "url": "https://github.com/DaBinBinah/chatgpt-dot-bridge",
+      "stars": 0,
+      "updatedAt": "2026-12-09T07:09:04Z",
+      "license": "MIT",
+      "commit": "d194c1c7909f54f893b3ad520a227acdb7c5689f",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/DaBinBinah/chatgpt-dot-bridge/blob/d194c1c7909f54f893b3ad520a227acdb7c5689f/README.md",
+      "readmeSha256": "d19d87da4aa2d19a8aaa7474280b37fd27805200cb0723199e89401b506b220f",
+      "files": []
+    },
+    {
+      "repository": "muhammadaldy198/kampung-agent",
+      "repositoryId": 1489699683,
+      "description": "Multi-account AI assistant manager, Indonesian edition / Pengelola multi-akun asisten AI, edisi Bahasa Indonesia",
+      "url": "https://github.com/muhammadaldy198/kampung-agent",
+      "stars": 0,
+      "updatedAt": "2026-12-09T09:59:35Z",
+      "license": "Apache-2.0",
+      "commit": "e606486e16bcd8bdb6fcfda1eebd2b04fb2b9233",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/muhammadaldy198/kampung-agent/blob/e606486e16bcd8bdb6fcfda1eebd2b04fb2b9233/README.md",
+      "readmeSha256": "043b88f093e4d31179215248795d81c0d21ba110beac7edf8ff2f585ecc6f9d3",
+      "files": []
     }
   ]
 }

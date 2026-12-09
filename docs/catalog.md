@@ -1,6 +1,6 @@
 # Awesome Dot 收录清单
 
-更新日期：2026-12-08。共 294 条。
+更新日期：2026-12-09。共 296 条。
 
 | 名称 | 类型 | Dot 的具体角色 | 出处 |
 | --- | --- | --- | --- |
@@ -298,3 +298,5 @@
 | chatgpt-dot-customer-support-skills | building_block | Open-source ChatGPT Dot skills for regular and Business WhatsApp, Tawk.to live chat, Outlook email drafts, owner approvals, website knowledge, and mobile, desktop and web support. | [来源](https://github.com/sherazkhanbaloch/chatgpt-dot-customer-support-skills) |
 | naiwa-dot-pet | community_project | 奶娃 · ChatGPT Dot 动态形象｜办公打字、九种动作、16 个朝向和可编辑源文件 | [来源](https://github.com/jimmyjiang910/naiwa-dot-pet) |
 | pm-claude-skills | task_template | Works with Claude, ChatGPT, Gemini, Cursor and Codex, and as paste cards for agent apps such as Meta Muse, ChatGPT Dots and Tasks in Gemini. | [来源](https://github.com/mohitagw15856/pm-claude-skills) |
+| chatgpt-dot-bridge | community_project | 用你自己的 ChatGPT（Codex）账号，在 Magpie 里直接使用 ChatGPT Dot 模型，自带本地转发网关和测试页。 | [来源](https://github.com/DaBinBinah/chatgpt-dot-bridge) |
+| kampung-agent | community_project | Supported services include Muse, Hark, Cue, Xiaodou, ChatGPT Dot, external OpenAI-compatible APIs, local CLIs, and custom websites. | [来源](https://github.com/muhammadaldy198/kampung-agent) |
