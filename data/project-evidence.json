@@ -4095,6 +4095,62 @@
       "readmeUrl": "https://github.com/muhammadaldy198/kampung-agent/blob/e606486e16bcd8bdb6fcfda1eebd2b04fb2b9233/README.md",
       "readmeSha256": "043b88f093e4d31179215248795d81c0d21ba110beac7edf8ff2f585ecc6f9d3",
       "files": []
+    },
+    {
+      "repository": "Jakobbarnwell/whereabouts",
+      "repositoryId": 1489129587,
+      "description": "Self-hosted live location MCP server for ChatGPT Dot on Cloudflare Workers Free",
+      "url": "https://github.com/Jakobbarnwell/whereabouts",
+      "stars": 0,
+      "updatedAt": "2026-12-09T22:51:24Z",
+      "license": "MIT",
+      "commit": "405a8d1ff51e9faf79b88646c6fa1a38dc899390",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/Jakobbarnwell/whereabouts/blob/405a8d1ff51e9faf79b88646c6fa1a38dc899390/README.md",
+      "readmeSha256": "d6e9961717f2a3aed9fef3985cedede461e74567a32533c513f5d260c4c29fd9",
+      "files": []
+    },
+    {
+      "repository": "AlexLejbman/telegram-dotagram-setup",
+      "repositoryId": 1490418259,
+      "description": "Agent skill for connecting a private Telegram bot chat to a ChatGPT Dot with Dotagram.",
+      "url": "https://github.com/AlexLejbman/telegram-dotagram-setup",
+      "stars": 0,
+      "updatedAt": "2026-12-09T20:35:57Z",
+      "license": "MIT",
+      "commit": "412f1c9c67768f460702b9279fdc3fd12f5eb6ec",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/AlexLejbman/telegram-dotagram-setup/blob/412f1c9c67768f460702b9279fdc3fd12f5eb6ec/README.md",
+      "readmeSha256": "a7e03d5a594c739bbe1333da7d56e0f7e9a2b771b910a5a74ca3f4c4f0daf6ea",
+      "files": []
+    },
+    {
+      "repository": "lifan-builds/perks-reminder",
+      "repositoryId": 974525990,
+      "description": "Open-source credit card perks memory for AI agents — MCP server, CLI, canonical 88-card catalog, and Agent Skill (zero bank logins).",
+      "url": "https://github.com/lifan-builds/perks-reminder",
+      "stars": 25,
+      "updatedAt": "2026-12-09T22:27:44Z",
+      "license": "AGPL-3.0",
+      "commit": "7e4c86617d689cdd1c204214631ec48735fc5feb",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/lifan-builds/perks-reminder/blob/7e4c86617d689cdd1c204214631ec48735fc5feb/README.md",
+      "readmeSha256": "3571a496ac46d9f9b8117d029c54aec7e4db736bb901da054463a962269e3e83",
+      "files": []
+    },
+    {
+      "repository": "OWASP/Top-10-for-Personal-Agents",
+      "repositoryId": 1489053899,
+      "description": null,
+      "url": "https://github.com/OWASP/Top-10-for-Personal-Agents",
+      "stars": 0,
+      "updatedAt": "2026-12-10T02:44:55Z",
+      "license": "Apache-2.0",
+      "commit": "0bf2bcfa1656bd545051c2058d5aa9492551f737",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/OWASP/Top-10-for-Personal-Agents/blob/0bf2bcfa1656bd545051c2058d5aa9492551f737/README.md",
+      "readmeSha256": "de215c3ea3d866c7ac94260d207bd1b289e936787c7fe735882336ccf9661bb9",
+      "files": []
     }
   ]
 }

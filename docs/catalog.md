@@ -1,6 +1,6 @@
 # Awesome Dot 收录清单
 
-更新日期：2026-12-09。共 296 条。
+更新日期：2026-12-10。共 300 条。
 
 | 名称 | 类型 | Dot 的具体角色 | 出处 |
 | --- | --- | --- | --- |
@@ -300,3 +300,7 @@
 | pm-claude-skills | task_template | Works with Claude, ChatGPT, Gemini, Cursor and Codex, and as paste cards for agent apps such as Meta Muse, ChatGPT Dots and Tasks in Gemini. | [来源](https://github.com/mohitagw15856/pm-claude-skills) |
 | chatgpt-dot-bridge | community_project | 用你自己的 ChatGPT（Codex）账号，在 Magpie 里直接使用 ChatGPT Dot 模型，自带本地转发网关和测试页。 | [来源](https://github.com/DaBinBinah/chatgpt-dot-bridge) |
 | kampung-agent | community_project | Supported services include Muse, Hark, Cue, Xiaodou, ChatGPT Dot, external OpenAI-compatible APIs, local CLIs, and custom websites. | [来源](https://github.com/muhammadaldy198/kampung-agent) |
+| whereabouts | building_block | Self-hosted live location MCP server for ChatGPT Dot and Grok Bot on Cloudflare Workers Free (no credit card required), working on Android and iOS. | [来源](https://github.com/Jakobbarnwell/whereabouts) |
+| telegram-dotagram-setup | community_project | Скилл ведёт агента по подключению лички отдельного Telegram-бота к вашему ChatGPT Dot через Dotagram. | [来源](https://github.com/AlexLejbman/telegram-dotagram-setup) |
+| perks-reminder | building_block | Watch a cloud agent (ChatGPT Dot) run perks-reminder on a sample 4-card wallet | [来源](https://github.com/lifan-builds/perks-reminder) |
+| Top-10-for-Personal-Agents | building_block | Packs for Meta Muse, Grok Bot, OpenAI Dots, and Anthropic Claude Duet and Claude Code, including a Claude plugin with a skill and hook. | [来源](https://github.com/OWASP/Top-10-for-Personal-Agents) |

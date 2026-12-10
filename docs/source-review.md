@@ -1924,3 +1924,31 @@
 - README: https://github.com/muhammadaldy198/kampung-agent/blob/e606486e16bcd8bdb6fcfda1eebd2b04fb2b9233/README.md
 - Inspected paths: README only; no code review
 - Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## Jakobbarnwell/whereabouts
+
+- Commit: `405a8d1ff51e9faf79b88646c6fa1a38dc899390`
+- README: https://github.com/Jakobbarnwell/whereabouts/blob/405a8d1ff51e9faf79b88646c6fa1a38dc899390/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## AlexLejbman/telegram-dotagram-setup
+
+- Commit: `412f1c9c67768f460702b9279fdc3fd12f5eb6ec`
+- README: https://github.com/AlexLejbman/telegram-dotagram-setup/blob/412f1c9c67768f460702b9279fdc3fd12f5eb6ec/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## lifan-builds/perks-reminder
+
+- Commit: `7e4c86617d689cdd1c204214631ec48735fc5feb`
+- README: https://github.com/lifan-builds/perks-reminder/blob/7e4c86617d689cdd1c204214631ec48735fc5feb/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## OWASP/Top-10-for-Personal-Agents
+
+- Commit: `0bf2bcfa1656bd545051c2058d5aa9492551f737`
+- README: https://github.com/OWASP/Top-10-for-Personal-Agents/blob/0bf2bcfa1656bd545051c2058d5aa9492551f737/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
