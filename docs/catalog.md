@@ -1,6 +1,6 @@
 # Awesome Dot 收录清单
 
-更新日期：2026-12-10。共 300 条。
+更新日期：2026-12-12。共 305 条。
 
 | 名称 | 类型 | Dot 的具体角色 | 出处 |
 | --- | --- | --- | --- |
@@ -304,3 +304,8 @@
 | telegram-dotagram-setup | community_project | Скилл ведёт агента по подключению лички отдельного Telegram-бота к вашему ChatGPT Dot через Dotagram. | [来源](https://github.com/AlexLejbman/telegram-dotagram-setup) |
 | perks-reminder | building_block | Watch a cloud agent (ChatGPT Dot) run perks-reminder on a sample 4-card wallet | [来源](https://github.com/lifan-builds/perks-reminder) |
 | Top-10-for-Personal-Agents | building_block | Packs for Meta Muse, Grok Bot, OpenAI Dots, and Anthropic Claude Duet and Claude Code, including a Claude plugin with a skill and hook. | [来源](https://github.com/OWASP/Top-10-for-Personal-Agents) |
+| antigravity-claude-codex-hub | building_block | erogeneous Swarm, Git Checkpoints & Standalone Desktop/Web/Remote MCP Hub — unifying Antigravity, Claude, OpenAI Codex, OpenAI Dot, and Gemini Web as both an Antigravity MCP App and a standalone native desktop/web app. | [来源](https://github.com/zhiyuan11111/antigravity-claude-codex-hub) |
+| dot-sandbox | building_block | Let ChatGPT Dot read, edit, and test a copy of your code on your Linux PC or VPS. | [来源](https://github.com/persik-77/dot-sandbox) |
+| vouch | building_block | AI agent talk directly to your friends' agents — regardless of what platform or model each agent runs on (Claude Duet, OpenAI Dots, Grok Bot, Meta Muse, Cursor, LangGraph, CrewAI, Google ADK, OpenClaw, or custom scripts). | [来源](https://github.com/Tecnico1931/vouch) |
+| us-stock-dot-kit | community_project | 专为本地电脑交互式看盘与 ChatGPT Dot 云端自动化打造的美股 TradingView 替代工具套件，整合了 清单中最适合美股的免费开源组件（yfinance + TradingView 开源 Lightweight Charts + Plotly + matplotlib + backtesting.py + FastAPI + FastMCP）。 | [来源](https://github.com/nufiHikari/us-stock-dot-kit) |
+| AI-Agent-Task-Designer-01 | community_project | 選平台：點選 ChatGPT Dot、Claude Duet、Meta Muse 或通用格式 | [来源](https://github.com/isvincent/AI-Agent-Task-Designer-01) |

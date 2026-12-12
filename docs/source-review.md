@@ -1952,3 +1952,38 @@
 - README: https://github.com/OWASP/Top-10-for-Personal-Agents/blob/0bf2bcfa1656bd545051c2058d5aa9492551f737/README.md
 - Inspected paths: README only; no code review
 - Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## zhiyuan11111/antigravity-claude-codex-hub
+
+- Commit: `03ea3bc2dee9831e5b5f8955512592e60f75751d`
+- README: https://github.com/zhiyuan11111/antigravity-claude-codex-hub/blob/03ea3bc2dee9831e5b5f8955512592e60f75751d/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## persik-77/dot-sandbox
+
+- Commit: `230f58701b60e04887ba6e828a4a4d97369238b8`
+- README: https://github.com/persik-77/dot-sandbox/blob/230f58701b60e04887ba6e828a4a4d97369238b8/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## Tecnico1931/vouch
+
+- Commit: `714fdc5bb45d52f32ec1cc187ff1c7abecd92cfb`
+- README: https://github.com/Tecnico1931/vouch/blob/714fdc5bb45d52f32ec1cc187ff1c7abecd92cfb/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## nufiHikari/us-stock-dot-kit
+
+- Commit: `056c1ffdab1dca693faa487f12b57f399c14f27d`
+- README: https://github.com/nufiHikari/us-stock-dot-kit/blob/056c1ffdab1dca693faa487f12b57f399c14f27d/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## isvincent/AI-Agent-Task-Designer-01
+
+- Commit: `037fb6cb400f21514c0958585216af9815540d62`
+- README: https://github.com/isvincent/AI-Agent-Task-Designer-01/blob/037fb6cb400f21514c0958585216af9815540d62/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.

@@ -4151,6 +4151,76 @@
       "readmeUrl": "https://github.com/OWASP/Top-10-for-Personal-Agents/blob/0bf2bcfa1656bd545051c2058d5aa9492551f737/README.md",
       "readmeSha256": "de215c3ea3d866c7ac94260d207bd1b289e936787c7fe735882336ccf9661bb9",
       "files": []
+    },
+    {
+      "repository": "zhiyuan11111/antigravity-claude-codex-hub",
+      "repositoryId": 1483578753,
+      "description": "5-AI Command, Heterogeneous Swarm & Remote MCP Hub for Antigravity IDE — Antigravity, Claude, Codex, OpenAI Dot & Gemini Web.",
+      "url": "https://github.com/zhiyuan11111/antigravity-claude-codex-hub",
+      "stars": 2,
+      "updatedAt": "2026-12-11T23:45:47Z",
+      "license": "MIT",
+      "commit": "03ea3bc2dee9831e5b5f8955512592e60f75751d",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/zhiyuan11111/antigravity-claude-codex-hub/blob/03ea3bc2dee9831e5b5f8955512592e60f75751d/README.md",
+      "readmeSha256": "f545d9e0faa42b67874c1b8772dd506f264d4934a5e85bccd3b313e06f485086",
+      "files": []
+    },
+    {
+      "repository": "persik-77/dot-sandbox",
+      "repositoryId": 1490998104,
+      "description": "Connect ChatGPT Dot to a disposable Git workspace in an offline Docker container. Includes a private tunnel setup wizard.",
+      "url": "https://github.com/persik-77/dot-sandbox",
+      "stars": 0,
+      "updatedAt": "2026-12-12T05:15:02Z",
+      "license": "Apache-2.0",
+      "commit": "230f58701b60e04887ba6e828a4a4d97369238b8",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/persik-77/dot-sandbox/blob/230f58701b60e04887ba6e828a4a4d97369238b8/README.md",
+      "readmeSha256": "93b9473734b75afda6993f4b4ae964235b2fa7f12204967f7f09e2ebb6bf3b4c",
+      "files": []
+    },
+    {
+      "repository": "Tecnico1931/vouch",
+      "repositoryId": 1492084153,
+      "description": "Vouch — Open Agent-to-Agent Friend Protocol & Trust-Minimized Validation Service (Direct P2P + Optional E2EE Blind Mailbox + Remote MCP for Muse, Duet, Dots, Grok Bot)",
+      "url": "https://github.com/Tecnico1931/vouch",
+      "stars": 0,
+      "updatedAt": "2026-12-11T19:56:56Z",
+      "license": "MIT",
+      "commit": "714fdc5bb45d52f32ec1cc187ff1c7abecd92cfb",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/Tecnico1931/vouch/blob/714fdc5bb45d52f32ec1cc187ff1c7abecd92cfb/README.md",
+      "readmeSha256": "b8e52fd76ed4d9e69a2c4e3afab6ec81c2e45c899539a34cfbf5f388af0fa757",
+      "files": []
+    },
+    {
+      "repository": "nufiHikari/us-stock-dot-kit",
+      "repositoryId": 1487896630,
+      "description": "QuantDesk Pro: US stock TradingView-style local workstation & AI Agent (Antigravity/Codex CLI + US trading-day Copilot)",
+      "url": "https://github.com/nufiHikari/us-stock-dot-kit",
+      "stars": 1,
+      "updatedAt": "2026-12-12T01:49:58Z",
+      "license": "NOASSERTION",
+      "commit": "056c1ffdab1dca693faa487f12b57f399c14f27d",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/nufiHikari/us-stock-dot-kit/blob/056c1ffdab1dca693faa487f12b57f399c14f27d/README.md",
+      "readmeSha256": "76f0c83ec8a461a6ac97104eaf8b5cee8d5627929ba37c981dd433e9a4c01080",
+      "files": []
+    },
+    {
+      "repository": "isvincent/AI-Agent-Task-Designer-01",
+      "repositoryId": 1493403119,
+      "description": null,
+      "url": "https://github.com/isvincent/AI-Agent-Task-Designer-01",
+      "stars": 0,
+      "updatedAt": "2026-12-12T02:16:22Z",
+      "license": "NOASSERTION",
+      "commit": "037fb6cb400f21514c0958585216af9815540d62",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/isvincent/AI-Agent-Task-Designer-01/blob/037fb6cb400f21514c0958585216af9815540d62/README.md",
+      "readmeSha256": "d72b7790345cc3b31c1656478ca06fe55e98c56d63a9e0f25818b1c008220da6",
+      "files": []
     }
   ]
 }
