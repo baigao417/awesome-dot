@@ -1987,3 +1987,45 @@
 - README: https://github.com/isvincent/AI-Agent-Task-Designer-01/blob/037fb6cb400f21514c0958585216af9815540d62/README.md
 - Inspected paths: README only; no code review
 - Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## hartienyu/dsh-dot-bridge
+
+- Commit: `061e4677110f37dd1aa7b5a79d18603752063533`
+- README: https://github.com/hartienyu/dsh-dot-bridge/blob/061e4677110f37dd1aa7b5a79d18603752063533/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## nt-neil/navide-plugin-openai-dots
+
+- Commit: `9d6fae899b0a3a68c8ad762fd43c3008c658de56`
+- README: https://github.com/nt-neil/navide-plugin-openai-dots/blob/9d6fae899b0a3a68c8ad762fd43c3008c658de56/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## MarcoDeliaBot/freeduet
+
+- Commit: `7d21cc9875dea9ba090d94ec7b6d18084c1cb52e`
+- README: https://github.com/MarcoDeliaBot/freeduet/blob/7d21cc9875dea9ba090d94ec7b6d18084c1cb52e/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## him55710-sudo/agent-hub
+
+- Commit: `af1d1ec90ff44b1e82f615c60fd5a02ecea157b5`
+- README: https://github.com/him55710-sudo/agent-hub/blob/af1d1ec90ff44b1e82f615c60fd5a02ecea157b5/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## bonesoul/warkit
+
+- Commit: `5efa19d790e0ea09826ef17ed83737dad3ef3989`
+- README: https://github.com/bonesoul/warkit/blob/5efa19d790e0ea09826ef17ed83737dad3ef3989/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## DevSwat-ResonantGenesis/DevSwat-ResonantGenesis
+
+- Commit: `35f5eeed372278a8bcbc7666b68533c6f63350ba`
+- README: https://github.com/DevSwat-ResonantGenesis/DevSwat-ResonantGenesis/blob/35f5eeed372278a8bcbc7666b68533c6f63350ba/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.

@@ -1,6 +1,6 @@
 # Awesome Dot 收录清单
 
-更新日期：2026-12-12。共 305 条。
+更新日期：2026-12-13。共 311 条。
 
 | 名称 | 类型 | Dot 的具体角色 | 出处 |
 | --- | --- | --- | --- |
@@ -309,3 +309,9 @@
 | vouch | building_block | AI agent talk directly to your friends' agents — regardless of what platform or model each agent runs on (Claude Duet, OpenAI Dots, Grok Bot, Meta Muse, Cursor, LangGraph, CrewAI, Google ADK, OpenClaw, or custom scripts). | [来源](https://github.com/Tecnico1931/vouch) |
 | us-stock-dot-kit | community_project | 专为本地电脑交互式看盘与 ChatGPT Dot 云端自动化打造的美股 TradingView 替代工具套件，整合了 清单中最适合美股的免费开源组件（yfinance + TradingView 开源 Lightweight Charts + Plotly + matplotlib + backtesting.py + FastAPI + FastMCP）。 | [来源](https://github.com/nufiHikari/us-stock-dot-kit) |
 | AI-Agent-Task-Designer-01 | community_project | 選平台：點選 ChatGPT Dot、Claude Duet、Meta Muse 或通用格式 | [来源](https://github.com/isvincent/AI-Agent-Task-Designer-01) |
+| dsh-dot-bridge | community_project | 一个极简、零外部依赖的 DeepSeek Harness (DSH) 插件：通过 Dot Email (SMTP) 或 Slack 后台浏览器 (CDP) 唤醒 OpenAI Dot（支持 Dot 内的全部模型与推理档位，如 GPT-6.3 Astra Ultra、GPT-6.2、GPT-6.1 Sol、o3、auto 等），并通过原子本地文件回传（.md + .done）低延迟收回结果。 | [来源](https://github.com/hartienyu/dsh-dot-bridge) |
+| navide-plugin-openai-dots | community_project | Adds a OpenAI dots tab to the row of tabs at the top of Navide's left sidebar. | [来源](https://github.com/nt-neil/navide-plugin-openai-dots) |
+| freeduet | alternative | A free, open-source alternative to Claude Duet and OpenAI dots: it runs on your own computer, and outside the United States too. | [来源](https://github.com/MarcoDeliaBot/freeduet) |
+| agent-hub | community_project | 현재 Windows 운영(2026-11-26): 실제 서비스는 Cue·Pickle·Vooy·ChatGPT Dot·Instinct·Poke 여섯 개이며 Muse는 제외합니다. | [来源](https://github.com/him55710-sudo/agent-hub) |
+| warkit | community_project | A PvP gear planner for WoW Forever, made for you and for your AI assistant: GrokBot, Claude Duet, ChatGPT dots and others read what it saves and plan your gearing. | [来源](https://github.com/bonesoul/warkit) |
+| DevSwat-ResonantGenesis | building_block | Resonant is a proactive AI agent from ResonantGenesis (RG), in the same category as Claude Duet, ChatGPT dots and Meta Muse. | [来源](https://github.com/DevSwat-ResonantGenesis/DevSwat-ResonantGenesis) |

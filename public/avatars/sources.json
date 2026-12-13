@@ -1606,6 +1606,42 @@
       "file": "isvincent.png",
       "source": "https://avatars.githubusercontent.com/u/40433321?s=96",
       "sha256": "493868f51bdb6bc41d8aa0c9d97f38363733292bf733222901466d7280ae894b"
+    },
+    {
+      "owner": "hartienyu",
+      "file": "hartienyu.jpg",
+      "source": "https://avatars.githubusercontent.com/u/75524020?s=96",
+      "sha256": "abf5e18a70fe768591fcce098a1cd143225cda81ca02c4df909995338439a9a0"
+    },
+    {
+      "owner": "nt-neil",
+      "file": "nt-neil.jpg",
+      "source": "https://avatars.githubusercontent.com/u/21277026?s=96",
+      "sha256": "7749fc971a0fd70e926af8132de19cd45fc86b1fa0eb000bc901d83fb8d9efe2"
+    },
+    {
+      "owner": "MarcoDeliaBot",
+      "file": "marcodeliabot.png",
+      "source": "https://avatars.githubusercontent.com/u/185636011?s=96",
+      "sha256": "8b1a0ac87f98b03c09222d918798415c63d35feb16073558f0da2a32737c400a"
+    },
+    {
+      "owner": "him55710-sudo",
+      "file": "him55710-sudo.png",
+      "source": "https://avatars.githubusercontent.com/u/260471991?s=96",
+      "sha256": "81df4d79b814d79f0bc5e95166f815406ecd61ad2226c84884b15f33444d6a1f"
+    },
+    {
+      "owner": "bonesoul",
+      "file": "bonesoul.jpg",
+      "source": "https://avatars.githubusercontent.com/u/73215?s=96",
+      "sha256": "ec91c4390aab20258f9b25c42f7b8302ab20c617ca6dc9ef1f5f18569c1ccbd3"
+    },
+    {
+      "owner": "DevSwat-ResonantGenesis",
+      "file": "devswat-resonantgenesis.jpg",
+      "source": "https://avatars.githubusercontent.com/u/269559057?s=96",
+      "sha256": "62adc04886ccc9295c94c262654f9923d86969f4586fe2d05237da13bb7218ef"
     }
   ]
 }
