@@ -4305,6 +4305,62 @@
       "readmeUrl": "https://github.com/DevSwat-ResonantGenesis/DevSwat-ResonantGenesis/blob/35f5eeed372278a8bcbc7666b68533c6f63350ba/README.md",
       "readmeSha256": "38f650a58648743d8b7cab0bf6d6ccb6235e6ead687a3f415668aaccbd3be19f",
       "files": []
+    },
+    {
+      "repository": "RIPPERONInCHEEZ/dot-omp-irc-relay",
+      "repositoryId": 1494700362,
+      "description": "Dotline: a no-install guide for two-way status checks between ChatGPT Dot and Oh My Pi using OMP’s built-in IRC.",
+      "url": "https://github.com/RIPPERONInCHEEZ/dot-omp-irc-relay",
+      "stars": 2,
+      "updatedAt": "2026-12-14T03:10:55Z",
+      "license": "NOASSERTION",
+      "commit": "742320591970373e2f0b5ed34e9c66220381df6e",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/RIPPERONInCHEEZ/dot-omp-irc-relay/blob/742320591970373e2f0b5ed34e9c66220381df6e/README.md",
+      "readmeSha256": "8f82b2e1d48a519483fab3655bdaa3a3216e80a779663461075fd8c692dbd34f",
+      "files": []
+    },
+    {
+      "repository": "Peteroooooooo/dot-bridge",
+      "repositoryId": 1495334830,
+      "description": "Headless pure-HTTP CLI and atomic file mailbox for orchestrating ChatGPT Dot (Astra) from Claude Code or any local coding agent",
+      "url": "https://github.com/Peteroooooooo/dot-bridge",
+      "stars": 0,
+      "updatedAt": "2026-12-14T02:14:02Z",
+      "license": "NOASSERTION",
+      "commit": "f6766a7a18c1e34f9fba5a7fd59e5ca27ff5c991",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/Peteroooooooo/dot-bridge/blob/f6766a7a18c1e34f9fba5a7fd59e5ca27ff5c991/README.md",
+      "readmeSha256": "29066495bd2712f1a3d06f469910d78cd3716b98463897a008f45ecb93185423",
+      "files": []
+    },
+    {
+      "repository": "Grantbound/workforce",
+      "repositoryId": 1495150518,
+      "description": "Open-source, firewall-ready AI coworker platform with per-bot isolation and Priority-50 guardrails, built on @grantbound/core.",
+      "url": "https://github.com/Grantbound/workforce",
+      "stars": 0,
+      "updatedAt": "2026-12-14T01:16:11Z",
+      "license": "MIT",
+      "commit": "45e1760271c62da498ba396ea5690359a675ead1",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/Grantbound/workforce/blob/45e1760271c62da498ba396ea5690359a675ead1/README.md",
+      "readmeSha256": "6289ecc62effdcde1dbaa8bf376b872557c8a796c002bfcdb1c4d3ce42d54626",
+      "files": []
+    },
+    {
+      "repository": "Open-Computer-AI/clovy",
+      "repositoryId": 1484405006,
+      "description": "Mossline desktop app",
+      "url": "https://github.com/Open-Computer-AI/clovy",
+      "stars": 0,
+      "updatedAt": "2026-12-14T03:43:31Z",
+      "license": "MIT",
+      "commit": "f08befc68e1e3386b3f4a9b80956c5b342d4cfab",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/Open-Computer-AI/clovy/blob/f08befc68e1e3386b3f4a9b80956c5b342d4cfab/README.md",
+      "readmeSha256": "e42188f1703650a77bf8a884b97d00fd5ce7010fcfe86637c98529c19508290f",
+      "files": []
     }
   ]
 }

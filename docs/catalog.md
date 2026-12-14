@@ -1,6 +1,6 @@
 # Awesome Dot 收录清单
 
-更新日期：2026-12-13。共 311 条。
+更新日期：2026-12-14。共 315 条。
 
 | 名称 | 类型 | Dot 的具体角色 | 出处 |
 | --- | --- | --- | --- |
@@ -315,3 +315,7 @@
 | agent-hub | community_project | 현재 Windows 운영(2026-11-26): 실제 서비스는 Cue·Pickle·Vooy·ChatGPT Dot·Instinct·Poke 여섯 개이며 Muse는 제외합니다. | [来源](https://github.com/him55710-sudo/agent-hub) |
 | warkit | community_project | A PvP gear planner for WoW Forever, made for you and for your AI assistant: GrokBot, Claude Duet, ChatGPT dots and others read what it saves and plan your gearing. | [来源](https://github.com/bonesoul/warkit) |
 | DevSwat-ResonantGenesis | building_block | Resonant is a proactive AI agent from ResonantGenesis (RG), in the same category as Claude Duet, ChatGPT dots and Meta Muse. | [来源](https://github.com/DevSwat-ResonantGenesis/DevSwat-ResonantGenesis) |
+| dot-omp-irc-relay | tutorial | Give your ChatGPT Dot this link to try a private, two-way status check with a running Oh My Pi (OMP) session. | [来源](https://github.com/RIPPERONInCHEEZ/dot-omp-irc-relay) |
+| dot-bridge | community_project | 让 Claude Code（或者 Codex、Cursor 等任何能跑命令的本地 Agent）直接操控 ChatGPT Dot 里的 Astra 干活：不用开浏览器、不用手动复制粘贴，一次把多个任务派出去并发写代码、跑测试、做 Code Review。 | [来源](https://github.com/Peteroooooooo/dot-bridge) |
+| workforce | building_block | Grantbound Workforce applies that model to an open-source, self-hostable alternative to Grok Bot, OpenAI Dots, Claude Cowork, and CopilotKit OpenBot. | [来源](https://github.com/Grantbound/workforce) |
+| clovy | community_project | A local-first desktop inbox for all your AI agents — ChatGPT Dot, Grok Bot, Fo, Slack, and iMessage — running natively on macOS and Linux. | [来源](https://github.com/Open-Computer-AI/clovy) |
