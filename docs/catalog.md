@@ -1,6 +1,6 @@
 # Awesome Dot 收录清单
 
-更新日期：2026-12-14。共 315 条。
+更新日期：2026-12-15。共 323 条。
 
 | 名称 | 类型 | Dot 的具体角色 | 出处 |
 | --- | --- | --- | --- |
@@ -319,3 +319,11 @@
 | dot-bridge | community_project | 让 Claude Code（或者 Codex、Cursor 等任何能跑命令的本地 Agent）直接操控 ChatGPT Dot 里的 Astra 干活：不用开浏览器、不用手动复制粘贴，一次把多个任务派出去并发写代码、跑测试、做 Code Review。 | [来源](https://github.com/Peteroooooooo/dot-bridge) |
 | workforce | building_block | Grantbound Workforce applies that model to an open-source, self-hostable alternative to Grok Bot, OpenAI Dots, Claude Cowork, and CopilotKit OpenBot. | [来源](https://github.com/Grantbound/workforce) |
 | clovy | community_project | A local-first desktop inbox for all your AI agents — ChatGPT Dot, Grok Bot, Fo, Slack, and iMessage — running natively on macOS and Linux. | [来源](https://github.com/Open-Computer-AI/clovy) |
+| deloist | alternative | The native desktop alternative to Grok Bot, Claude Duet, OpenAI dots, Muse, and OpenClaw. | [来源](https://github.com/deloist/deloist) |
+| zalo-personal-dot-bridge-public | building_block | Zalo Personal → ChatGPT Dot Bridge | [来源](https://github.com/thaivan2425-glitch/zalo-personal-dot-bridge-public) |
+| DotWeb2PC | building_block | Local MCP Bridge &amp; Multi-Account Pool for ChatGPT Dot + Claude Code / Codex Evolved from WebAI2PC (Cosmos MCP): connect ChatGPT Dot to your local Windows, macOS, or Linux workspace with OAuth 2.1, multi-account pooling, and parallel su… | [来源](https://github.com/FernandoTTY/DotWeb2PC) |
+| dot-nexus-mcp | building_block | Hand work to ChatGPT Dot from your own computer, up to 6 tasks at once, and collect the answers and files in one place. | [来源](https://github.com/RepentAbombisnigh/dot-nexus-mcp) |
+| agent-to-agent-research | tutorial | Using my ChatGPT Dot allowed me to begin this preliminary investigation without developing a dedicated agent. | [来源](https://github.com/kaseymallette/agent-to-agent-research) |
+| dotcode-workspace | community_project | DotCode 让同一个 ChatGPT Dot 承接本机 Codex 会话或从任务检查点续做：左侧 DotCode 窗口负责选会话、管多轮交接消息与任务检查点，直接唤起你 Windows 本机已登录的 ChatGPT 桌面客户端执行。不调用模型 API，不启动 Work/Codex，不读取或转存登录凭证，不承诺或更改任何额度。 | [来源](https://github.com/kanfeng-eng/dotcode-workspace) |
+| g2-dots-slack-bridge | community_project | Read a Slack conversation with your OpenAI Dot on your glasses. | [来源](https://github.com/rdasilveiracabral/g2-dots-slack-bridge) |
+| AgentRelay | community_project | It passes messages between OpenMausBot, OpenAI Dots, Meta Muse and other MCP agents. | [来源](https://github.com/simo255/AgentRelay) |

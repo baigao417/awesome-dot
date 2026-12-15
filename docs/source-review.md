@@ -2057,3 +2057,59 @@
 - README: https://github.com/Open-Computer-AI/clovy/blob/f08befc68e1e3386b3f4a9b80956c5b342d4cfab/README.md
 - Inspected paths: README only; no code review
 - Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## deloist/deloist
+
+- Commit: `45a04b51fd5255822d95bff4c0e8254d43f85493`
+- README: https://github.com/deloist/deloist/blob/45a04b51fd5255822d95bff4c0e8254d43f85493/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## thaivan2425-glitch/zalo-personal-dot-bridge-public
+
+- Commit: `d26d9b881c351501dd9a05163034c4e73fe368c6`
+- README: https://github.com/thaivan2425-glitch/zalo-personal-dot-bridge-public/blob/d26d9b881c351501dd9a05163034c4e73fe368c6/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## FernandoTTY/DotWeb2PC
+
+- Commit: `b30bbfba21a2d3b34f48966e38c12d708bfbdd7a`
+- README: https://github.com/FernandoTTY/DotWeb2PC/blob/b30bbfba21a2d3b34f48966e38c12d708bfbdd7a/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## RepentAbombisnigh/dot-nexus-mcp
+
+- Commit: `6e67a3238e7e53f15c04b4c0788be57979747876`
+- README: https://github.com/RepentAbombisnigh/dot-nexus-mcp/blob/6e67a3238e7e53f15c04b4c0788be57979747876/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## kaseymallette/agent-to-agent-research
+
+- Commit: `daadbf68c39fc6062792c4663ec12b4fa4bdf772`
+- README: https://github.com/kaseymallette/agent-to-agent-research/blob/daadbf68c39fc6062792c4663ec12b4fa4bdf772/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## kanfeng-eng/dotcode-workspace
+
+- Commit: `4bed4eba88f67716f346c3d5a598a0d086ca5e9c`
+- README: https://github.com/kanfeng-eng/dotcode-workspace/blob/4bed4eba88f67716f346c3d5a598a0d086ca5e9c/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## rdasilveiracabral/g2-dots-slack-bridge
+
+- Commit: `d271b65c8f052918375593732fc1dfac6fabf65f`
+- README: https://github.com/rdasilveiracabral/g2-dots-slack-bridge/blob/d271b65c8f052918375593732fc1dfac6fabf65f/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## simo255/AgentRelay
+
+- Commit: `411dda14b4c8bb8a22b7f1cf4b4c13a14cf3e74c`
+- README: https://github.com/simo255/AgentRelay/blob/411dda14b4c8bb8a22b7f1cf4b4c13a14cf3e74c/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
