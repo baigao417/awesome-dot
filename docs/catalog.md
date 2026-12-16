@@ -1,6 +1,6 @@
 # Awesome Dot 收录清单
 
-更新日期：2026-12-15。共 323 条。
+更新日期：2026-12-16。共 327 条。
 
 | 名称 | 类型 | Dot 的具体角色 | 出处 |
 | --- | --- | --- | --- |
@@ -327,3 +327,7 @@
 | dotcode-workspace | community_project | DotCode 让同一个 ChatGPT Dot 承接本机 Codex 会话或从任务检查点续做：左侧 DotCode 窗口负责选会话、管多轮交接消息与任务检查点，直接唤起你 Windows 本机已登录的 ChatGPT 桌面客户端执行。不调用模型 API，不启动 Work/Codex，不读取或转存登录凭证，不承诺或更改任何额度。 | [来源](https://github.com/kanfeng-eng/dotcode-workspace) |
 | g2-dots-slack-bridge | community_project | Read a Slack conversation with your OpenAI Dot on your glasses. | [来源](https://github.com/rdasilveiracabral/g2-dots-slack-bridge) |
 | AgentRelay | community_project | It passes messages between OpenMausBot, OpenAI Dots, Meta Muse and other MCP agents. | [来源](https://github.com/simo255/AgentRelay) |
+| BaboJUBus | building_block | A read-only MCP task bridge and doorbell between local coding agents and ChatGPT Dot. | [来源](https://github.com/babo-jeonguk/BaboJUBus) |
+| echo-dot-bridge | community_project | 说一句 Hey Dot 或 Hello Dot，等灯环亮起并接通，就可以用中文和 ChatGPT Dot 对话。短按圆点键也能接通或挂断。 | [来源](https://github.com/peterpanbuilds/echo-dot-bridge) |
+| mcp-workspace-gateway-cf | building_block | 将 ChatGPT Dot 转为 Magpie 模型供应商的极简单人 Cloudflare Workers 方案，供 Codex、DSH、OpenCode 等本地 Agent 客户端直接使用。 | [来源](https://github.com/moblc/mcp-workspace-gateway-cf) |
+| migpie-dot | community_project | 用你自己的 ChatGPT（Codex）账号，在 Magpie 里直接使用 ChatGPT Dot 模型，自带本地转发网关和测试页。 | [来源](https://github.com/XiYan233/migpie-dot) |

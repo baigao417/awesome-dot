@@ -4473,6 +4473,62 @@
       "readmeUrl": "https://github.com/simo255/AgentRelay/blob/411dda14b4c8bb8a22b7f1cf4b4c13a14cf3e74c/README.md",
       "readmeSha256": "71794e175e03ed7ee8a82f3309c72e56e3e6943e5263e38f6e60964a4332cf41",
       "files": []
+    },
+    {
+      "repository": "babo-jeonguk/BaboJUBus",
+      "repositoryId": 1497798051,
+      "description": "Read-only MCP task bridge and doorbell for dispatching code and design reviews to ChatGPT Dot",
+      "url": "https://github.com/babo-jeonguk/BaboJUBus",
+      "stars": 0,
+      "updatedAt": "2026-12-16T04:24:42Z",
+      "license": "MIT",
+      "commit": "a2f76fdb6dab93b06edaae9528fdcea15ccc114e",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/babo-jeonguk/BaboJUBus/blob/a2f76fdb6dab93b06edaae9528fdcea15ccc114e/README.md",
+      "readmeSha256": "a900ae1a7685a585706527a0741dac7b0871a57230bc95646b9b0abc427551ce",
+      "files": []
+    },
+    {
+      "repository": "peterpanbuilds/echo-dot-bridge",
+      "repositoryId": 1498646090,
+      "description": "用第二代 Echo Dot 唤醒 ChatGPT Dot，支持双口令、独立音频与自动重连。 | A Linux companion for dotdot on Echo Dot 2 with two wake phrases, isolated audio and automatic reconnection.",
+      "url": "https://github.com/peterpanbuilds/echo-dot-bridge",
+      "stars": 0,
+      "updatedAt": "2026-12-16T03:03:20Z",
+      "license": "MIT",
+      "commit": "15363de1b3814c603e64c2df8285c6175d43f45d",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/peterpanbuilds/echo-dot-bridge/blob/15363de1b3814c603e64c2df8285c6175d43f45d/README.md",
+      "readmeSha256": "3bee17d51f664af9d70fc1fd2b276b6302323aed34c709c751794e18ed707f61",
+      "files": []
+    },
+    {
+      "repository": "moblc/mcp-workspace-gateway-cf",
+      "repositoryId": 1497287552,
+      "description": null,
+      "url": "https://github.com/moblc/mcp-workspace-gateway-cf",
+      "stars": 0,
+      "updatedAt": "2026-12-16T04:24:23Z",
+      "license": "NOASSERTION",
+      "commit": "ac0ca05a17dce581666c5547f694b703620df1d6",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/moblc/mcp-workspace-gateway-cf/blob/ac0ca05a17dce581666c5547f694b703620df1d6/README.md",
+      "readmeSha256": "77ba8f8f23df4aec09d89a8f8544ddd57aba441fc3dc19ad44e5093811dbae96",
+      "files": []
+    },
+    {
+      "repository": "XiYan233/migpie-dot",
+      "repositoryId": 1498631047,
+      "description": null,
+      "url": "https://github.com/XiYan233/migpie-dot",
+      "stars": 0,
+      "updatedAt": "2026-12-16T05:30:02Z",
+      "license": "MIT",
+      "commit": "242003e16f924ec4cf86b3772c4805241c16b310",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/XiYan233/migpie-dot/blob/242003e16f924ec4cf86b3772c4805241c16b310/README.md",
+      "readmeSha256": "7e25cdc9915ec2fc5b031a755074008eb4d0f94169a8f37792f04d773c8c082b",
+      "files": []
     }
   ]
 }

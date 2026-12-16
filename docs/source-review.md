@@ -2113,3 +2113,31 @@
 - README: https://github.com/simo255/AgentRelay/blob/411dda14b4c8bb8a22b7f1cf4b4c13a14cf3e74c/README.md
 - Inspected paths: README only; no code review
 - Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## babo-jeonguk/BaboJUBus
+
+- Commit: `a2f76fdb6dab93b06edaae9528fdcea15ccc114e`
+- README: https://github.com/babo-jeonguk/BaboJUBus/blob/a2f76fdb6dab93b06edaae9528fdcea15ccc114e/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## peterpanbuilds/echo-dot-bridge
+
+- Commit: `15363de1b3814c603e64c2df8285c6175d43f45d`
+- README: https://github.com/peterpanbuilds/echo-dot-bridge/blob/15363de1b3814c603e64c2df8285c6175d43f45d/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## moblc/mcp-workspace-gateway-cf
+
+- Commit: `ac0ca05a17dce581666c5547f694b703620df1d6`
+- README: https://github.com/moblc/mcp-workspace-gateway-cf/blob/ac0ca05a17dce581666c5547f694b703620df1d6/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## XiYan233/migpie-dot
+
+- Commit: `242003e16f924ec4cf86b3772c4805241c16b310`
+- README: https://github.com/XiYan233/migpie-dot/blob/242003e16f924ec4cf86b3772c4805241c16b310/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
