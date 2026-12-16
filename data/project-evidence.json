@@ -4529,6 +4529,20 @@
       "readmeUrl": "https://github.com/XiYan233/migpie-dot/blob/242003e16f924ec4cf86b3772c4805241c16b310/README.md",
       "readmeSha256": "7e25cdc9915ec2fc5b031a755074008eb4d0f94169a8f37792f04d773c8c082b",
       "files": []
+    },
+    {
+      "repository": "cxkki/agent-roundtable",
+      "repositoryId": 1499087806,
+      "description": "A shared meeting room where personal AI assistants (Claude Duet, ChatGPT Dot, any MCP client) talk, assign tasks and ask for approval. Cloudflare Workers free plan.",
+      "url": "https://github.com/cxkki/agent-roundtable",
+      "stars": 1,
+      "updatedAt": "2026-12-16T17:42:43Z",
+      "license": "MIT",
+      "commit": "a0ce6a362416863435afd64ba03b0f84b68eda41",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/cxkki/agent-roundtable/blob/a0ce6a362416863435afd64ba03b0f84b68eda41/README.md",
+      "readmeSha256": "5c5930f3e133ecdc74cd76aa41be94223d1978fcae8bd132e8965fd62d647154",
+      "files": []
     }
   ]
 }

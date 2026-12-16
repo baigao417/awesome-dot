@@ -2141,3 +2141,10 @@
 - README: https://github.com/XiYan233/migpie-dot/blob/242003e16f924ec4cf86b3772c4805241c16b310/README.md
 - Inspected paths: README only; no code review
 - Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## cxkki/agent-roundtable
+
+- Commit: `a0ce6a362416863435afd64ba03b0f84b68eda41`
+- README: https://github.com/cxkki/agent-roundtable/blob/a0ce6a362416863435afd64ba03b0f84b68eda41/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.

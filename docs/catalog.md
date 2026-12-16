@@ -1,6 +1,6 @@
 # Awesome Dot 收录清单
 
-更新日期：2026-12-16。共 327 条。
+更新日期：2026-12-16。共 328 条。
 
 | 名称 | 类型 | Dot 的具体角色 | 出处 |
 | --- | --- | --- | --- |
@@ -331,3 +331,4 @@
 | echo-dot-bridge | community_project | 说一句 Hey Dot 或 Hello Dot，等灯环亮起并接通，就可以用中文和 ChatGPT Dot 对话。短按圆点键也能接通或挂断。 | [来源](https://github.com/peterpanbuilds/echo-dot-bridge) |
 | mcp-workspace-gateway-cf | building_block | 将 ChatGPT Dot 转为 Magpie 模型供应商的极简单人 Cloudflare Workers 方案，供 Codex、DSH、OpenCode 等本地 Agent 客户端直接使用。 | [来源](https://github.com/moblc/mcp-workspace-gateway-cf) |
 | migpie-dot | community_project | 用你自己的 ChatGPT（Codex）账号，在 Magpie 里直接使用 ChatGPT Dot 模型，自带本地转发网关和测试页。 | [来源](https://github.com/XiYan233/migpie-dot) |
+| agent-roundtable | building_block | Choose the setup text preset: Claude Duet, ChatGPT Dot, Grok Bot or Generic MCP client. | [来源](https://github.com/cxkki/agent-roundtable) |
