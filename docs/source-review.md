@@ -2148,3 +2148,24 @@
 - README: https://github.com/cxkki/agent-roundtable/blob/a0ce6a362416863435afd64ba03b0f84b68eda41/README.md
 - Inspected paths: README only; no code review
 - Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## NattapartEatneaten/ai-usage-menubar
+
+- Commit: `b3841b6a65296ad865c8f250183570cfe5acfa11`
+- README: https://github.com/NattapartEatneaten/ai-usage-menubar/blob/b3841b6a65296ad865c8f250183570cfe5acfa11/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## bannyag7338-ship-it/dot-for-paseo
+
+- Commit: `0a2e0a7723784ee080b487f6fc343a7c499afe11`
+- README: https://github.com/bannyag7338-ship-it/dot-for-paseo/blob/0a2e0a7723784ee080b487f6fc343a7c499afe11/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## dinoll/agent-hub
+
+- Commit: `593c78194eccadcbcaebd5e25a2c913202c721f3`
+- README: https://github.com/dinoll/agent-hub/blob/593c78194eccadcbcaebd5e25a2c913202c721f3/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.

@@ -1,6 +1,6 @@
 # Awesome Dot 收录清单
 
-更新日期：2026-12-16。共 328 条。
+更新日期：2026-12-17。共 331 条。
 
 | 名称 | 类型 | Dot 的具体角色 | 出处 |
 | --- | --- | --- | --- |
@@ -332,3 +332,6 @@
 | mcp-workspace-gateway-cf | building_block | 将 ChatGPT Dot 转为 Magpie 模型供应商的极简单人 Cloudflare Workers 方案，供 Codex、DSH、OpenCode 等本地 Agent 客户端直接使用。 | [来源](https://github.com/moblc/mcp-workspace-gateway-cf) |
 | migpie-dot | community_project | 用你自己的 ChatGPT（Codex）账号，在 Magpie 里直接使用 ChatGPT Dot 模型，自带本地转发网关和测试页。 | [来源](https://github.com/XiYan233/migpie-dot) |
 | agent-roundtable | building_block | Choose the setup text preset: Claude Duet, ChatGPT Dot, Grok Bot or Generic MCP client. | [来源](https://github.com/cxkki/agent-roundtable) |
+| ai-usage-menubar | community_project | with a refined dark frosted Liquid Glass interface for tracking real-time AI subscription quotas across Claude, Codex / ChatGPT Dots, and Gemini / Antigravity. | [来源](https://github.com/NattapartEatneaten/ai-usage-menubar) |
+| dot-for-paseo | community_project | Chat with your own ChatGPT Dot in Paseo. | [来源](https://github.com/bannyag7338-ship-it/dot-for-paseo) |
+| agent-hub | community_project | Orca sessions, Claude Code (app and terminal), Codex, Antigravity, Gemini CLI, Cursor, Kimi Code, Pickle, Meta Muse, Aside and ChatGPT Dots. | [来源](https://github.com/dinoll/agent-hub) |

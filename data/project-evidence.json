@@ -4543,6 +4543,48 @@
       "readmeUrl": "https://github.com/cxkki/agent-roundtable/blob/a0ce6a362416863435afd64ba03b0f84b68eda41/README.md",
       "readmeSha256": "5c5930f3e133ecdc74cd76aa41be94223d1978fcae8bd132e8965fd62d647154",
       "files": []
+    },
+    {
+      "repository": "NattapartEatneaten/ai-usage-menubar",
+      "repositoryId": 1500137928,
+      "description": "Minimal Glass macOS Menu Bar app for tracking Claude, Codex / ChatGPT Dots, and Gemini / Antigravity quotas",
+      "url": "https://github.com/NattapartEatneaten/ai-usage-menubar",
+      "stars": 0,
+      "updatedAt": "2026-12-17T05:02:16Z",
+      "license": "MIT",
+      "commit": "b3841b6a65296ad865c8f250183570cfe5acfa11",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/NattapartEatneaten/ai-usage-menubar/blob/b3841b6a65296ad865c8f250183570cfe5acfa11/README.md",
+      "readmeSha256": "afd705478491edac1274e249587c072a1a701acba004dfaf4bbbeca5a3740197",
+      "files": []
+    },
+    {
+      "repository": "bannyag7338-ship-it/dot-for-paseo",
+      "repositoryId": 1500051058,
+      "description": "Chat with your ChatGPT Dot from Paseo on Windows. Unofficial.",
+      "url": "https://github.com/bannyag7338-ship-it/dot-for-paseo",
+      "stars": 0,
+      "updatedAt": "2026-12-17T02:23:05Z",
+      "license": "MIT",
+      "commit": "0a2e0a7723784ee080b487f6fc343a7c499afe11",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/bannyag7338-ship-it/dot-for-paseo/blob/0a2e0a7723784ee080b487f6fc343a7c499afe11/README.md",
+      "readmeSha256": "5de97a2fb2b2a399e944d6d07477c4d6697233fb857e86028a31144853af2a89",
+      "files": []
+    },
+    {
+      "repository": "dinoll/agent-hub",
+      "repositoryId": 1497498638,
+      "description": "agent-hub: multi-agent chatroom (fork of beyondworks/aigit) with a collaborative workflow layer — parallel work, cross-review, synthesis. Orchestrated by Muse.",
+      "url": "https://github.com/dinoll/agent-hub",
+      "stars": 0,
+      "updatedAt": "2026-12-17T05:10:10Z",
+      "license": "MIT",
+      "commit": "593c78194eccadcbcaebd5e25a2c913202c721f3",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/dinoll/agent-hub/blob/593c78194eccadcbcaebd5e25a2c913202c721f3/README.md",
+      "readmeSha256": "ef649fad520ebd97fb5f22afd5c97157d7302b661adfba6c7df6e68cbdc6ad2a",
+      "files": []
     }
   ]
 }
