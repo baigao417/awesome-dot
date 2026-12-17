@@ -4585,6 +4585,76 @@
       "readmeUrl": "https://github.com/dinoll/agent-hub/blob/593c78194eccadcbcaebd5e25a2c913202c721f3/README.md",
       "readmeSha256": "ef649fad520ebd97fb5f22afd5c97157d7302b661adfba6c7df6e68cbdc6ad2a",
       "files": []
+    },
+    {
+      "repository": "Vladimir-Human/dot-harness",
+      "repositoryId": 1500352275,
+      "description": "Unofficial local Node >=24.15 CLI & Agent Skill for working with all GPT models via OpenAI Dots parallel subagents (manual handoff): screened packs, WAL queue, watcher & SHA-256 verification.",
+      "url": "https://github.com/Vladimir-Human/dot-harness",
+      "stars": 0,
+      "updatedAt": "2026-12-17T17:25:29Z",
+      "license": "MIT",
+      "commit": "2453a495df789efafef8d7ee1ff0f00cc2d3c3a9",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/Vladimir-Human/dot-harness/blob/2453a495df789efafef8d7ee1ff0f00cc2d3c3a9/README.md",
+      "readmeSha256": "1af00d21f33afd1a97af98e4d33262507ef31fd723836d0b9e00908cfbca8de7",
+      "files": []
+    },
+    {
+      "repository": "iang0h/dot-crew",
+      "repositoryId": 1500698766,
+      "description": "Copy-and-paste ChatGPT Dot prompts for two or six agents. Check a draft, plan a project and measure visible usage. No install required.",
+      "url": "https://github.com/iang0h/dot-crew",
+      "stars": 1,
+      "updatedAt": "2026-12-17T14:30:41Z",
+      "license": "NOASSERTION",
+      "commit": "ec6d1c8ce703a4dd8cb3ddf78917b21b09dbeecf",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/iang0h/dot-crew/blob/ec6d1c8ce703a4dd8cb3ddf78917b21b09dbeecf/README.md",
+      "readmeSha256": "84b172dcc2ecf9f3baa95bf56db3a0d300ba8fb52292d79dfed02141faf40e6b",
+      "files": []
+    },
+    {
+      "repository": "infycat/codex-unlimit",
+      "repositoryId": 1500752115,
+      "description": "Zero-tunnel, 0%-5h/7d-quota local OpenAI API (127.0.0.1:8787), Codex Desktop 0.177+ Bridge & Web Workbench for OpenAI Dot (GPT-6.3 Astra / Ultra / Persistent & 2x-7x Parallel Subagents)",
+      "url": "https://github.com/infycat/codex-unlimit",
+      "stars": 0,
+      "updatedAt": "2026-12-17T14:50:04Z",
+      "license": "MIT",
+      "commit": "a92c499bfc1f4cef1275f1d2918c00d05c40d518",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/infycat/codex-unlimit/blob/a92c499bfc1f4cef1275f1d2918c00d05c40d518/README.md",
+      "readmeSha256": "c96a80896d50d7df049a74fab6f77fea1219a18aefe38276a59a8f2174980535",
+      "files": []
+    },
+    {
+      "repository": "Jay-oldwang/dot-framework",
+      "repositoryId": 1500622703,
+      "description": "Dot Framework · 用 Markdown 管理 ChatGPT Dot 的团队分工、工作记录、成果版本和跨会话交接。 | A Markdown framework for ChatGPT Dot to coordinate agents, track decisions, preserve drafts and resume work across chats.",
+      "url": "https://github.com/Jay-oldwang/dot-framework",
+      "stars": 0,
+      "updatedAt": "2026-12-17T17:06:40Z",
+      "license": "NOASSERTION",
+      "commit": "763bcdcc8ca7ef6ee270ddba33bd52540aec8819",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/Jay-oldwang/dot-framework/blob/763bcdcc8ca7ef6ee270ddba33bd52540aec8819/README.md",
+      "readmeSha256": "2e9e1b80b59d9a8b75d45ccbd65ac1d53517cb1a96a4b9de67d3790ba67bcb1f",
+      "files": []
+    },
+    {
+      "repository": "Junhan2/dastra",
+      "repositoryId": 1500936531,
+      "description": "Ask GPT-6.2 Astra for a second opinion from Claude Code, through your ChatGPT dot.",
+      "url": "https://github.com/Junhan2/dastra",
+      "stars": 0,
+      "updatedAt": "2026-12-17T16:34:42Z",
+      "license": "MIT",
+      "commit": "f6ab631514e896856c8642b8c4430466ea466599",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/Junhan2/dastra/blob/f6ab631514e896856c8642b8c4430466ea466599/README.md",
+      "readmeSha256": "45e3114f9d62486efc8ba1a5562a4731a36b196cc79077bc66283eddaae007da",
+      "files": []
     }
   ]
 }

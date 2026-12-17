@@ -2169,3 +2169,38 @@
 - README: https://github.com/dinoll/agent-hub/blob/593c78194eccadcbcaebd5e25a2c913202c721f3/README.md
 - Inspected paths: README only; no code review
 - Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## Vladimir-Human/dot-harness
+
+- Commit: `2453a495df789efafef8d7ee1ff0f00cc2d3c3a9`
+- README: https://github.com/Vladimir-Human/dot-harness/blob/2453a495df789efafef8d7ee1ff0f00cc2d3c3a9/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## iang0h/dot-crew
+
+- Commit: `ec6d1c8ce703a4dd8cb3ddf78917b21b09dbeecf`
+- README: https://github.com/iang0h/dot-crew/blob/ec6d1c8ce703a4dd8cb3ddf78917b21b09dbeecf/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## infycat/codex-unlimit
+
+- Commit: `a92c499bfc1f4cef1275f1d2918c00d05c40d518`
+- README: https://github.com/infycat/codex-unlimit/blob/a92c499bfc1f4cef1275f1d2918c00d05c40d518/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## Jay-oldwang/dot-framework
+
+- Commit: `763bcdcc8ca7ef6ee270ddba33bd52540aec8819`
+- README: https://github.com/Jay-oldwang/dot-framework/blob/763bcdcc8ca7ef6ee270ddba33bd52540aec8819/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## Junhan2/dastra
+
+- Commit: `f6ab631514e896856c8642b8c4430466ea466599`
+- README: https://github.com/Junhan2/dastra/blob/f6ab631514e896856c8642b8c4430466ea466599/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.

@@ -1,6 +1,6 @@
 # Awesome Dot 收录清单
 
-更新日期：2026-12-17。共 331 条。
+更新日期：2026-12-17。共 336 条。
 
 | 名称 | 类型 | Dot 的具体角色 | 出处 |
 | --- | --- | --- | --- |
@@ -335,3 +335,8 @@
 | ai-usage-menubar | community_project | with a refined dark frosted Liquid Glass interface for tracking real-time AI subscription quotas across Claude, Codex / ChatGPT Dots, and Gemini / Antigravity. | [来源](https://github.com/NattapartEatneaten/ai-usage-menubar) |
 | dot-for-paseo | community_project | Chat with your own ChatGPT Dot in Paseo. | [来源](https://github.com/bannyag7338-ship-it/dot-for-paseo) |
 | agent-hub | community_project | Orca sessions, Claude Code (app and terminal), Codex, Antigravity, Gemini CLI, Cursor, Kimi Code, Pickle, Meta Muse, Aside and ChatGPT Dots. | [来源](https://github.com/dinoll/agent-hub) |
+| dot-harness | community_project | Work with all GPT models (GPT-6.3 Astra Max / Persistent, GPT-6.2, and the rest of the GPT lineup) in parallel through OpenAI Dots (chatgpt.com/dots) without burning your local Codex CLI 5h/weekly quota. | [来源](https://github.com/Vladimir-Human/dot-harness) |
+| dot-crew | task_template | You need a ChatGPT dot with internal delegation available. | [来源](https://github.com/iang0h/dot-crew) |
+| codex-unlimit | building_block | l, 0%-Codex-Quota Local OpenAI API Gateway ( Native Codex Desktop Bridge (0.174+ / 0.177+), and Codex Web Workbench for OpenAI Dot (GPT-6.3 Astra / Ultra / Persistent & 2x–7x Parallel Subagents). | [来源](https://github.com/infycat/codex-unlimit) |
+| dot-framework | task_template | 用 ChatGPT Dot 组建 AI 团队，换了人也能接着做。 | [来源](https://github.com/Jay-oldwang/dot-framework) |
+| dastra | community_project | Claude Code 에서 ChatGPT Dot 을 거쳐 GPT-6.2 Astra 에게 의견을 받는 플러그인 | [来源](https://github.com/Junhan2/dastra) |
