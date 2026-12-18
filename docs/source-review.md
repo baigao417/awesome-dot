@@ -2204,3 +2204,10 @@
 - README: https://github.com/Junhan2/dastra/blob/f6ab631514e896856c8642b8c4430466ea466599/README.md
 - Inspected paths: README only; no code review
 - Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## dan-dr/dots-headless-computer
+
+- Commit: `042cbec3cc06565aabf3220f547d5fd7421d0260`
+- README: https://github.com/dan-dr/dots-headless-computer/blob/042cbec3cc06565aabf3220f547d5fd7421d0260/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.

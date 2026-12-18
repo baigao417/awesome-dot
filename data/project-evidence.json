@@ -4655,6 +4655,20 @@
       "readmeUrl": "https://github.com/Junhan2/dastra/blob/f6ab631514e896856c8642b8c4430466ea466599/README.md",
       "readmeSha256": "45e3114f9d62486efc8ba1a5562a4731a36b196cc79077bc66283eddaae007da",
       "files": []
+    },
+    {
+      "repository": "dan-dr/dots-headless-computer",
+      "repositoryId": 1500988218,
+      "description": "Give your existing ChatGPT dot a Linux server it can use without the Codex desktop app.",
+      "url": "https://github.com/dan-dr/dots-headless-computer",
+      "stars": 0,
+      "updatedAt": "2026-12-18T01:05:14Z",
+      "license": "MIT",
+      "commit": "042cbec3cc06565aabf3220f547d5fd7421d0260",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/dan-dr/dots-headless-computer/blob/042cbec3cc06565aabf3220f547d5fd7421d0260/README.md",
+      "readmeSha256": "9689c258477454d21561fb22e852eace708a320b3d395a3678c2dfd34dac608b",
+      "files": []
     }
   ]
 }

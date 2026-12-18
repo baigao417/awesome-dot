@@ -1,6 +1,6 @@
 # Awesome Dot 收录清单
 
-更新日期：2026-12-17。共 336 条。
+更新日期：2026-12-18。共 337 条。
 
 | 名称 | 类型 | Dot 的具体角色 | 出处 |
 | --- | --- | --- | --- |
@@ -340,3 +340,4 @@
 | codex-unlimit | building_block | l, 0%-Codex-Quota Local OpenAI API Gateway ( Native Codex Desktop Bridge (0.174+ / 0.177+), and Codex Web Workbench for OpenAI Dot (GPT-6.3 Astra / Ultra / Persistent & 2x–7x Parallel Subagents). | [来源](https://github.com/infycat/codex-unlimit) |
 | dot-framework | task_template | 用 ChatGPT Dot 组建 AI 团队，换了人也能接着做。 | [来源](https://github.com/Jay-oldwang/dot-framework) |
 | dastra | community_project | Claude Code 에서 ChatGPT Dot 을 거쳐 GPT-6.2 Astra 에게 의견을 받는 플러그인 | [来源](https://github.com/Junhan2/dastra) |
+| dots-headless-computer | building_block | Give your existing ChatGPT dot a Linux server where it can run commands and work with files. | [来源](https://github.com/dan-dr/dots-headless-computer) |
