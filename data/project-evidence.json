@@ -4669,6 +4669,48 @@
       "readmeUrl": "https://github.com/dan-dr/dots-headless-computer/blob/042cbec3cc06565aabf3220f547d5fd7421d0260/README.md",
       "readmeSha256": "9689c258477454d21561fb22e852eace708a320b3d395a3678c2dfd34dac608b",
       "files": []
+    },
+    {
+      "repository": "spryxa/spryxa-plugins",
+      "repositoryId": 1491733624,
+      "description": "Official Spryxa plugins for Claude (Code, Cowork, Duet), OpenAI (Codex, ChatGPT Dots), Google (Gemini CLI, Antigravity), and xAI (Grok Bot, Grok Build).",
+      "url": "https://github.com/spryxa/spryxa-plugins",
+      "stars": 0,
+      "updatedAt": "2026-12-18T17:44:16Z",
+      "license": "NOASSERTION",
+      "commit": "56eea41321a36071117ff592e9129f61fbdb271a",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/spryxa/spryxa-plugins/blob/56eea41321a36071117ff592e9129f61fbdb271a/README.md",
+      "readmeSha256": "c400f51085942b51be70dfe585f3fc577ae12b0bc1aaed0ba163c3bccf9fe259",
+      "files": []
+    },
+    {
+      "repository": "happy-fuckingday/DotDesk",
+      "repositoryId": 1501792570,
+      "description": "Unofficial Windows desktop pet for an existing ChatGPT Dot conversation. Source and build guide.",
+      "url": "https://github.com/happy-fuckingday/DotDesk",
+      "stars": 0,
+      "updatedAt": "2026-12-18T14:43:37Z",
+      "license": "NOASSERTION",
+      "commit": "68ae75729ce7456de199f624e31449e17fe90a1e",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/happy-fuckingday/DotDesk/blob/68ae75729ce7456de199f624e31449e17fe90a1e/README.md",
+      "readmeSha256": "9fbfdfdad74245ed55dc16f3925a94026fb546b23c8d03d612b6ada2d8d7ce30",
+      "files": []
+    },
+    {
+      "repository": "Kohei25-gif/nijilingo-reply",
+      "repositoryId": 1473001463,
+      "description": "メールの返信を、自分の代わりに書くプラグイン。上司には「承知いたしました」、友達には「りょ」。MUSE・ChatGPT・Claude で使えます。（無料）",
+      "url": "https://github.com/Kohei25-gif/nijilingo-reply",
+      "stars": 0,
+      "updatedAt": "2026-12-18T17:13:40Z",
+      "license": "NOASSERTION",
+      "commit": "8361c03b66f809d613192590b5fa97b9f60b25af",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/Kohei25-gif/nijilingo-reply/blob/8361c03b66f809d613192590b5fa97b9f60b25af/README.md",
+      "readmeSha256": "12836f616bb2aba57fc9ce026028b0a659b48e7f05d58eead942d8fd6857d03e",
+      "files": []
     }
   ]
 }

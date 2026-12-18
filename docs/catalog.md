@@ -1,6 +1,6 @@
 # Awesome Dot 收录清单
 
-更新日期：2026-12-18。共 337 条。
+更新日期：2026-12-18。共 340 条。
 
 | 名称 | 类型 | Dot 的具体角色 | 出处 |
 | --- | --- | --- | --- |
@@ -341,3 +341,6 @@
 | dot-framework | task_template | 用 ChatGPT Dot 组建 AI 团队，换了人也能接着做。 | [来源](https://github.com/Jay-oldwang/dot-framework) |
 | dastra | community_project | Claude Code 에서 ChatGPT Dot 을 거쳐 GPT-6.2 Astra 에게 의견을 받는 플러그인 | [来源](https://github.com/Junhan2/dastra) |
 | dots-headless-computer | building_block | Give your existing ChatGPT dot a Linux server where it can run commands and work with files. | [来源](https://github.com/dan-dr/dots-headless-computer) |
+| spryxa-plugins | building_block | Official plugins connecting Claude (Code, Cowork, Duet), OpenAI (Codex, ChatGPT Dots), Google (Gemini CLI, Antigravity), and xAI (Grok Bot, Grok Build) to Spryxa via Spryxa's Streamable HTTP MCP server ( | [来源](https://github.com/spryxa/spryxa-plugins) |
+| DotDesk | tutorial | 在 Windows 桌宠的小面板里接着聊你已有的 ChatGPT Dot 私聊，不用另开聊天。DotDesk 是非官方工具，使用 WebView2 打开同一会话，不需要 API Key。 | [来源](https://github.com/happy-fuckingday/DotDesk) |
+| nijilingo-reply | building_block | The cloud edition runs inside your AI agent's own cloud workspace (MUSE, ChatGPT dots, Claude Duet) and keeps your data in your own Google Drive; once a week it sends usage numbers (no text, names or addresses) to the operator. | [来源](https://github.com/Kohei25-gif/nijilingo-reply) |

@@ -2211,3 +2211,24 @@
 - README: https://github.com/dan-dr/dots-headless-computer/blob/042cbec3cc06565aabf3220f547d5fd7421d0260/README.md
 - Inspected paths: README only; no code review
 - Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## spryxa/spryxa-plugins
+
+- Commit: `56eea41321a36071117ff592e9129f61fbdb271a`
+- README: https://github.com/spryxa/spryxa-plugins/blob/56eea41321a36071117ff592e9129f61fbdb271a/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## happy-fuckingday/DotDesk
+
+- Commit: `68ae75729ce7456de199f624e31449e17fe90a1e`
+- README: https://github.com/happy-fuckingday/DotDesk/blob/68ae75729ce7456de199f624e31449e17fe90a1e/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## Kohei25-gif/nijilingo-reply
+
+- Commit: `8361c03b66f809d613192590b5fa97b9f60b25af`
+- README: https://github.com/Kohei25-gif/nijilingo-reply/blob/8361c03b66f809d613192590b5fa97b9f60b25af/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
