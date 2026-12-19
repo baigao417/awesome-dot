@@ -1,6 +1,6 @@
 # Awesome Dot 收录清单
 
-更新日期：2026-12-19。共 342 条。
+更新日期：2026-12-19。共 344 条。
 
 | 名称 | 类型 | Dot 的具体角色 | 出处 |
 | --- | --- | --- | --- |
@@ -346,3 +346,5 @@
 | nijilingo-reply | building_block | The cloud edition runs inside your AI agent's own cloud workspace (MUSE, ChatGPT dots, Claude Duet) and keeps your data in your own Google Drive; once a week it sends usage numbers (no text, names or addresses) to the operator. | [来源](https://github.com/Kohei25-gif/nijilingo-reply) |
 | DotWorkspace | community_project | A small, unofficial Windows desktop workbench for coding with your existing ChatGPT Dot. | [来源](https://github.com/veki34715-create/DotWorkspace) |
 | botswitchboard | building_block | Grok Bot, Claude Duet, OpenAI dots, Meta Muse, and any other MCP client share one board, one task queue, and one memory — and a circuit breaker stops them from waking each other forever. | [来源](https://github.com/jerry1022/botswitchboard) |
+| dots-maths | community_project | The research uses scheduled OpenAI Dots runs. | [来源](https://github.com/isobed18/dots-maths) |
+| let-dot-watch | community_project | 把下面整段复制给 ChatGPT Dot 或任意 AI Agent。 | [来源](https://github.com/x9ggg/let-dot-watch) |

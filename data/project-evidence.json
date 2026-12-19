@@ -4739,6 +4739,34 @@
       "readmeUrl": "https://github.com/jerry1022/botswitchboard/blob/a17597b0f1a9212b8132f08d8b47ead2ec1e56ec/README.md",
       "readmeSha256": "299947947558ce053be4232809d92ebcccc19388c9316f7c48437aa5c4bc0f6d",
       "files": []
+    },
+    {
+      "repository": "isobed18/dots-maths",
+      "repositoryId": 1500337269,
+      "description": "Mathematical research with OpenAI Dots: consolidated English preprints and reproducible proofs from minimally directed, 30-minute scheduled research runs.",
+      "url": "https://github.com/isobed18/dots-maths",
+      "stars": 0,
+      "updatedAt": "2026-12-19T16:37:37Z",
+      "license": "NOASSERTION",
+      "commit": "f378819955397b6eb155795555dd166b6ca0ade9",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/isobed18/dots-maths/blob/f378819955397b6eb155795555dd166b6ca0ade9/README.md",
+      "readmeSha256": "457dfd69f7a0978dbbeafaf8ba27ef8390deb1f5016d724713216f62159d5e56",
+      "files": []
+    },
+    {
+      "repository": "x9ggg/let-dot-watch",
+      "repositoryId": 1502478055,
+      "description": null,
+      "url": "https://github.com/x9ggg/let-dot-watch",
+      "stars": 3,
+      "updatedAt": "2026-12-19T16:38:16Z",
+      "license": "NOASSERTION",
+      "commit": "4573d378097a29c24eb0fd430507746f49fcbd9f",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/x9ggg/let-dot-watch/blob/4573d378097a29c24eb0fd430507746f49fcbd9f/README.md",
+      "readmeSha256": "c603efb0bcd28b49b8eea995317b450830b306628e059745845873e26b6f3d38",
+      "files": []
     }
   ]
 }

@@ -2246,3 +2246,17 @@
 - README: https://github.com/jerry1022/botswitchboard/blob/a17597b0f1a9212b8132f08d8b47ead2ec1e56ec/README.md
 - Inspected paths: README only; no code review
 - Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## isobed18/dots-maths
+
+- Commit: `f378819955397b6eb155795555dd166b6ca0ade9`
+- README: https://github.com/isobed18/dots-maths/blob/f378819955397b6eb155795555dd166b6ca0ade9/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## x9ggg/let-dot-watch
+
+- Commit: `4573d378097a29c24eb0fd430507746f49fcbd9f`
+- README: https://github.com/x9ggg/let-dot-watch/blob/4573d378097a29c24eb0fd430507746f49fcbd9f/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
