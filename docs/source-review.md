@@ -2232,3 +2232,17 @@
 - README: https://github.com/Kohei25-gif/nijilingo-reply/blob/8361c03b66f809d613192590b5fa97b9f60b25af/README.md
 - Inspected paths: README only; no code review
 - Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## veki34715-create/DotWorkspace
+
+- Commit: `78e050e88f102c5305c6dcf43b2f566f862451cd`
+- README: https://github.com/veki34715-create/DotWorkspace/blob/78e050e88f102c5305c6dcf43b2f566f862451cd/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## jerry1022/botswitchboard
+
+- Commit: `a17597b0f1a9212b8132f08d8b47ead2ec1e56ec`
+- README: https://github.com/jerry1022/botswitchboard/blob/a17597b0f1a9212b8132f08d8b47ead2ec1e56ec/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.

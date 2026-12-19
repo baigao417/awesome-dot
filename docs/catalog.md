@@ -1,6 +1,6 @@
 # Awesome Dot 收录清单
 
-更新日期：2026-12-18。共 340 条。
+更新日期：2026-12-19。共 342 条。
 
 | 名称 | 类型 | Dot 的具体角色 | 出处 |
 | --- | --- | --- | --- |
@@ -344,3 +344,5 @@
 | spryxa-plugins | building_block | Official plugins connecting Claude (Code, Cowork, Duet), OpenAI (Codex, ChatGPT Dots), Google (Gemini CLI, Antigravity), and xAI (Grok Bot, Grok Build) to Spryxa via Spryxa's Streamable HTTP MCP server ( | [来源](https://github.com/spryxa/spryxa-plugins) |
 | DotDesk | tutorial | 在 Windows 桌宠的小面板里接着聊你已有的 ChatGPT Dot 私聊，不用另开聊天。DotDesk 是非官方工具，使用 WebView2 打开同一会话，不需要 API Key。 | [来源](https://github.com/happy-fuckingday/DotDesk) |
 | nijilingo-reply | building_block | The cloud edition runs inside your AI agent's own cloud workspace (MUSE, ChatGPT dots, Claude Duet) and keeps your data in your own Google Drive; once a week it sends usage numbers (no text, names or addresses) to the operator. | [来源](https://github.com/Kohei25-gif/nijilingo-reply) |
+| DotWorkspace | community_project | A small, unofficial Windows desktop workbench for coding with your existing ChatGPT Dot. | [来源](https://github.com/veki34715-create/DotWorkspace) |
+| botswitchboard | building_block | Grok Bot, Claude Duet, OpenAI dots, Meta Muse, and any other MCP client share one board, one task queue, and one memory — and a circuit breaker stops them from waking each other forever. | [来源](https://github.com/jerry1022/botswitchboard) |

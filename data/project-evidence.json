@@ -4711,6 +4711,34 @@
       "readmeUrl": "https://github.com/Kohei25-gif/nijilingo-reply/blob/8361c03b66f809d613192590b5fa97b9f60b25af/README.md",
       "readmeSha256": "12836f616bb2aba57fc9ce026028b0a659b48e7f05d58eead942d8fd6857d03e",
       "files": []
+    },
+    {
+      "repository": "veki34715-create/DotWorkspace",
+      "repositoryId": 1502731402,
+      "description": "A Windows coding workbench for reviewing and applying changes from your ChatGPT Dot.",
+      "url": "https://github.com/veki34715-create/DotWorkspace",
+      "stars": 0,
+      "updatedAt": "2026-12-19T01:19:26Z",
+      "license": "MIT",
+      "commit": "78e050e88f102c5305c6dcf43b2f566f862451cd",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/veki34715-create/DotWorkspace/blob/78e050e88f102c5305c6dcf43b2f566f862451cd/README.md",
+      "readmeSha256": "804ae356e5ee1ce5a0eefb9ac818f18adc4b86593636783e39e3da6719da26f5",
+      "files": []
+    },
+    {
+      "repository": "jerry1022/botswitchboard",
+      "repositoryId": 1501679783,
+      "description": "Self-hosted MCP switchboard for Claude, Codex, Cursor, Grok Bot, Orca, OpenClaw & Hermes Agent: shared board, tasks & memory, anti-loop circuit breaker, 8-bit virtual office, macOS .dmg.",
+      "url": "https://github.com/jerry1022/botswitchboard",
+      "stars": 0,
+      "updatedAt": "2026-12-19T04:28:48Z",
+      "license": "MIT",
+      "commit": "a17597b0f1a9212b8132f08d8b47ead2ec1e56ec",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/jerry1022/botswitchboard/blob/a17597b0f1a9212b8132f08d8b47ead2ec1e56ec/README.md",
+      "readmeSha256": "299947947558ce053be4232809d92ebcccc19388c9316f7c48437aa5c4bc0f6d",
+      "files": []
     }
   ]
 }
