@@ -4767,6 +4767,76 @@
       "readmeUrl": "https://github.com/x9ggg/let-dot-watch/blob/4573d378097a29c24eb0fd430507746f49fcbd9f/README.md",
       "readmeSha256": "c603efb0bcd28b49b8eea995317b450830b306628e059745845873e26b6f3d38",
       "files": []
+    },
+    {
+      "repository": "canyrtcn/chatgpt-dot-orb",
+      "repositoryId": 1503823817,
+      "description": "Lightweight, tray-only always-on-top floating voice orb for instant one-click ChatGPT Dot calls on Windows, macOS (with optional Dynamic Island mode), and Linux.",
+      "url": "https://github.com/canyrtcn/chatgpt-dot-orb",
+      "stars": 3,
+      "updatedAt": "2026-12-20T02:48:17Z",
+      "license": "MIT",
+      "commit": "97a02c312cefff77d51a79482a026674d4fb373f",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/canyrtcn/chatgpt-dot-orb/blob/97a02c312cefff77d51a79482a026674d4fb373f/README.md",
+      "readmeSha256": "925c8d6ec253c3516a0cf6894fb08f01f8c7df9a0b9a4cc8bc3f418ea1b3d702",
+      "files": []
+    },
+    {
+      "repository": "remriel/Musedot",
+      "repositoryId": 1484077883,
+      "description": "One prompt, two conversations. Compare Muse and ChatGPT Dot side by side in Chrome or Edge.",
+      "url": "https://github.com/remriel/Musedot",
+      "stars": 0,
+      "updatedAt": "2026-12-20T04:45:40Z",
+      "license": "MIT",
+      "commit": "baa4c40b1eff4e4669df2fe8c37be538e909b91d",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/remriel/Musedot/blob/baa4c40b1eff4e4669df2fe8c37be538e909b91d/README.md",
+      "readmeSha256": "1ca3b3089f9104033a646d1e93a09729b9ae6d5265339313f2ddafcac41dd261",
+      "files": []
+    },
+    {
+      "repository": "panaversity/learn-composable-ai-workers",
+      "repositoryId": 1493027574,
+      "description": "Build Composable AI Workers: Part III of the AI-Native Founders Academy. Turn your ambient worker into reusable bricks for identity, browser, computer, memory, tools and payments, then build worker after worker in any industry. A blueprint for an AI worker factory. Prepares you for PCSF-P.",
+      "url": "https://github.com/panaversity/learn-composable-ai-workers",
+      "stars": 3,
+      "updatedAt": "2026-12-20T00:07:09Z",
+      "license": "MIT",
+      "commit": "3b71b4da90cb052f4f72ca32fe07038351745fa2",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/panaversity/learn-composable-ai-workers/blob/3b71b4da90cb052f4f72ca32fe07038351745fa2/README.md",
+      "readmeSha256": "3f3556423e27a712df13857fbd828dffd72a4155dc8ccda791d0ee39b45f656e",
+      "files": []
+    },
+    {
+      "repository": "panaversity/learn-ambient-ai-workers",
+      "repositoryId": 1494993090,
+      "description": "Build Ambient AI Workers: Part II of the AI-Native Founders Academy. Build an always-on worker that finds and does work on its own, switch it between AI models without losing anything, and benchmark it against the market leaders. Built on Pi Durable, Cloudflare and MCP. Prepares you for PCSF-F.",
+      "url": "https://github.com/panaversity/learn-ambient-ai-workers",
+      "stars": 3,
+      "updatedAt": "2026-12-20T00:05:54Z",
+      "license": "MIT",
+      "commit": "3af295756320ab7f0aae67dc0ed1c4f72330c4b1",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/panaversity/learn-ambient-ai-workers/blob/3af295756320ab7f0aae67dc0ed1c4f72330c4b1/README.md",
+      "readmeSha256": "da237d8c417d1e6e3064fd3a6d20ede43dacff6ad096f6aae67761a455e1e427",
+      "files": []
+    },
+    {
+      "repository": "TorcConstruction/whereabouts",
+      "repositoryId": 1503857914,
+      "description": null,
+      "url": "https://github.com/TorcConstruction/whereabouts",
+      "stars": 0,
+      "updatedAt": "2026-12-20T01:43:50Z",
+      "license": "MIT",
+      "commit": "65ae4cb214fe47b928efc915bfb0eea880744cc5",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/TorcConstruction/whereabouts/blob/65ae4cb214fe47b928efc915bfb0eea880744cc5/README.md",
+      "readmeSha256": "ef4775d5d670103e76587ffed815ce42517b9890cb95d60e878b9011f4864940",
+      "files": []
     }
   ]
 }

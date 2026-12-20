@@ -1,6 +1,6 @@
 # Awesome Dot 收录清单
 
-更新日期：2026-12-19。共 344 条。
+更新日期：2026-12-20。共 349 条。
 
 | 名称 | 类型 | Dot 的具体角色 | 出处 |
 | --- | --- | --- | --- |
@@ -348,3 +348,8 @@
 | botswitchboard | building_block | Grok Bot, Claude Duet, OpenAI dots, Meta Muse, and any other MCP client share one board, one task queue, and one memory — and a circuit breaker stops them from waking each other forever. | [来源](https://github.com/jerry1022/botswitchboard) |
 | dots-maths | community_project | The research uses scheduled OpenAI Dots runs. | [来源](https://github.com/isobed18/dots-maths) |
 | let-dot-watch | community_project | 把下面整段复制给 ChatGPT Dot 或任意 AI Agent。 | [来源](https://github.com/x9ggg/let-dot-watch) |
+| chatgpt-dot-orb | community_project | ChatGPT Dot Orb is a minimal, tray-only desktop client for initiating voice conversations with ChatGPT Dot directly from any workspace. | [来源](https://github.com/canyrtcn/chatgpt-dot-orb) |
+| Musedot | task_template | Musedot puts Muse and your ChatGPT Dot in one browser workspace. | [来源](https://github.com/remriel/Musedot) |
+| learn-composable-ai-workers | building_block | Our ambitious goal is to build industry-specific AI products that meet or beat Anthropic’s Claude Duet and OpenAI Dots in their respective verticals, offering businesses greater flexibility, lower costs, and full control over their AI infr… | [来源](https://github.com/panaversity/learn-composable-ai-workers) |
+| learn-ambient-ai-workers | building_block | Our ambitious goal is to build industry-specific AI products that meet or beat Anthropic’s Claude Duet and OpenAI Dots in their respective verticals, offering businesses greater flexibility, lower costs, and full control over their AI infr… | [来源](https://github.com/panaversity/learn-ambient-ai-workers) |
+| whereabouts | building_block | For ChatGPT Dot, the MCP Event subscription itself is the geofence (userlocation stays the only tool). | [来源](https://github.com/TorcConstruction/whereabouts) |
