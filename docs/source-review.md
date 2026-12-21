@@ -2323,3 +2323,31 @@
 - README: https://github.com/mulsae/leaf-call-center/blob/5d4f0907e3d1008f2605ff2eedb02b0e961e196a/README.md
 - Inspected paths: README only; no code review
 - Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## chryzxc/openai-dot-adapter
+
+- Commit: `d0ef8fe979718d29019575adb555802d232b7240`
+- README: https://github.com/chryzxc/openai-dot-adapter/blob/d0ef8fe979718d29019575adb555802d232b7240/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## multivitamin-radium/DesktopWombat
+
+- Commit: `e3d329ba7dd5f72131b3c097013207add105b3f5`
+- README: https://github.com/multivitamin-radium/DesktopWombat/blob/e3d329ba7dd5f72131b3c097013207add105b3f5/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## DEVLlN/T3DotCode
+
+- Commit: `dd1eefeb9b30cc66f506a60783c547e2ff735839`
+- README: https://github.com/DEVLlN/T3DotCode/blob/dd1eefeb9b30cc66f506a60783c547e2ff735839/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## shauryamishra654123/sparks-desktop
+
+- Commit: `3bc79d4663bceb0911212ee1639bf780a3e37a67`
+- README: https://github.com/shauryamishra654123/sparks-desktop/blob/3bc79d4663bceb0911212ee1639bf780a3e37a67/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.

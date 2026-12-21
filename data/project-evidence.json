@@ -4893,6 +4893,62 @@
       "readmeUrl": "https://github.com/mulsae/leaf-call-center/blob/5d4f0907e3d1008f2605ff2eedb02b0e961e196a/README.md",
       "readmeSha256": "6c7a794f8b9ebc168770e01fc7cb28cfd8aaded3f7e3ad0ab0fdb555ba3abe03",
       "files": []
+    },
+    {
+      "repository": "chryzxc/openai-dot-adapter",
+      "repositoryId": 1500177961,
+      "description": "Unofficial ChatGPT Dot adapter for local API clients on Windows, Linux and macOS. Supports subsets of OpenAI and Anthropic APIs, with an optional Hermes Agent plugin.",
+      "url": "https://github.com/chryzxc/openai-dot-adapter",
+      "stars": 2,
+      "updatedAt": "2026-12-21T16:34:40Z",
+      "license": "MIT",
+      "commit": "d0ef8fe979718d29019575adb555802d232b7240",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/chryzxc/openai-dot-adapter/blob/d0ef8fe979718d29019575adb555802d232b7240/README.md",
+      "readmeSha256": "df67762ede8389b430c5c1774491da8e5b86fa03503e6000d2225fe951236165",
+      "files": []
+    },
+    {
+      "repository": "multivitamin-radium/DesktopWombat",
+      "repositoryId": 1505966984,
+      "description": "A cute interactive Windows desktop wombat with ChatGPT Dot integration.",
+      "url": "https://github.com/multivitamin-radium/DesktopWombat",
+      "stars": 0,
+      "updatedAt": "2026-12-21T19:26:00Z",
+      "license": "NOASSERTION",
+      "commit": "e3d329ba7dd5f72131b3c097013207add105b3f5",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/multivitamin-radium/DesktopWombat/blob/e3d329ba7dd5f72131b3c097013207add105b3f5/README.md",
+      "readmeSha256": "d3f84f493133bbbf3a8780c3d1d3e24d760c3e44216cff3e74af7740c929acd6",
+      "files": []
+    },
+    {
+      "repository": "DEVLlN/T3DotCode",
+      "repositoryId": 1504747497,
+      "description": "Unofficial ChatGPT Dot integration for T3 Code Stable and Nightly on macOS and Windows. Independent of T3 Tools and OpenAI.",
+      "url": "https://github.com/DEVLlN/T3DotCode",
+      "stars": 0,
+      "updatedAt": "2026-12-21T21:02:23Z",
+      "license": "MIT",
+      "commit": "dd1eefeb9b30cc66f506a60783c547e2ff735839",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/DEVLlN/T3DotCode/blob/dd1eefeb9b30cc66f506a60783c547e2ff735839/README.md",
+      "readmeSha256": "5a21db8e6db9a03f279a6c12bca644f9bcb8cfcb22a9228ba3ceb8b04095aef8",
+      "files": []
+    },
+    {
+      "repository": "shauryamishra654123/sparks-desktop",
+      "repositoryId": 1505948504,
+      "description": "Sparks Workspace — Installable desktop clone of OpenAI Dots built with Electron & the custom Stitch dark-mode UI, with GitHub Actions auto-builds for Windows, macOS, and Linux.",
+      "url": "https://github.com/shauryamishra654123/sparks-desktop",
+      "stars": 0,
+      "updatedAt": "2026-12-21T17:43:03Z",
+      "license": "NOASSERTION",
+      "commit": "3bc79d4663bceb0911212ee1639bf780a3e37a67",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/shauryamishra654123/sparks-desktop/blob/3bc79d4663bceb0911212ee1639bf780a3e37a67/README.md",
+      "readmeSha256": "fa6763a108598db7953e3c05e8e65a6f3297cdafbc1da092a4fd3a59658311f4",
+      "files": []
     }
   ]
 }

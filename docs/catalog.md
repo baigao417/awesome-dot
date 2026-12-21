@@ -1,6 +1,6 @@
 # Awesome Dot 收录清单
 
-更新日期：2026-12-21。共 353 条。
+更新日期：2026-12-21。共 357 条。
 
 | 名称 | 类型 | Dot 的具体角色 | 出处 |
 | --- | --- | --- | --- |
@@ -357,3 +357,7 @@
 | mail-by-dot-all | building_block | A lightweight Node.js Gmail SMTP server with local CLI and hosted MCP support, enabling OpenAI Dot and other AI agents to send emails through your Gmail account using app passwords, OAuth-protected endpoints, and secure credential manageme… | [来源](https://github.com/omitobi/mail-by-dot-all) |
 | quotatray | community_project | It tracks 20+ AI coding assistants, web agents, Coding Plans, and API balances — including Antigravity, ChatGPT & OpenAI Dots, xAI Grok / Grok Bot, Meta Muse, Claude Code, OpenAI Codex, Cursor, GitHub Copilot, Gemini CLI, Trae, Qoder, Work… | [来源](https://github.com/cxMACD/quotatray) |
 | leaf-call-center | community_project | Grok Bot 연락처, ChatGPT Dot, Claude Duet, 일반 ChatGPT·Grok·Claude 음성 대화 바로가기를 한 화면에서 엽니다. | [来源](https://github.com/mulsae/leaf-call-center) |
+| openai-dot-adapter | building_block | Use your ChatGPT Dot directly in Hermes Agent or connect another app through a local HTTP API. | [来源](https://github.com/chryzxc/openai-dot-adapter) |
+| DesktopWombat | community_project | Wake it with a hover, pet it, or open a conversation with your own ChatGPT Dot. | [来源](https://github.com/multivitamin-radium/DesktopWombat) |
+| T3DotCode | community_project | An unofficial ChatGPT Dot add-on for the T3 Code desktop app. | [来源](https://github.com/DEVLlN/T3DotCode) |
+| sparks-desktop | community_project | Installable desktop clone of OpenAI Dots built with Electron and your custom Stitch dark-mode UI. | [来源](https://github.com/shauryamishra654123/sparks-desktop) |
