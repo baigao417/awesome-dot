@@ -1,6 +1,6 @@
 # Awesome Dot 收录清单
 
-更新日期：2026-12-20。共 349 条。
+更新日期：2026-12-21。共 353 条。
 
 | 名称 | 类型 | Dot 的具体角色 | 出处 |
 | --- | --- | --- | --- |
@@ -353,3 +353,7 @@
 | learn-composable-ai-workers | building_block | Our ambitious goal is to build industry-specific AI products that meet or beat Anthropic’s Claude Duet and OpenAI Dots in their respective verticals, offering businesses greater flexibility, lower costs, and full control over their AI infr… | [来源](https://github.com/panaversity/learn-composable-ai-workers) |
 | learn-ambient-ai-workers | building_block | Our ambitious goal is to build industry-specific AI products that meet or beat Anthropic’s Claude Duet and OpenAI Dots in their respective verticals, offering businesses greater flexibility, lower costs, and full control over their AI infr… | [来源](https://github.com/panaversity/learn-ambient-ai-workers) |
 | whereabouts | building_block | For ChatGPT Dot, the MCP Event subscription itself is the geofence (userlocation stays the only tool). | [来源](https://github.com/TorcConstruction/whereabouts) |
+| wechat-dot-companion | community_project | 把微信私聊接到你已有的 OpenAI dot。出门时在微信里聊，回到电脑上可以查原文、接着聊。 | [来源](https://github.com/liyuanshengcai/wechat-dot-companion) |
+| mail-by-dot-all | building_block | A lightweight Node.js Gmail SMTP server with local CLI and hosted MCP support, enabling OpenAI Dot and other AI agents to send emails through your Gmail account using app passwords, OAuth-protected endpoints, and secure credential manageme… | [来源](https://github.com/omitobi/mail-by-dot-all) |
+| quotatray | community_project | It tracks 20+ AI coding assistants, web agents, Coding Plans, and API balances — including Antigravity, ChatGPT & OpenAI Dots, xAI Grok / Grok Bot, Meta Muse, Claude Code, OpenAI Codex, Cursor, GitHub Copilot, Gemini CLI, Trae, Qoder, Work… | [来源](https://github.com/cxMACD/quotatray) |
+| leaf-call-center | community_project | Grok Bot 연락처, ChatGPT Dot, Claude Duet, 일반 ChatGPT·Grok·Claude 음성 대화 바로가기를 한 화면에서 엽니다. | [来源](https://github.com/mulsae/leaf-call-center) |

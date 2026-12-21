@@ -4837,6 +4837,62 @@
       "readmeUrl": "https://github.com/TorcConstruction/whereabouts/blob/65ae4cb214fe47b928efc915bfb0eea880744cc5/README.md",
       "readmeSha256": "ef4775d5d670103e76587ffed815ce42517b9890cb95d60e878b9011f4864940",
       "files": []
+    },
+    {
+      "repository": "liyuanshengcai/wechat-dot-companion",
+      "repositoryId": 1505057332,
+      "description": "把微信私聊接到已有的 OpenAI dot，支持跨端文字记录、早报和本人主动通知。Self-hosted WeChat bridge with optional shared chat history.",
+      "url": "https://github.com/liyuanshengcai/wechat-dot-companion",
+      "stars": 0,
+      "updatedAt": "2026-12-21T02:45:28Z",
+      "license": "MIT",
+      "commit": "9bd8c603f5e58529acb18cca9706b8e75ebadf15",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/liyuanshengcai/wechat-dot-companion/blob/9bd8c603f5e58529acb18cca9706b8e75ebadf15/README.md",
+      "readmeSha256": "4128b5d508e51d43ea2271d9bc54e3a70229e682c76c26c23a032526e431f824",
+      "files": []
+    },
+    {
+      "repository": "omitobi/mail-by-dot-all",
+      "repositoryId": 1504963176,
+      "description": "A lightweight Node.js Gmail SMTP server with local CLI and hosted MCP support, enabling OpenAI Dot and other AI agents to send emails through your Gmail account using app passwords, OAuth-protected endpoints, and secure credential management.",
+      "url": "https://github.com/omitobi/mail-by-dot-all",
+      "stars": 0,
+      "updatedAt": "2026-12-21T00:49:23Z",
+      "license": "NOASSERTION",
+      "commit": "a5cf4020ae49d7b63ebc5da55158f7bcfbaab5c4",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/omitobi/mail-by-dot-all/blob/a5cf4020ae49d7b63ebc5da55158f7bcfbaab5c4/README.md",
+      "readmeSha256": "70b2a84a3f165a96cbdcd2e2bdc088e036ff4fe5b68b4e27c4bcacd6f1bc780c",
+      "files": []
+    },
+    {
+      "repository": "cxMACD/quotatray",
+      "repositoryId": 1491078401,
+      "description": "Frosted-glass local AI quota & Coding Plan monitor for Windows & macOS (MIT) - Antigravity, ChatGPT/Dots, Grok, Muse, Volcengine, Bailian, Claude, Codex, Trae, Qoder, Cursor. Bug feedback: 342175320@qq.com",
+      "url": "https://github.com/cxMACD/quotatray",
+      "stars": 0,
+      "updatedAt": "2026-12-21T04:01:48Z",
+      "license": "MIT",
+      "commit": "afecd4d1b1cd6c7412be7f11b8322e3ccfab61f6",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/cxMACD/quotatray/blob/afecd4d1b1cd6c7412be7f11b8322e3ccfab61f6/README.md",
+      "readmeSha256": "264b8f3718ffae99532bbbda903bef7cc6d96a4e9fd5470ab2ba7570b26af6a0",
+      "files": []
+    },
+    {
+      "repository": "mulsae/leaf-call-center",
+      "repositoryId": 1505048725,
+      "description": "An E Ink voice-call dashboard for Android and BOOX Leaf",
+      "url": "https://github.com/mulsae/leaf-call-center",
+      "stars": 0,
+      "updatedAt": "2026-12-21T04:27:40Z",
+      "license": "GPL-3.0",
+      "commit": "5d4f0907e3d1008f2605ff2eedb02b0e961e196a",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/mulsae/leaf-call-center/blob/5d4f0907e3d1008f2605ff2eedb02b0e961e196a/README.md",
+      "readmeSha256": "6c7a794f8b9ebc168770e01fc7cb28cfd8aaded3f7e3ad0ab0fdb555ba3abe03",
+      "files": []
     }
   ]
 }
