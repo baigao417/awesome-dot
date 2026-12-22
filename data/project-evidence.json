@@ -4949,6 +4949,34 @@
       "readmeUrl": "https://github.com/shauryamishra654123/sparks-desktop/blob/3bc79d4663bceb0911212ee1639bf780a3e37a67/README.md",
       "readmeSha256": "fa6763a108598db7953e3c05e8e65a6f3297cdafbc1da092a4fd3a59658311f4",
       "files": []
+    },
+    {
+      "repository": "WenyuChiou/reply-like-me",
+      "repositoryId": 1501724799,
+      "description": "Ask your AI agent \"Should I reply?\" and get an answer plus a draft in your voice. Email reply skill (SKILL.md) for Meta Muse, OpenAI dots, Grok Bot, Claude Duet, OpenClaw, Claude, ChatGPT and Gemini.",
+      "url": "https://github.com/WenyuChiou/reply-like-me",
+      "stars": 1,
+      "updatedAt": "2026-12-22T06:41:53Z",
+      "license": "MIT",
+      "commit": "a83d585dab16e933d8c9a27c1ce5912d42594fc4",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/WenyuChiou/reply-like-me/blob/a83d585dab16e933d8c9a27c1ce5912d42594fc4/README.md",
+      "readmeSha256": "47c28bbcd54a53d3d9367c3d164fac15a3dcdcc3af9a7ede478a1807bb66fbae",
+      "files": []
+    },
+    {
+      "repository": "phamson02/pebble-dots",
+      "repositoryId": 1504041497,
+      "description": "Dots for Pebble: message your ChatGPT Dot from a Pebble Time 2 (unofficial)",
+      "url": "https://github.com/phamson02/pebble-dots",
+      "stars": 0,
+      "updatedAt": "2026-12-22T05:38:12Z",
+      "license": "AGPL-3.0",
+      "commit": "195bf698fb4cdee0525594354105c4659610078c",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/phamson02/pebble-dots/blob/195bf698fb4cdee0525594354105c4659610078c/README.md",
+      "readmeSha256": "776b7cafe09fe06c8e987f187f51e62954319c231183b93d1deb6708202e050c",
+      "files": []
     }
   ]
 }

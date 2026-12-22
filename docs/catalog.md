@@ -1,6 +1,6 @@
 # Awesome Dot 收录清单
 
-更新日期：2026-12-21。共 357 条。
+更新日期：2026-12-22。共 359 条。
 
 | 名称 | 类型 | Dot 的具体角色 | 出处 |
 | --- | --- | --- | --- |
@@ -361,3 +361,5 @@
 | DesktopWombat | community_project | Wake it with a hover, pet it, or open a conversation with your own ChatGPT Dot. | [来源](https://github.com/multivitamin-radium/DesktopWombat) |
 | T3DotCode | community_project | An unofficial ChatGPT Dot add-on for the T3 Code desktop app. | [来源](https://github.com/DEVLlN/T3DotCode) |
 | sparks-desktop | community_project | Installable desktop clone of OpenAI Dots built with Electron and your custom Stitch dark-mode UI. | [来源](https://github.com/shauryamishra654123/sparks-desktop) |
+| reply-like-me | community_project | Ask your AI agent "Should I reply?" and get an answer plus a draft in your voice. Email reply skill (SKILL.md) for Meta Muse, OpenAI dots, Grok Bot, Claude Duet, OpenClaw, Claude, ChatGPT and Gemini. | [来源](https://github.com/WenyuChiou/reply-like-me) |
+| pebble-dots | community_project | Talk to your ChatGPT Dot from a Pebble Time 2 and read the reply on your wrist. | [来源](https://github.com/phamson02/pebble-dots) |
