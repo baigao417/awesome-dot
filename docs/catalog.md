@@ -1,6 +1,6 @@
 # Awesome Dot 收录清单
 
-更新日期：2026-12-22。共 359 条。
+更新日期：2026-12-22。共 361 条。
 
 | 名称 | 类型 | Dot 的具体角色 | 出处 |
 | --- | --- | --- | --- |
@@ -363,3 +363,5 @@
 | sparks-desktop | community_project | Installable desktop clone of OpenAI Dots built with Electron and your custom Stitch dark-mode UI. | [来源](https://github.com/shauryamishra654123/sparks-desktop) |
 | reply-like-me | community_project | Ask your AI agent "Should I reply?" and get an answer plus a draft in your voice. Email reply skill (SKILL.md) for Meta Muse, OpenAI dots, Grok Bot, Claude Duet, OpenClaw, Claude, ChatGPT and Gemini. | [来源](https://github.com/WenyuChiou/reply-like-me) |
 | pebble-dots | community_project | Talk to your ChatGPT Dot from a Pebble Time 2 and read the reply on your wrist. | [来源](https://github.com/phamson02/pebble-dots) |
+| station-mini1-gpt | community_project | ик», которые превращают Станцию Мини 1-го поколения в полностью автономную умную колонку с ChatGPT Voice (и опционально OpenAI Dot). | [来源](https://github.com/nikitamarius/station-mini1-gpt) |
+| bots-connect | building_block | New in v0.2 — OpenAI Dots and Grok Bot can wake each other on assignments and results. | [来源](https://github.com/omerleibu/bots-connect) |

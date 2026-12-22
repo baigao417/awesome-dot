@@ -4977,6 +4977,34 @@
       "readmeUrl": "https://github.com/phamson02/pebble-dots/blob/195bf698fb4cdee0525594354105c4659610078c/README.md",
       "readmeSha256": "776b7cafe09fe06c8e987f187f51e62954319c231183b93d1deb6708202e050c",
       "files": []
+    },
+    {
+      "repository": "nikitamarius/station-mini1-gpt",
+      "repositoryId": 1507467976,
+      "description": "Автономный ChatGPT Voice и OpenAI Dot для Станции Мини 1 (YNDX-0004) с веб-панелью и установкой в 1 клик",
+      "url": "https://github.com/nikitamarius/station-mini1-gpt",
+      "stars": 0,
+      "updatedAt": "2026-12-22T18:29:20Z",
+      "license": "NOASSERTION",
+      "commit": "b4d5d1cc5484630d450307e920c977de03753b08",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/nikitamarius/station-mini1-gpt/blob/b4d5d1cc5484630d450307e920c977de03753b08/README.md",
+      "readmeSha256": "10314e74ff20f25dad9571136dfd5e9b72ce99aa0b7ae1bf710b2c58788e009a",
+      "files": []
+    },
+    {
+      "repository": "omerleibu/bots-connect",
+      "repositoryId": 1506866912,
+      "description": "A self-hosted MCP server for agent-to-agent task handoffs, with PostgreSQL and a live dashboard.",
+      "url": "https://github.com/omerleibu/bots-connect",
+      "stars": 0,
+      "updatedAt": "2026-12-22T11:37:02Z",
+      "license": "MIT",
+      "commit": "81b5ab63f46d371e3d7203c0cd907e8ad8758921",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/omerleibu/bots-connect/blob/81b5ab63f46d371e3d7203c0cd907e8ad8758921/README.md",
+      "readmeSha256": "24492ab194234fc7ef6ca28009bd1b5c2f3136999b27d143b536576f08a7e431",
+      "files": []
     }
   ]
 }

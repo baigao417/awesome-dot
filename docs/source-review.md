@@ -2365,3 +2365,17 @@
 - README: https://github.com/phamson02/pebble-dots/blob/195bf698fb4cdee0525594354105c4659610078c/README.md
 - Inspected paths: README only; no code review
 - Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## nikitamarius/station-mini1-gpt
+
+- Commit: `b4d5d1cc5484630d450307e920c977de03753b08`
+- README: https://github.com/nikitamarius/station-mini1-gpt/blob/b4d5d1cc5484630d450307e920c977de03753b08/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## omerleibu/bots-connect
+
+- Commit: `81b5ab63f46d371e3d7203c0cd907e8ad8758921`
+- README: https://github.com/omerleibu/bots-connect/blob/81b5ab63f46d371e3d7203c0cd907e8ad8758921/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.

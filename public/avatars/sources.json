@@ -1924,6 +1924,18 @@
       "file": "phamson02.jpg",
       "source": "https://avatars.githubusercontent.com/u/82074941?s=96",
       "sha256": "97ef71850373ac1f333e642a79565d79819c07b7f604dbeccc8b844fd4d4430a"
+    },
+    {
+      "owner": "nikitamarius",
+      "file": "nikitamarius.png",
+      "source": "https://avatars.githubusercontent.com/u/67753365?s=96",
+      "sha256": "6bfa31e1ddf48baed36a2a3053b7d2d8f8a3cba4d37ae9785b4731bf8245f59e"
+    },
+    {
+      "owner": "omerleibu",
+      "file": "omerleibu.png",
+      "source": "https://avatars.githubusercontent.com/u/45441211?s=96",
+      "sha256": "464d1784e4d08d49f66e78a55d69a8bc35538a87cc7ee13e34f7a69b2be4c62d"
     }
   ]
 }
