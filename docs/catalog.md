@@ -1,6 +1,6 @@
 # Awesome Dot 收录清单
 
-更新日期：2026-12-23。共 366 条。
+更新日期：2026-12-23。共 372 条。
 
 | 名称 | 类型 | Dot 的具体角色 | 出处 |
 | --- | --- | --- | --- |
@@ -370,3 +370,9 @@
 | omarchy-dot-companion | community_project | Call your ChatGPT Dot or send a message from the Omarchy bar. | [来源](https://github.com/pomartel/omarchy-dot-companion) |
 | good_bot | community_project | Unless you install good bot on your OpenAI Dot account or other similar MCP capable agent. | [来源](https://github.com/matthewdeanmartin/good_bot) |
 | ai-agent-group-chat | task_template | Put ChatGPT, Claude, Codex, Meta Muse, your ChatGPT dot and Grok Bot in one thread. | [来源](https://github.com/jekajeka2/ai-agent-group-chat) |
+| Faradesk | community_project | RU: FaraDesk работает с ChatGPT Dot через браузер Codex. | [来源](https://github.com/AkaikFFT/Faradesk) |
+| meta-dots | community_project | Talk to your ChatGPT Dot, read its replies, or show it what you see. | [来源](https://github.com/Jesusmanuelrg/meta-dots) |
+| MiniTrip | community_project | MiniTrip is a zero-server-ready, low-memory travel exoskeleton engineered for mobile-first Personal Agents (Meta Muse, OpenAI Dots, Claude Duet, WorkBuddy, OpenClaw, Cursor, and any MCP / Shell Skill agent)—connecting conversational trip p… | [来源](https://github.com/doubletooyang/MiniTrip) |
+| pi-roam-mcp-server | building_block | ChatGPT Dot participates in your sessions under its own name, just like anyone else. | [来源](https://github.com/PurpleMyst/pi-roam-mcp-server) |
+| vibe-voice-dial | community_project | 如需为 Jarvis 指定自定义 ChatGPT Dot 链接，可在 ~/.config/vibe-voice-dial/config.json 写入 {"jarvisUrl": " ID。 | [来源](https://github.com/ClearWei/vibe-voice-dial) |
+| DKST-Agent-Room | community_project | 멀티 AI 에이전트 채팅 & 토론: ChatGPT Dot, Muse, Gemini, 피클, OpenAI 호환 모델(Ollama 등), REST/Webhook 에이전트를 한 채팅방에 초대해 동시에 대화하거나 순서대로 토론할 수 있습니다. | [来源](https://github.com/DINKIssTyle/DKST-Agent-Room) |

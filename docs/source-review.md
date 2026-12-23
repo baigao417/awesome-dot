@@ -2414,3 +2414,45 @@
 - README: https://github.com/jekajeka2/ai-agent-group-chat/blob/3ee1caf58e328874d76f6d86895f1e81cdfe0849/README.md
 - Inspected paths: README only; no code review
 - Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## AkaikFFT/Faradesk
+
+- Commit: `d1e5f657c730fc5af1b98a78ef2c1a8ebbb02ebe`
+- README: https://github.com/AkaikFFT/Faradesk/blob/d1e5f657c730fc5af1b98a78ef2c1a8ebbb02ebe/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## Jesusmanuelrg/meta-dots
+
+- Commit: `06017bcb2d5b9e218850153dc77a11dbc219a4b5`
+- README: https://github.com/Jesusmanuelrg/meta-dots/blob/06017bcb2d5b9e218850153dc77a11dbc219a4b5/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## doubletooyang/MiniTrip
+
+- Commit: `1371673c86f450c364cdd6c6884658ec7ae4a248`
+- README: https://github.com/doubletooyang/MiniTrip/blob/1371673c86f450c364cdd6c6884658ec7ae4a248/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## PurpleMyst/pi-roam-mcp-server
+
+- Commit: `9079d1b5b71d72863b972ddd2bf92207cc440174`
+- README: https://github.com/PurpleMyst/pi-roam-mcp-server/blob/9079d1b5b71d72863b972ddd2bf92207cc440174/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## ClearWei/vibe-voice-dial
+
+- Commit: `024ff1fb96e943650ae5bc9e4c1fe3aa617f1d1a`
+- README: https://github.com/ClearWei/vibe-voice-dial/blob/024ff1fb96e943650ae5bc9e4c1fe3aa617f1d1a/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## DINKIssTyle/DKST-Agent-Room
+
+- Commit: `4ee2bebecabd7047f39ef737419d409a88980cb8`
+- README: https://github.com/DINKIssTyle/DKST-Agent-Room/blob/4ee2bebecabd7047f39ef737419d409a88980cb8/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
