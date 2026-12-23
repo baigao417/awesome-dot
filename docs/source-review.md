@@ -2379,3 +2379,38 @@
 - README: https://github.com/omerleibu/bots-connect/blob/81b5ab63f46d371e3d7203c0cd907e8ad8758921/README.md
 - Inspected paths: README only; no code review
 - Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## YukiMeta/wechat-gpt-bridge
+
+- Commit: `f144f8c92c263a11bbed1ee41471c8c82c43997f`
+- README: https://github.com/YukiMeta/wechat-gpt-bridge/blob/f144f8c92c263a11bbed1ee41471c8c82c43997f/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## vovaaaaaaaa13453-art/emilia-bridge-windows
+
+- Commit: `b45744438f7bf0be2430947f488e54e5867dea98`
+- README: https://github.com/vovaaaaaaaa13453-art/emilia-bridge-windows/blob/b45744438f7bf0be2430947f488e54e5867dea98/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## pomartel/omarchy-dot-companion
+
+- Commit: `a9edd8e97ec06c1ee9f6282ec4c89a0315654c9d`
+- README: https://github.com/pomartel/omarchy-dot-companion/blob/a9edd8e97ec06c1ee9f6282ec4c89a0315654c9d/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## matthewdeanmartin/good_bot
+
+- Commit: `68b82353fb959cf4188a79969e16dfef681bdf33`
+- README: https://github.com/matthewdeanmartin/good_bot/blob/68b82353fb959cf4188a79969e16dfef681bdf33/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## jekajeka2/ai-agent-group-chat
+
+- Commit: `3ee1caf58e328874d76f6d86895f1e81cdfe0849`
+- README: https://github.com/jekajeka2/ai-agent-group-chat/blob/3ee1caf58e328874d76f6d86895f1e81cdfe0849/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.

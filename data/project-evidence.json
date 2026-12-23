@@ -5005,6 +5005,76 @@
       "readmeUrl": "https://github.com/omerleibu/bots-connect/blob/81b5ab63f46d371e3d7203c0cd907e8ad8758921/README.md",
       "readmeSha256": "24492ab194234fc7ef6ca28009bd1b5c2f3136999b27d143b536576f08a7e431",
       "files": []
+    },
+    {
+      "repository": "YukiMeta/wechat-gpt-bridge",
+      "repositoryId": 1506816303,
+      "description": "WeChat GPT Bridge · 把 OpenAI Dot / ChatGPT Personal Agent 带进微信。Independent design preview and offline prototype.",
+      "url": "https://github.com/YukiMeta/wechat-gpt-bridge",
+      "stars": 0,
+      "updatedAt": "2026-12-23T05:47:38Z",
+      "license": "NOASSERTION",
+      "commit": "f144f8c92c263a11bbed1ee41471c8c82c43997f",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/YukiMeta/wechat-gpt-bridge/blob/f144f8c92c263a11bbed1ee41471c8c82c43997f/README.md",
+      "readmeSha256": "96baedfa7a16d571c796060dd938b9dd27531e43194026c81a3097835d349deb",
+      "files": []
+    },
+    {
+      "repository": "vovaaaaaaaa13453-art/emilia-bridge-windows",
+      "repositoryId": 1508081457,
+      "description": "Unofficial Windows 10/11 local automation helper when ChatGPT Dot Computer Use times out or returns js execution timed out; kernel reset.",
+      "url": "https://github.com/vovaaaaaaaa13453-art/emilia-bridge-windows",
+      "stars": 0,
+      "updatedAt": "2026-12-23T03:56:34Z",
+      "license": "MIT",
+      "commit": "b45744438f7bf0be2430947f488e54e5867dea98",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/vovaaaaaaaa13453-art/emilia-bridge-windows/blob/b45744438f7bf0be2430947f488e54e5867dea98/README.md",
+      "readmeSha256": "4e081bbbd1088d6dda8fbc0aeab8623768b23a4f455d270e4fc67cf292aa770f",
+      "files": []
+    },
+    {
+      "repository": "pomartel/omarchy-dot-companion",
+      "repositoryId": 1489240477,
+      "description": "Chat with your ChatGPT Dot from the bar. Dictate from anywhere with a keyboard shortcut and get notified when it replies.",
+      "url": "https://github.com/pomartel/omarchy-dot-companion",
+      "stars": 2,
+      "updatedAt": "2026-12-23T01:56:07Z",
+      "license": "MIT",
+      "commit": "a9edd8e97ec06c1ee9f6282ec4c89a0315654c9d",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/pomartel/omarchy-dot-companion/blob/a9edd8e97ec06c1ee9f6282ec4c89a0315654c9d/README.md",
+      "readmeSha256": "68746aa039738ad0e74e003f536744e66a32f93f63c5468ec17a3ecec8b809c0",
+      "files": []
+    },
+    {
+      "repository": "matthewdeanmartin/good_bot",
+      "repositoryId": 1488570548,
+      "description": "A mastodon client for bots, in particular ChatGPT's Dot. GOOD BOT DOES NOT TALK TO STRANGERS.",
+      "url": "https://github.com/matthewdeanmartin/good_bot",
+      "stars": 0,
+      "updatedAt": "2026-12-23T01:19:06Z",
+      "license": "MIT",
+      "commit": "68b82353fb959cf4188a79969e16dfef681bdf33",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/matthewdeanmartin/good_bot/blob/68b82353fb959cf4188a79969e16dfef681bdf33/README.md",
+      "readmeSha256": "d08622156f2d7864f6fe6d22a5137ff5d627f8e76c070ee14dba73caa3920608",
+      "files": []
+    },
+    {
+      "repository": "jekajeka2/ai-agent-group-chat",
+      "repositoryId": 1504084345,
+      "description": "A group chat for multiple AI agents: put ChatGPT, Claude, Codex, Meta Muse, ChatGPT dots and Grok Bot in one thread over MCP. Setup per agent, and group rules to copy.",
+      "url": "https://github.com/jekajeka2/ai-agent-group-chat",
+      "stars": 0,
+      "updatedAt": "2026-12-23T01:45:19Z",
+      "license": "MIT",
+      "commit": "3ee1caf58e328874d76f6d86895f1e81cdfe0849",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/jekajeka2/ai-agent-group-chat/blob/3ee1caf58e328874d76f6d86895f1e81cdfe0849/README.md",
+      "readmeSha256": "5e290005aaa0a35129519bb1d60e93c0fa9a522fe23d9f39cfdea0be2f401016",
+      "files": []
     }
   ]
 }

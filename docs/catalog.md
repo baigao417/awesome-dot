@@ -1,6 +1,6 @@
 # Awesome Dot 收录清单
 
-更新日期：2026-12-22。共 361 条。
+更新日期：2026-12-23。共 366 条。
 
 | 名称 | 类型 | Dot 的具体角色 | 出处 |
 | --- | --- | --- | --- |
@@ -365,3 +365,8 @@
 | pebble-dots | community_project | Talk to your ChatGPT Dot from a Pebble Time 2 and read the reply on your wrist. | [来源](https://github.com/phamson02/pebble-dots) |
 | station-mini1-gpt | community_project | ик», которые превращают Станцию Мини 1-го поколения в полностью автономную умную колонку с ChatGPT Voice (и опционально OpenAI Dot). | [来源](https://github.com/nikitamarius/station-mini1-gpt) |
 | bots-connect | building_block | New in v0.2 — OpenAI Dots and Grok Bot can wake each other on assignments and results. | [来源](https://github.com/omerleibu/bots-connect) |
+| wechat-gpt-bridge | community_project | Bring your existing OpenAI Dot to WeChat. | [来源](https://github.com/YukiMeta/wechat-gpt-bridge) |
+| emilia-bridge-windows | community_project | If ChatGPT Dot / Computer Use on Windows times out before a permission prompt (js execution timed out; kernel reset, rerun your request), this local helper provides separately tested Windows automation examples. | [来源](https://github.com/vovaaaaaaaa13453-art/emilia-bridge-windows) |
+| omarchy-dot-companion | community_project | Call your ChatGPT Dot or send a message from the Omarchy bar. | [来源](https://github.com/pomartel/omarchy-dot-companion) |
+| good_bot | community_project | Unless you install good bot on your OpenAI Dot account or other similar MCP capable agent. | [来源](https://github.com/matthewdeanmartin/good_bot) |
+| ai-agent-group-chat | task_template | Put ChatGPT, Claude, Codex, Meta Muse, your ChatGPT dot and Grok Bot in one thread. | [来源](https://github.com/jekajeka2/ai-agent-group-chat) |
