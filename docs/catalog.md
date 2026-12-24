@@ -1,6 +1,6 @@
 # Awesome Dot 收录清单
 
-更新日期：2026-12-23。共 372 条。
+更新日期：2026-12-24。共 378 条。
 
 | 名称 | 类型 | Dot 的具体角色 | 出处 |
 | --- | --- | --- | --- |
@@ -376,3 +376,9 @@
 | pi-roam-mcp-server | building_block | ChatGPT Dot participates in your sessions under its own name, just like anyone else. | [来源](https://github.com/PurpleMyst/pi-roam-mcp-server) |
 | vibe-voice-dial | community_project | 如需为 Jarvis 指定自定义 ChatGPT Dot 链接，可在 ~/.config/vibe-voice-dial/config.json 写入 {"jarvisUrl": " ID。 | [来源](https://github.com/ClearWei/vibe-voice-dial) |
 | DKST-Agent-Room | community_project | 멀티 AI 에이전트 채팅 & 토론: ChatGPT Dot, Muse, Gemini, 피클, OpenAI 호환 모델(Ollama 등), REST/Webhook 에이전트를 한 채팅방에 초대해 동시에 대화하거나 순서대로 토론할 수 있습니다. | [来源](https://github.com/DINKIssTyle/DKST-Agent-Room) |
+| agent-web | building_block | A self-hosted AI coding workspace — featuring a unified, official-protocol Three Companions Hub for Meta Muse, OpenAI Dots, and Google Gemini Web. | [来源](https://github.com/Shermanxwz/agent-web) |
+| DotPilot | community_project | DotPilot gives OpenAI Dot extra tools for everyday tasks on your Mac. | [来源](https://github.com/Haithamhaj/DotPilot) |
+| dots-acp | building_block | Bring ChatGPT Dots to your favorite ACP client. | [来源](https://github.com/yahoohung/dots-acp) |
+| personal-mail-tracker | building_block | ted Gmail open & link-click tracker — with a Chrome Extension and a 24/7 MCP OAuth 2.1 Adapter compatible with ChatGPT, ChatGPT Dots, Claude, Claude Duet, Claude Code, Codex, Gemini, and Antigravity, with zero promotional signatures. | [来源](https://github.com/mouant8/personal-mail-tracker) |
+| pobdeck | building_block | Claude, ChatGPT and OpenAI dots, Microsoft 365 Copilot and Muse all have steps below, and you can connect several at once. | [来源](https://github.com/paulobrien/pobdeck) |
+| hermcp | building_block | You can interact through a ChatGPT Dot, a Claude-based voice or chat assistant, another MCP-compatible agent, or even a separate Hermes installation connected as an MCP client. | [来源](https://github.com/HearthCore/hermcp) |

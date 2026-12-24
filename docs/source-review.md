@@ -2456,3 +2456,45 @@
 - README: https://github.com/DINKIssTyle/DKST-Agent-Room/blob/4ee2bebecabd7047f39ef737419d409a88980cb8/README.md
 - Inspected paths: README only; no code review
 - Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## Shermanxwz/agent-web
+
+- Commit: `f12cf467a53cbff009c00940946a7f8ad639a452`
+- README: https://github.com/Shermanxwz/agent-web/blob/f12cf467a53cbff009c00940946a7f8ad639a452/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## Haithamhaj/DotPilot
+
+- Commit: `da822a0fee67922b77a4ce0e188976325ebb5a03`
+- README: https://github.com/Haithamhaj/DotPilot/blob/da822a0fee67922b77a4ce0e188976325ebb5a03/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## yahoohung/dots-acp
+
+- Commit: `0816c41ab1d445a9fbba2645cb2175b44b8922fb`
+- README: https://github.com/yahoohung/dots-acp/blob/0816c41ab1d445a9fbba2645cb2175b44b8922fb/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## mouant8/personal-mail-tracker
+
+- Commit: `735b6cefcaeee51eb16049c2eb529d4f3e3de834`
+- README: https://github.com/mouant8/personal-mail-tracker/blob/735b6cefcaeee51eb16049c2eb529d4f3e3de834/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## paulobrien/pobdeck
+
+- Commit: `1637ddfbb1fefda1293f0dd64e851db959b9cfbb`
+- README: https://github.com/paulobrien/pobdeck/blob/1637ddfbb1fefda1293f0dd64e851db959b9cfbb/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## HearthCore/hermcp
+
+- Commit: `29f84babb4977c43bb7c95c57be1d9b7629f9797`
+- README: https://github.com/HearthCore/hermcp/blob/29f84babb4977c43bb7c95c57be1d9b7629f9797/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
