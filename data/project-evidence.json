@@ -5243,6 +5243,34 @@
       "readmeUrl": "https://github.com/HearthCore/hermcp/blob/29f84babb4977c43bb7c95c57be1d9b7629f9797/README.md",
       "readmeSha256": "41c5166b0345dc7c34124d312b2402cc2a436790691512ad874f0cf451e181a8",
       "files": []
+    },
+    {
+      "repository": "Lv-JY/wechat-dot-assistant",
+      "repositoryId": 1507112161,
+      "description": "Mac 微信只读会话预览与个人待办助手。通过私有 MCP 隧道接入 ChatGPT Dot，仅向本人微信 ClawBot 发送提醒。",
+      "url": "https://github.com/Lv-JY/wechat-dot-assistant",
+      "stars": 1,
+      "updatedAt": "2026-12-25T03:46:26Z",
+      "license": "MIT",
+      "commit": "d0f4938fa14f7d90cb6875396af07ea496d53e90",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/Lv-JY/wechat-dot-assistant/blob/d0f4938fa14f7d90cb6875396af07ea496d53e90/README.md",
+      "readmeSha256": "a38550a1c492ca489713650cc1e718421ec8178bf547f98c83ba906eb291f9c2",
+      "files": []
+    },
+    {
+      "repository": "juanbufu/orca-dot-bridge",
+      "repositoryId": 1509909011,
+      "description": "Chat with your ChatGPT dot in Orca. Two-way sync, files and images. Unofficial.",
+      "url": "https://github.com/juanbufu/orca-dot-bridge",
+      "stars": 1,
+      "updatedAt": "2026-12-25T04:53:54Z",
+      "license": "MIT",
+      "commit": "3e40245378215683e34a222b6f097220ed74c296",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/juanbufu/orca-dot-bridge/blob/3e40245378215683e34a222b6f097220ed74c296/README.md",
+      "readmeSha256": "cfb51f5eeaf2fabd44c95fa707d7b779746046b39be452cf9f9bc90a79e761aa",
+      "files": []
     }
   ]
 }

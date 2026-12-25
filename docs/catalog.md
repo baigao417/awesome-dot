@@ -1,6 +1,6 @@
 # Awesome Dot 收录清单
 
-更新日期：2026-12-24。共 378 条。
+更新日期：2026-12-25。共 380 条。
 
 | 名称 | 类型 | Dot 的具体角色 | 出处 |
 | --- | --- | --- | --- |
@@ -382,3 +382,5 @@
 | personal-mail-tracker | building_block | ted Gmail open & link-click tracker — with a Chrome Extension and a 24/7 MCP OAuth 2.1 Adapter compatible with ChatGPT, ChatGPT Dots, Claude, Claude Duet, Claude Code, Codex, Gemini, and Antigravity, with zero promotional signatures. | [来源](https://github.com/mouant8/personal-mail-tracker) |
 | pobdeck | building_block | Claude, ChatGPT and OpenAI dots, Microsoft 365 Copilot and Muse all have steps below, and you can connect several at once. | [来源](https://github.com/paulobrien/pobdeck) |
 | hermcp | building_block | You can interact through a ChatGPT Dot, a Claude-based voice or chat assistant, another MCP-compatible agent, or even a separate Hermes installation connected as an MCP client. | [来源](https://github.com/HearthCore/hermcp) |
+| wechat-dot-assistant | building_block | 在 Mac 上把微信会话列表里的新预览交给自己的 ChatGPT Dot 提取待办。你也可以在本人微信 ClawBot 私聊里提问、追问、接收提醒，或让 Dot 把 ChatGPT 中的新回答同步过来。助手不会给好友或群聊发消息。 | [来源](https://github.com/Lv-JY/wechat-dot-assistant) |
+| orca-dot-bridge | community_project | 在 Orca 里直接和你的 ChatGPT dot 聊天。 | [来源](https://github.com/juanbufu/orca-dot-bridge) |

@@ -2498,3 +2498,17 @@
 - README: https://github.com/HearthCore/hermcp/blob/29f84babb4977c43bb7c95c57be1d9b7629f9797/README.md
 - Inspected paths: README only; no code review
 - Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## Lv-JY/wechat-dot-assistant
+
+- Commit: `d0f4938fa14f7d90cb6875396af07ea496d53e90`
+- README: https://github.com/Lv-JY/wechat-dot-assistant/blob/d0f4938fa14f7d90cb6875396af07ea496d53e90/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## juanbufu/orca-dot-bridge
+
+- Commit: `3e40245378215683e34a222b6f097220ed74c296`
+- README: https://github.com/juanbufu/orca-dot-bridge/blob/3e40245378215683e34a222b6f097220ed74c296/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
