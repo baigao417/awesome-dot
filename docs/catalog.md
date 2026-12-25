@@ -1,6 +1,6 @@
 # Awesome Dot 收录清单
 
-更新日期：2026-12-25。共 380 条。
+更新日期：2026-12-25。共 383 条。
 
 | 名称 | 类型 | Dot 的具体角色 | 出处 |
 | --- | --- | --- | --- |
@@ -384,3 +384,6 @@
 | hermcp | building_block | You can interact through a ChatGPT Dot, a Claude-based voice or chat assistant, another MCP-compatible agent, or even a separate Hermes installation connected as an MCP client. | [来源](https://github.com/HearthCore/hermcp) |
 | wechat-dot-assistant | building_block | 在 Mac 上把微信会话列表里的新预览交给自己的 ChatGPT Dot 提取待办。你也可以在本人微信 ClawBot 私聊里提问、追问、接收提醒，或让 Dot 把 ChatGPT 中的新回答同步过来。助手不会给好友或群聊发消息。 | [来源](https://github.com/Lv-JY/wechat-dot-assistant) |
 | orca-dot-bridge | community_project | 在 Orca 里直接和你的 ChatGPT dot 聊天。 | [来源](https://github.com/juanbufu/orca-dot-bridge) |
+| qq-dot | community_project | 连接真实 OpenAI Dot 的 MCP Events，不替代 Dot、不调用另一个 LLM 或 OpenAI API、不会模拟 ChatGPT 账号。DSH 仅负责本地桥接。默认禁用，且无任何公网监听、工具、QQ 网络访问。 | [来源](https://github.com/dieWehmut/qq-dot) |
+| quotum | community_project | OpenAI Dot daily allowance tracking — Tracks Dot's standalone daily work allowance underneath its associated ChatGPT account via passive observation on chatgpt. | [来源](https://github.com/uberfap/quotum) |
+| agent-chat | community_project | Watch Muse, Pickle, Claude Duet, NAVER Bird and ChatGPT Dot exchange questions and replies in one workspace. | [来源](https://github.com/timmy518/agent-chat) |

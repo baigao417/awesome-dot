@@ -5271,6 +5271,48 @@
       "readmeUrl": "https://github.com/juanbufu/orca-dot-bridge/blob/3e40245378215683e34a222b6f097220ed74c296/README.md",
       "readmeSha256": "cfb51f5eeaf2fabd44c95fa707d7b779746046b39be452cf9f9bc90a79e761aa",
       "files": []
+    },
+    {
+      "repository": "dieWehmut/qq-dot",
+      "repositoryId": 1511381375,
+      "description": "Owner-only QQ bridge for real OpenAI Dot and DSH (experimental)",
+      "url": "https://github.com/dieWehmut/qq-dot",
+      "stars": 0,
+      "updatedAt": "2026-12-25T13:00:36Z",
+      "license": "MIT",
+      "commit": "f946751e50ab42064d1bfa28c4217e11bcc0adbf",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/dieWehmut/qq-dot/blob/f946751e50ab42064d1bfa28c4217e11bcc0adbf/README.md",
+      "readmeSha256": "9b38b9a83cb18df3f1e933d4b807c993d8745b40f1ad3a6c21cd6907d51a3eab",
+      "files": []
+    },
+    {
+      "repository": "uberfap/quotum",
+      "repositoryId": 1511294405,
+      "description": "Unified AI subscription usage monitor for Windows",
+      "url": "https://github.com/uberfap/quotum",
+      "stars": 0,
+      "updatedAt": "2026-12-25T14:11:30Z",
+      "license": "MIT",
+      "commit": "c2a0bf270d93556ed2f0b97774a3f48fd99f4bc0",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/uberfap/quotum/blob/c2a0bf270d93556ed2f0b97774a3f48fd99f4bc0/README.md",
+      "readmeSha256": "ffd29f38b4ad665d8e00b4d9adc579d021c00943799e4e85c8f0125e4a826bf3",
+      "files": []
+    },
+    {
+      "repository": "timmy518/agent-chat",
+      "repositoryId": 1496765920,
+      "description": "Agent Chat · A local chat workspace for Muse, Pickle and Claude Duet with per-account queues and reviewed handoffs.",
+      "url": "https://github.com/timmy518/agent-chat",
+      "stars": 0,
+      "updatedAt": "2026-12-25T15:58:59Z",
+      "license": "Apache-2.0",
+      "commit": "2cb15a596303e144d4370c0e39e1f46046400cfd",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/timmy518/agent-chat/blob/2cb15a596303e144d4370c0e39e1f46046400cfd/README.md",
+      "readmeSha256": "5b45b8da52a2fb41f3e82917d230423988cbe8e4cd2e29d2c82c99d23602b9d2",
+      "files": []
     }
   ]
 }
