@@ -1,6 +1,6 @@
 # Awesome Dot 收录清单
 
-更新日期：2026-12-25。共 383 条。
+更新日期：2026-12-27。共 387 条。
 
 | 名称 | 类型 | Dot 的具体角色 | 出处 |
 | --- | --- | --- | --- |
@@ -387,3 +387,7 @@
 | qq-dot | community_project | 连接真实 OpenAI Dot 的 MCP Events，不替代 Dot、不调用另一个 LLM 或 OpenAI API、不会模拟 ChatGPT 账号。DSH 仅负责本地桥接。默认禁用，且无任何公网监听、工具、QQ 网络访问。 | [来源](https://github.com/dieWehmut/qq-dot) |
 | quotum | community_project | OpenAI Dot daily allowance tracking — Tracks Dot's standalone daily work allowance underneath its associated ChatGPT account via passive observation on chatgpt. | [来源](https://github.com/uberfap/quotum) |
 | agent-chat | community_project | Watch Muse, Pickle, Claude Duet, NAVER Bird and ChatGPT Dot exchange questions and replies in one workspace. | [来源](https://github.com/timmy518/agent-chat) |
+| dot-wechat-ilink-skill | building_block | 两种方式都由你常用的 ChatGPT Dot 回复。先试用选基础接入，想在关掉页面后继续聊天就选进阶版。 | [来源](https://github.com/Eric-Zhang1111/dot-wechat-ilink-skill) |
+| ru-shopping-skill | community_project | Скилл и вспомогательная утилита для AI-агентов с поддержкой стандарта Agent Skills (Claude Code, OpenAI Dots, Grok Bot, OpenClaw, Muse и совместимых сред): гостевой поиск и сравнение цен в российских магазинах, отслеживание целевой цены, т… | [来源](https://github.com/Melidovskiy/ru-shopping-skill) |
+| even-dot | community_project | Use your personal ChatGPT Dot with the Even Dot app for G2 or as an Even AI Custom Agent. | [来源](https://github.com/karilaa-dev/even-dot) |
+| dot-skill | community_project | Twenty independent, text-only workflow plugins adapted for ChatGPT Dots. | [来源](https://github.com/nightside123/dot-skill) |

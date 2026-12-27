@@ -5313,6 +5313,62 @@
       "readmeUrl": "https://github.com/timmy518/agent-chat/blob/2cb15a596303e144d4370c0e39e1f46046400cfd/README.md",
       "readmeSha256": "5b45b8da52a2fb41f3e82917d230423988cbe8e4cd2e29d2c82c99d23602b9d2",
       "files": []
+    },
+    {
+      "repository": "Eric-Zhang1111/dot-wechat-ilink-skill",
+      "repositoryId": 1513255334,
+      "description": "把 ChatGPT Dot 接进微信。扫码绑定 ClawBot，支持本人私聊文字自动回复。进阶模式可在你的账号下部署私有站点和 Cloudflare 收信器，关掉页面也能聊。Private WeChat replies from your Dot, with optional cloud polling.",
+      "url": "https://github.com/Eric-Zhang1111/dot-wechat-ilink-skill",
+      "stars": 2,
+      "updatedAt": "2026-12-27T05:07:22Z",
+      "license": "MIT",
+      "commit": "e5d481dc6196a9b4791d95ae0473cbc8ebadf16e",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/Eric-Zhang1111/dot-wechat-ilink-skill/blob/e5d481dc6196a9b4791d95ae0473cbc8ebadf16e/README.md",
+      "readmeSha256": "dcbe350bfe912e74ba66b7adb90d8afa8e379fac4a88607c3f6dd99f5f9c1600",
+      "files": []
+    },
+    {
+      "repository": "Melidovskiy/ru-shopping-skill",
+      "repositoryId": 1512529912,
+      "description": "Read-only скилл и CLI для AI-агентов: гостевое сравнение цен в российских магазинах, watchlist и трекинг посылок без входа в аккаунты",
+      "url": "https://github.com/Melidovskiy/ru-shopping-skill",
+      "stars": 0,
+      "updatedAt": "2026-12-26T13:02:32Z",
+      "license": "MIT",
+      "commit": "95df25d6854872e1db4a109ddb32f550a1373ba6",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/Melidovskiy/ru-shopping-skill/blob/95df25d6854872e1db4a109ddb32f550a1373ba6/README.md",
+      "readmeSha256": "849bb59fadc15eb07502bb6e1540e46d4d0bc5841185444e0fcffee05163c418",
+      "files": []
+    },
+    {
+      "repository": "karilaa-dev/even-dot",
+      "repositoryId": 1506280072,
+      "description": "Connect Even Realities glasses to your personal ChatGPT Dot through a small, self-hosted Go service.",
+      "url": "https://github.com/karilaa-dev/even-dot",
+      "stars": 0,
+      "updatedAt": "2026-12-27T05:26:07Z",
+      "license": "AGPL-3.0",
+      "commit": "38baad223d2a1d6745b653153a86cf9cde4fe9cd",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/karilaa-dev/even-dot/blob/38baad223d2a1d6745b653153a86cf9cde4fe9cd/README.md",
+      "readmeSha256": "fbb152ccfca590b4aebfc6195353d15a12eef09877fd6afbe634cfa6ce457761",
+      "files": []
+    },
+    {
+      "repository": "nightside123/dot-skill",
+      "repositoryId": 1513318482,
+      "description": "all skill as Plugin for dot agent",
+      "url": "https://github.com/nightside123/dot-skill",
+      "stars": 1,
+      "updatedAt": "2026-12-27T04:29:35Z",
+      "license": "NOASSERTION",
+      "commit": "3be530af4c48bac7c4b840a3af9e2b5006674e6a",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/nightside123/dot-skill/blob/3be530af4c48bac7c4b840a3af9e2b5006674e6a/README.md",
+      "readmeSha256": "cfe1434561dd8a610c85ef9b3c8fe938bca022d31e51b777d5f754160df45167",
+      "files": []
     }
   ]
 }

@@ -2533,3 +2533,31 @@
 - README: https://github.com/timmy518/agent-chat/blob/2cb15a596303e144d4370c0e39e1f46046400cfd/README.md
 - Inspected paths: README only; no code review
 - Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## Eric-Zhang1111/dot-wechat-ilink-skill
+
+- Commit: `e5d481dc6196a9b4791d95ae0473cbc8ebadf16e`
+- README: https://github.com/Eric-Zhang1111/dot-wechat-ilink-skill/blob/e5d481dc6196a9b4791d95ae0473cbc8ebadf16e/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## Melidovskiy/ru-shopping-skill
+
+- Commit: `95df25d6854872e1db4a109ddb32f550a1373ba6`
+- README: https://github.com/Melidovskiy/ru-shopping-skill/blob/95df25d6854872e1db4a109ddb32f550a1373ba6/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## karilaa-dev/even-dot
+
+- Commit: `38baad223d2a1d6745b653153a86cf9cde4fe9cd`
+- README: https://github.com/karilaa-dev/even-dot/blob/38baad223d2a1d6745b653153a86cf9cde4fe9cd/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## nightside123/dot-skill
+
+- Commit: `3be530af4c48bac7c4b840a3af9e2b5006674e6a`
+- README: https://github.com/nightside123/dot-skill/blob/3be530af4c48bac7c4b840a3af9e2b5006674e6a/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
