@@ -2561,3 +2561,10 @@
 - README: https://github.com/nightside123/dot-skill/blob/3be530af4c48bac7c4b840a3af9e2b5006674e6a/README.md
 - Inspected paths: README only; no code review
 - Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## cesarriat/dot-artifact-bridge
+
+- Commit: `63b97844b1686a26bdfae7dad79eb82b4e86abaf`
+- README: https://github.com/cesarriat/dot-artifact-bridge/blob/63b97844b1686a26bdfae7dad79eb82b4e86abaf/README.md
+- Inspected paths: `docs/EVIDENCE.md`, `docs/PUBLICATION-PILOT.md`
+- Scope: bounded excerpts only; not installed, executed or security-audited.

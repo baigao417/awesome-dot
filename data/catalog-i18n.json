@@ -2607,6 +2607,62 @@
           "초안 우선"
         ]
       }
+    },
+    "dot-artifact-bridge": {
+      "en": {
+        "name": "Dot Artifact Bridge",
+        "description": "A local review bridge between Dot and Claude Artifact: collect proposals, let a person approve or reject them, and make approved results available to authorized clients.",
+        "dotRole": "Dot prepares content and proposed updates for human review in a local inbox. The author's private pilot also reports a notification back to Dot after approval.",
+        "outcome": "Pending proposals, human review records, and approved content available to authorized clients.",
+        "requirements": [
+          "Windows x64 (public release 0.1.5)",
+          "Local MCP and Claude Desktop setup as documented",
+          "Separate authorization and connection setup for existing Dot and Artifact"
+        ],
+        "limits": "Author-submitted. The unsigned public Windows installer covers local review and guided Claude Desktop setup; it does not automatically configure remote Dot or Artifact access. The author reports assisted delivery and a private notification pilot using synthetic data; least privilege and sustained availability remain unverified. Documentation reviewed; not installed or tested by this site.",
+        "tags": [
+          "Claude Artifact",
+          "MCP",
+          "Human review",
+          "Local-first"
+        ]
+      },
+      "ja": {
+        "name": "Dot Artifact Bridge",
+        "description": "Dot と Claude Artifact をつなぐローカルのレビュー用ブリッジ。提案を集め、人が承認または却下し、権限のあるクライアントが承認結果を取得します。",
+        "dotRole": "Dot は内容や更新案を作成してローカルの受信箱に送り、人の確認を待ちます。作者の非公開試験では、承認後に Dot へ通知が届いたとも報告されています。",
+        "outcome": "確認待ちの提案、レビュー記録、権限のあるクライアントが取得できる承認済み内容。",
+        "requirements": [
+          "Windows x64（公開版 0.1.5）",
+          "文書に従ったローカル MCP と Claude Desktop の設定",
+          "既存の Dot と Artifact には個別の権限付与と接続設定が必要"
+        ],
+        "limits": "作者からの投稿。公開 Windows インストーラーは未署名で、ローカルレビューと Claude Desktop の設定支援を提供します。リモート Dot/Artifact の自動設定は未対応です。作者は合成データによる補助的な配信と非公開通知試験を報告していますが、最小権限と継続稼働は未検証です。当サイトでは文書を確認したのみで、インストールや実行はしていません。",
+        "tags": [
+          "Claude Artifact",
+          "MCP",
+          "人によるレビュー",
+          "ローカル優先"
+        ]
+      },
+      "ko": {
+        "name": "Dot Artifact Bridge",
+        "description": "Dot과 Claude Artifact를 연결하는 로컬 검토 브리지입니다. 제안을 수집하고 사람이 승인 또는 거부한 뒤, 권한 있는 클라이언트가 승인된 결과를 읽습니다.",
+        "dotRole": "Dot이 콘텐츠와 업데이트 제안을 작성해 로컬 받은편지함에서 사람의 검토를 기다립니다. 작성자의 비공개 파일럿에서는 승인 후 Dot으로 알림이 전달되었다고 보고했습니다.",
+        "outcome": "검토 대기 중인 제안, 사람의 검토 기록, 권한 있는 클라이언트가 읽을 수 있는 승인된 콘텐츠.",
+        "requirements": [
+          "Windows x64(공개 버전 0.1.5)",
+          "문서에 따른 로컬 MCP와 Claude Desktop 설정",
+          "기존 Dot 및 Artifact에 별도의 권한 부여와 연결 설정"
+        ],
+        "limits": "작성자가 직접 제안한 프로젝트입니다. 공개 Windows 설치 프로그램은 서명되지 않았으며 로컬 검토와 Claude Desktop 설정을 지원합니다. 원격 Dot/Artifact 자동 설정은 지원하지 않습니다. 작성자가 합성 데이터로 보조 전달과 비공개 알림 파일럿을 보고했으나 최소 권한 및 지속적인 가용성은 미검증입니다. 이 사이트는 문서만 검토했으며 설치 또는 실행하지 않았습니다.",
+        "tags": [
+          "Claude Artifact",
+          "MCP",
+          "사람의 검토",
+          "로컬 우선"
+        ]
+      }
     }
   }
 }

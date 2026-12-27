@@ -1,6 +1,6 @@
 # Awesome Dot 收录清单
 
-更新日期：2026-12-27。共 387 条。
+更新日期：2026-12-27。共 388 条。
 
 | 名称 | 类型 | Dot 的具体角色 | 出处 |
 | --- | --- | --- | --- |
@@ -391,3 +391,4 @@
 | ru-shopping-skill | community_project | Скилл и вспомогательная утилита для AI-агентов с поддержкой стандарта Agent Skills (Claude Code, OpenAI Dots, Grok Bot, OpenClaw, Muse и совместимых сред): гостевой поиск и сравнение цен в российских магазинах, отслеживание целевой цены, т… | [来源](https://github.com/Melidovskiy/ru-shopping-skill) |
 | even-dot | community_project | Use your personal ChatGPT Dot with the Even Dot app for G2 or as an Even AI Custom Agent. | [来源](https://github.com/karilaa-dev/even-dot) |
 | dot-skill | community_project | Twenty independent, text-only workflow plugins adapted for ChatGPT Dots. | [来源](https://github.com/nightside123/dot-skill) |
+| Dot Artifact Bridge | community_project | Dot 负责准备内容和更新建议，经本地待审收件箱交给用户确认；作者的私有试点还报告了批准后向 Dot 回传通知。 | [来源](https://github.com/cesarriat/dot-artifact-bridge) |
