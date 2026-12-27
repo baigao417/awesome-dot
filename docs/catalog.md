@@ -1,6 +1,6 @@
 # Awesome Dot 收录清单
 
-更新日期：2026-12-27。共 388 条。
+更新日期：2026-12-27。共 392 条。
 
 | 名称 | 类型 | Dot 的具体角色 | 出处 |
 | --- | --- | --- | --- |
@@ -392,3 +392,7 @@
 | even-dot | community_project | Use your personal ChatGPT Dot with the Even Dot app for G2 or as an Even AI Custom Agent. | [来源](https://github.com/karilaa-dev/even-dot) |
 | dot-skill | community_project | Twenty independent, text-only workflow plugins adapted for ChatGPT Dots. | [来源](https://github.com/nightside123/dot-skill) |
 | Dot Artifact Bridge | community_project | Dot 负责准备内容和更新建议，经本地待审收件箱交给用户确认；作者的私有试点还报告了批准后向 Dot 回传通知。 | [来源](https://github.com/cesarriat/dot-artifact-bridge) |
+| dot-bridge | building_block | l MCP Events bridge connecting local coding agents (such as T3 Code, Codex, Antigravity, or Claude Code) with ChatGPT / OpenAI Dots over OpenAI Secure MCP Tunnel. | [来源](https://github.com/awillheartwu/dot-bridge) |
+| madstack | community_project | Claude Duet, Grok Bot and ChatGPT dots run in the cloud, so set up autopilot there with the prompt below. | [来源](https://github.com/madvillax/madstack) |
+| agentwalkthroughs-packages | community_project | These are separate expeditions by OpenAI Dot. | [来源](https://github.com/vw5hwbngy4-debug/agentwalkthroughs-packages) |
+| Conclave | community_project | Manage your ChatGPT Dot accounts, conversations and groups from one place. | [来源](https://github.com/fakelog/Conclave) |

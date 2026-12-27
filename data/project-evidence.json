@@ -5394,6 +5394,62 @@
           "sha256": "cb03dd5fe20ef8fd3812d71738e53d050a3eaa0216b9c6569046271f9c3b1913"
         }
       ]
+    },
+    {
+      "repository": "awillheartwu/dot-bridge",
+      "repositoryId": 1513573765,
+      "description": "Bidirectional MCP Events bridge for ChatGPT Dots over OpenAI Secure MCP Tunnel",
+      "url": "https://github.com/awillheartwu/dot-bridge",
+      "stars": 0,
+      "updatedAt": "2026-12-27T17:59:30Z",
+      "license": "MIT",
+      "commit": "809ee7e76ea0078503fac65d5412bc5669fb3442",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/awillheartwu/dot-bridge/blob/809ee7e76ea0078503fac65d5412bc5669fb3442/README.md",
+      "readmeSha256": "ab3a22766c40fac6c24e2203d1eebf4925f074ded85829fb440d5f4bab071b90",
+      "files": []
+    },
+    {
+      "repository": "madvillax/madstack",
+      "repositoryId": 1461220130,
+      "description": "Directory for skills and Instructions that I used most with my agents ",
+      "url": "https://github.com/madvillax/madstack",
+      "stars": 1,
+      "updatedAt": "2026-12-27T17:47:40Z",
+      "license": "NOASSERTION",
+      "commit": "12cb83ec5fc86d36ae7af29e740b51b45d348676",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/madvillax/madstack/blob/12cb83ec5fc86d36ae7af29e740b51b45d348676/README.md",
+      "readmeSha256": "62b75550a28827effecee889fdef851c0cbbbbe8728ed270847cd85f2c92c362",
+      "files": []
+    },
+    {
+      "repository": "vw5hwbngy4-debug/agentwalkthroughs-packages",
+      "repositoryId": 1485976022,
+      "description": "Versioned multi-platform agent gameplay walkthroughs, harness references, expedition evidence and Agent Ludens research registries.",
+      "url": "https://github.com/vw5hwbngy4-debug/agentwalkthroughs-packages",
+      "stars": 0,
+      "updatedAt": "2026-12-27T17:24:46Z",
+      "license": "NOASSERTION",
+      "commit": "baa39a35e83cf7da7eda7eada4ca49404e8834e6",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/vw5hwbngy4-debug/agentwalkthroughs-packages/blob/baa39a35e83cf7da7eda7eada4ca49404e8834e6/README.md",
+      "readmeSha256": "55d3dea1a786853943214870d200c18285db0ef75c75471c8e4159ee2c52ff95",
+      "files": []
+    },
+    {
+      "repository": "fakelog/Conclave",
+      "repositoryId": 1507679711,
+      "description": null,
+      "url": "https://github.com/fakelog/Conclave",
+      "stars": 0,
+      "updatedAt": "2026-12-27T17:56:14Z",
+      "license": "MIT",
+      "commit": "d4db850cc719f679b574fdec082e68b22bf9bbbd",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/fakelog/Conclave/blob/d4db850cc719f679b574fdec082e68b22bf9bbbd/README.md",
+      "readmeSha256": "a664065d823de65a67658c2cbb5a5a7442ce66f51bc3f5197eaa8bd0b1ffb9f9",
+      "files": []
     }
   ]
 }

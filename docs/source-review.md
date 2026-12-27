@@ -2568,3 +2568,31 @@
 - README: https://github.com/cesarriat/dot-artifact-bridge/blob/63b97844b1686a26bdfae7dad79eb82b4e86abaf/README.md
 - Inspected paths: `docs/EVIDENCE.md`, `docs/PUBLICATION-PILOT.md`
 - Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## awillheartwu/dot-bridge
+
+- Commit: `809ee7e76ea0078503fac65d5412bc5669fb3442`
+- README: https://github.com/awillheartwu/dot-bridge/blob/809ee7e76ea0078503fac65d5412bc5669fb3442/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## madvillax/madstack
+
+- Commit: `12cb83ec5fc86d36ae7af29e740b51b45d348676`
+- README: https://github.com/madvillax/madstack/blob/12cb83ec5fc86d36ae7af29e740b51b45d348676/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## vw5hwbngy4-debug/agentwalkthroughs-packages
+
+- Commit: `baa39a35e83cf7da7eda7eada4ca49404e8834e6`
+- README: https://github.com/vw5hwbngy4-debug/agentwalkthroughs-packages/blob/baa39a35e83cf7da7eda7eada4ca49404e8834e6/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## fakelog/Conclave
+
+- Commit: `d4db850cc719f679b574fdec082e68b22bf9bbbd`
+- README: https://github.com/fakelog/Conclave/blob/d4db850cc719f679b574fdec082e68b22bf9bbbd/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
