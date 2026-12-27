@@ -5369,6 +5369,31 @@
       "readmeUrl": "https://github.com/nightside123/dot-skill/blob/3be530af4c48bac7c4b840a3af9e2b5006674e6a/README.md",
       "readmeSha256": "cfe1434561dd8a610c85ef9b3c8fe938bca022d31e51b777d5f754160df45167",
       "files": []
+    },
+    {
+      "repository": "cesarriat/dot-artifact-bridge",
+      "repositoryId": 1488867610,
+      "description": "bridge between OpenAI Dots and Claude Artifacts.",
+      "url": "https://github.com/cesarriat/dot-artifact-bridge",
+      "stars": 0,
+      "updatedAt": "2026-12-26T11:53:51Z",
+      "license": "MIT",
+      "commit": "63b97844b1686a26bdfae7dad79eb82b4e86abaf",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/cesarriat/dot-artifact-bridge/blob/63b97844b1686a26bdfae7dad79eb82b4e86abaf/README.md",
+      "readmeSha256": "67b9b8a7e09a22ad1c3728e6dc9c0484ef03ed8810afa23c01bd0591857dbc8f",
+      "files": [
+        {
+          "path": "docs/EVIDENCE.md",
+          "url": "https://github.com/cesarriat/dot-artifact-bridge/blob/63b97844b1686a26bdfae7dad79eb82b4e86abaf/docs/EVIDENCE.md",
+          "sha256": "824c1641761d5a5fd4f99c640c7300a02a7dabd3951308459284da791c3d795c"
+        },
+        {
+          "path": "docs/PUBLICATION-PILOT.md",
+          "url": "https://github.com/cesarriat/dot-artifact-bridge/blob/63b97844b1686a26bdfae7dad79eb82b4e86abaf/docs/PUBLICATION-PILOT.md",
+          "sha256": "cb03dd5fe20ef8fd3812d71738e53d050a3eaa0216b9c6569046271f9c3b1913"
+        }
+      ]
     }
   ]
 }
