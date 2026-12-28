@@ -2140,6 +2140,30 @@
       "file": "phous.jpg",
       "source": "https://avatars.githubusercontent.com/u/96905116?s=96",
       "sha256": "da0eb5beeae76d0b7f3eb7fc7c74d8186961a9253879692e9f230c91f9288362"
+    },
+    {
+      "owner": "KB01111",
+      "file": "kb01111.png",
+      "source": "https://avatars.githubusercontent.com/u/198438204?s=96",
+      "sha256": "48839148b0ce3c7b18e7a4ae0e3cf3cc5fd836781b74a13957e42b1291ecdc6c"
+    },
+    {
+      "owner": "morozhenko-apps",
+      "file": "morozhenko-apps.png",
+      "source": "https://avatars.githubusercontent.com/u/328327121?s=96",
+      "sha256": "18bbd5de87e44b32d51bee55f082cfd9d5a5f208544ad6e8da4064aea678794d"
+    },
+    {
+      "owner": "koosoli",
+      "file": "koosoli.png",
+      "source": "https://avatars.githubusercontent.com/u/7816029?s=96",
+      "sha256": "5770e8d1067e869c05cef7ed86a7d6226a61c45d14c0e5a0e5787c3f55884479"
+    },
+    {
+      "owner": "dalton-hq",
+      "file": "dalton-hq.png",
+      "source": "https://avatars.githubusercontent.com/u/171249880?s=96",
+      "sha256": "59cf7c336fd8f051d9a7c38ecbebe1ab39423837c84e60d18a0336ff9ffa1ecd"
     }
   ]
 }

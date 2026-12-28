@@ -85,10 +85,10 @@
       "at": "2026-12-06"
     },
     "pygarap/my-awesome-stars": {
-      "readmeSha256": "673e863d8c596753ef42aa3ecd19d044adcb9349df1ad3054501a2f8f496f739",
-      "pushedAt": "2026-12-15T09:04:48Z",
+      "readmeSha256": "f4024373a5b6351dcb68c01003e7d24725c52e7846f332a109cb10a9068c066c",
+      "pushedAt": "2026-12-28T21:05:24Z",
       "reason": "low_prominence:0",
-      "at": "2026-12-15"
+      "at": "2026-12-28"
     },
     "yezuofan/free-internet-guide": {
       "readmeSha256": "b83af441e54ec8398b9b0980589b964e2920598676de93f685b2c7424fc264af",
@@ -194,7 +194,7 @@
     },
     "openai/openai-dotnet": {
       "readmeSha256": "2ce73befb56782f8714771cb80e80dd2ffba8c72393012cac27a33ec63237528",
-      "pushedAt": "2026-12-22T18:48:25Z",
+      "pushedAt": "2026-12-28T21:58:56Z",
       "reason": "no_dot_signal",
       "at": "2026-12-21"
     },
@@ -212,7 +212,7 @@
     },
     "yuxiang115/opendota-mcp": {
       "readmeSha256": "5849df090bf3d57240cdc0fb579fca458b7e0dc15ec0e111b46a0c4e63dc440d",
-      "pushedAt": "2026-12-27T12:47:36Z",
+      "pushedAt": "2026-12-28T15:47:12Z",
       "reason": "no_dot_signal",
       "at": "2026-09-30"
     },
@@ -1020,8 +1020,8 @@
       "at": "2026-12-05"
     },
     "suwa-sh/zenn-contents": {
-      "readmeSha256": "959e6d8a760c448d8586fd95867f8763e7239c813b06e2894bb82d2455067b8b",
-      "pushedAt": "2026-12-28T02:11:19Z",
+      "readmeSha256": "bfbf0fb9d8c6a067a1c585bbba16c9f381911fb4811ce5d9a3ba81b4b8fbdcef",
+      "pushedAt": "2026-12-28T15:57:02Z",
       "reason": "low_prominence:0",
       "at": "2026-12-28"
     },
@@ -1363,7 +1363,7 @@
     },
     "semanticdata/github-stars": {
       "readmeSha256": "7c1a9166dd09fe134f8b718ba8d19822f014ac542caf141c5f856d138cfc84c1",
-      "pushedAt": "2026-12-25T14:09:21Z",
+      "pushedAt": "2026-12-28T17:04:32Z",
       "reason": "low_prominence:0",
       "at": "2026-12-23"
     },
@@ -2370,8 +2370,8 @@
       "at": "2026-10-08"
     },
     "the911fund/skill-of-skills": {
-      "readmeSha256": "15205b58ec18ddd917b15df3658978d0d130a6878ec93afdb855fb30ec42b867",
-      "pushedAt": "2026-12-28T06:25:03Z",
+      "readmeSha256": "57fef83597fb56dcb7a47f609b92968fcae7390b981518b5744b914fc33bb4e2",
+      "pushedAt": "2026-12-28T21:25:02Z",
       "reason": "low_prominence:0",
       "at": "2026-12-28"
     },
@@ -2569,7 +2569,7 @@
     },
     "penguindayo/opendots-garden-lab": {
       "readmeSha256": "23a7dfa607d7afb5a0326f898edb40dcebfe00f7b96e29e493b42d766ec92864",
-      "pushedAt": "2026-12-28T03:37:33Z",
+      "pushedAt": "2026-12-28T12:36:22Z",
       "reason": "no_dot_signal",
       "at": "2026-10-10"
     },
@@ -2916,10 +2916,10 @@
       "at": "2026-11-29"
     },
     "asly-97/ai-automation-workflows": {
-      "readmeSha256": "d95d39bbd24c1c963a63dbf11c9688bf4daa527e1a0099fc45ef8c9a33a59be3",
-      "pushedAt": "2026-12-27T16:02:42Z",
+      "readmeSha256": "b8fbe8d42be5ab153b40909c1e8c34c1106e971df3774e6a065af50696165094",
+      "pushedAt": "2026-12-28T16:00:36Z",
       "reason": "low_prominence:1",
-      "at": "2026-12-27"
+      "at": "2026-12-28"
     },
     "Mistral-Yu/codex-task-router": {
       "readmeSha256": "ddd184dae10506f083ab1605ad340b8be8ced2d5ed48747a8b1faac9c5f8e46b",
@@ -3079,7 +3079,7 @@
     },
     "limb21222-debug/OpenDots-Releases": {
       "readmeSha256": "aaf641d1d144224d535eda16170298e9d182a629327a2790b34ad5e5735428a6",
-      "pushedAt": "2026-12-27T17:55:54Z",
+      "pushedAt": "2026-12-28T18:18:31Z",
       "reason": "no_dot_signal",
       "at": "2026-10-16"
     },
@@ -3217,7 +3217,7 @@
     },
     "kenn-io/agentsview": {
       "readmeSha256": "c22e20f6659c00b9f1e4a21efaed14cf41fa865ca989da2b5d86fe603f7f01ae",
-      "pushedAt": "2026-12-28T06:29:06Z",
+      "pushedAt": "2026-12-28T22:24:45Z",
       "reason": "low_prominence:0",
       "at": "2026-12-27"
     },
@@ -3288,10 +3288,10 @@
       "at": "2026-10-20"
     },
     "johnpuri/Open_Source_RepoHub": {
-      "readmeSha256": "46a81a1bc1d5a9a729b09333b3f02023ab27a546f398959b2058a47a85171f33",
-      "pushedAt": "2026-12-27T15:47:57Z",
+      "readmeSha256": "4025d977e2d74e1e416d4cdb856b1126ea6006a183600e2691c2a37dc9542af1",
+      "pushedAt": "2026-12-28T16:32:52Z",
       "reason": "low_prominence:0",
-      "at": "2026-12-27"
+      "at": "2026-12-28"
     },
     "DaisukeDaisuke/DaisukeDaisuke": {
       "readmeSha256": "592a029e0990c9e492f8fd3366893429303d140dadcb9b3aa14434beebffa495",
@@ -3378,10 +3378,10 @@
       "at": "2026-10-23"
     },
     "artesanobuilds/ai-native-playbook": {
-      "readmeSha256": "f07be80cc6198d4872a07279256c5efc0e8873456a382a1e15513c913364765a",
-      "pushedAt": "2026-10-21T14:06:30Z",
+      "readmeSha256": "8b99c277719f906a67a80e88ae6ba8a52dcace7a0f5f5fa40371b9acc6cb12fd",
+      "pushedAt": "2026-12-28T22:27:18Z",
       "reason": "low_prominence:0",
-      "at": "2026-10-21"
+      "at": "2026-12-28"
     },
     "kshitijdixit/zyka-sdk": {
       "readmeSha256": "b31943c8d4802374abe96935f702699cacb650ad0fb01bd668e9055efaccaa56",
@@ -3462,8 +3462,8 @@
       "at": "2026-11-21"
     },
     "forestqqqq/dubline-subs": {
-      "readmeSha256": "add7c6a96e1bdddfe260dadb157b72d80713820fadfd196b6be7166ae73a6eca",
-      "pushedAt": "2026-12-28T05:23:05Z",
+      "readmeSha256": "e53414c14ff1849e5830d05e4114c9d20f6bbb852dc90d9dd44031e60f877a90",
+      "pushedAt": "2026-12-28T20:45:29Z",
       "reason": "low_prominence:1",
       "at": "2026-12-28"
     },
@@ -3787,7 +3787,7 @@
     },
     "longkum/trending-agent-skills": {
       "readmeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "pushedAt": "2026-12-25T13:44:31Z",
+      "pushedAt": "2026-12-28T21:00:44Z",
       "reason": "no_dot_signal",
       "at": "2026-12-02"
     },
@@ -3865,7 +3865,7 @@
     },
     "zzunkie/yardlet": {
       "readmeSha256": "42da410b63576a2951eb39c4b048d1d089744087fb6edff324bb5f868d3b1dfa",
-      "pushedAt": "2026-12-28T06:18:26Z",
+      "pushedAt": "2026-12-28T21:57:17Z",
       "reason": "low_prominence:0",
       "at": "2026-12-27"
     },
@@ -4320,10 +4320,10 @@
       "at": "2026-11-04"
     },
     "AlDracuX/awesome-stars": {
-      "readmeSha256": "4d6e7cd3df91ff3570d0a78dc754cece2a871debe158cccd635342a96758798a",
-      "pushedAt": "2026-12-23T00:16:48Z",
+      "readmeSha256": "ff57a68bea76a7e08dcdd7c229899d239a06d9ab580c0412a7a52cd4e2e90d53",
+      "pushedAt": "2026-12-28T19:39:46Z",
       "reason": "low_prominence:0",
-      "at": "2026-12-23"
+      "at": "2026-12-28"
     },
     "fortifyhill-cmyk/fordefy": {
       "readmeSha256": "3c5e31c42f47a99f7332f70b9f42b14d8d4c4627b5e979b9c39bd59fbfc6e6d9",
@@ -4758,10 +4758,10 @@
       "at": "2026-11-11"
     },
     "idallasjlabs/agentshroud": {
-      "readmeSha256": "6440e56ce4a2525c3bc2d4678af08268d9267af92081b0ab57f0a4eba9fb4ac8",
-      "pushedAt": "2026-12-25T00:39:45Z",
+      "readmeSha256": "900a2678c54dc59523162e14a6957bb3791f47ae153c068ea84ece1cefabceae",
+      "pushedAt": "2026-12-28T20:08:01Z",
       "reason": "low_prominence:0",
-      "at": "2026-11-12"
+      "at": "2026-12-28"
     },
     "kondasviktor/allstackd-plugin": {
       "readmeSha256": "17f112c0fb4fca69939810edf1a0062e365f2b264184a26ecb6539f0bb4b68e2",
@@ -4896,8 +4896,8 @@
       "at": "2026-11-13"
     },
     "siddharthsbhadauria/awesome-ai-discoveries": {
-      "readmeSha256": "036410f9522f5a68c987acc758088cb672e72c6259978b49cfa7e98d328ad29b",
-      "pushedAt": "2026-12-28T04:46:38Z",
+      "readmeSha256": "c630aa89ee07fc955066c84780e5072dec4f0b24edb619344403c38103bc3b93",
+      "pushedAt": "2026-12-28T18:38:58Z",
       "reason": "low_prominence:0",
       "at": "2026-12-28"
     },
@@ -4974,10 +4974,10 @@
       "at": "2026-12-09"
     },
     "pardnchiu/Agenvoy": {
-      "readmeSha256": "d521545551cd4b5f19b96c9922198526f465856c8533951be086def125306f55",
-      "pushedAt": "2026-12-27T17:32:35Z",
+      "readmeSha256": "b852ac88e3133a124d915398f0145dd37240c6cf474d5530b6a23e51fcdba647",
+      "pushedAt": "2026-12-28T16:41:03Z",
       "reason": "low_prominence:0",
-      "at": "2026-12-27"
+      "at": "2026-12-28"
     },
     "uzamakimiko74-maker/paul": {
       "readmeSha256": "9d486cdb2edbe258496e25790618826aa97ab1f36b3d83ca2fbcb154a28b9514",
@@ -5029,7 +5029,7 @@
     },
     "jaxxchen003/muse-use-cases": {
       "readmeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "pushedAt": "2026-12-27T16:37:12Z",
+      "pushedAt": "2026-12-28T16:04:37Z",
       "reason": "no_dot_signal",
       "at": "2026-12-27"
     },
@@ -5179,7 +5179,7 @@
     },
     "nik-schultz/agents-on-radar": {
       "readmeSha256": "a0651711aa6a4774746acaf22a3726307d8edb11b76a9547f80000afe21f1b48",
-      "pushedAt": "2026-12-24T18:24:47Z",
+      "pushedAt": "2026-12-28T20:31:09Z",
       "reason": "low_prominence:0",
       "at": "2026-11-25"
     },
@@ -5376,8 +5376,8 @@
       "at": "2026-12-28"
     },
     "Ufonik88/EntropicMem": {
-      "readmeSha256": "8dc86db69dfd01b64e806cd054a4e407a315b4df01f723af83c5212055a150d0",
-      "pushedAt": "2026-12-28T05:34:19Z",
+      "readmeSha256": "0b20bc26e0427bd84f0b16cc1a203fa9cd5fc6ecbd9a376aae74668aabeaed56",
+      "pushedAt": "2026-12-28T18:04:47Z",
       "reason": "low_prominence:0",
       "at": "2026-12-28"
     },
@@ -5713,13 +5713,13 @@
     },
     "oktaviano1/opendota-hero-analytics": {
       "readmeSha256": "fbe350fb2deeb5b10883362fc7451678295411dc9c0e22c60995827d1672ca40",
-      "pushedAt": "2026-12-27T06:59:59Z",
+      "pushedAt": "2026-12-28T07:56:22Z",
       "reason": "no_dot_signal",
       "at": "2026-11-30"
     },
     "qsmtco/openDot": {
       "readmeSha256": "df0cdf7019f2ed01e200ebb4084df3ebd0b4f75c5a3cca426f67d49ec1feb55c",
-      "pushedAt": "2026-12-24T21:33:59Z",
+      "pushedAt": "2026-12-28T07:09:24Z",
       "reason": "no_dot_signal",
       "at": "2026-12-25"
     },
@@ -5784,8 +5784,8 @@
       "at": "2026-12-28"
     },
     "awesomeopen/awesome-open": {
-      "readmeSha256": "5a287aa67dda50ecb809a24bacff1f0efedec0d02047ca3abb5171ed8f34309e",
-      "pushedAt": "2026-12-28T04:02:41Z",
+      "readmeSha256": "be2a98c7812ef4ffa0d3b55edfdfccb8385e9fd4bb30be3c757bfcbad7abcb0f",
+      "pushedAt": "2026-12-28T22:25:35Z",
       "reason": "low_prominence:0",
       "at": "2026-12-28"
     },
@@ -5898,10 +5898,10 @@
       "at": "2026-12-05"
     },
     "Emirfs/ai-news-hub": {
-      "readmeSha256": "024bd87da3cd16f23ce55a942555211b7ae083536ae9f0d8ddf81108ef774c09",
-      "pushedAt": "2026-12-06T17:12:42Z",
-      "reason": "no_dot_signal",
-      "at": "2026-12-06"
+      "readmeSha256": "76fed5441cf101e965c0ae442ffbefa9d35fe26179dbe9d89f824f6aa237d1b3",
+      "pushedAt": "2026-12-28T19:06:14Z",
+      "reason": "low_prominence:0",
+      "at": "2026-12-28"
     },
     "aaarslan/agent-kit": {
       "readmeSha256": "848638a763f2234c794345a92a01ed8c5372ca1e4bb0f0597b84b7508ebe9c67",
@@ -5976,10 +5976,10 @@
       "at": "2026-12-06"
     },
     "iacompa/iacompa": {
-      "readmeSha256": "ad54286885700f737545b36ce95dbcaf169d43ffc400524f526de6383b33274e",
-      "pushedAt": "2026-12-23T01:28:34Z",
+      "readmeSha256": "55e470f545a5201b9cfc0c006050cf59be17ffb5f69c345b21c21201d9337ec3",
+      "pushedAt": "2026-12-28T20:55:26Z",
       "reason": "low_prominence:0",
-      "at": "2026-12-23"
+      "at": "2026-12-28"
     },
     "quentinmayo/rocket-schedule": {
       "readmeSha256": "f983e7d7397376934b2eaeddc1edfdb8852788915443b153c9d3d009e074d437",
@@ -6036,8 +6036,8 @@
       "at": "2026-12-06"
     },
     "az9713/ai-deep-dives": {
-      "readmeSha256": "0775d99b1aeb047333b74b68ddcee01384756f3281f4fa9246bbf29e2135383e",
-      "pushedAt": "2026-12-28T05:56:34Z",
+      "readmeSha256": "1ae891e102063c8223a07b2a6e0dc25c2fc4c4b0495fddd652cbf940f6e2d09a",
+      "pushedAt": "2026-12-28T21:10:09Z",
       "reason": "low_prominence:0",
       "at": "2026-12-28"
     },
@@ -6487,7 +6487,7 @@
     },
     "thecompez/ai-for-modern-cpp": {
       "readmeSha256": "29e184e9c77f941f6c6ac1c88b17c1157fdc51405f7de0871d7b2f44388196d4",
-      "pushedAt": "2026-12-23T15:45:31Z",
+      "pushedAt": "2026-12-28T20:02:56Z",
       "reason": "low_prominence:0",
       "at": "2026-12-23"
     },
@@ -6564,10 +6564,10 @@
       "at": "2026-12-20"
     },
     "salmonmikan/sparkbrain_research": {
-      "readmeSha256": "8086b7325bba538d29440933dc832d2ed559366d83fb89880c2d4e8a13f9b57a",
-      "pushedAt": "2026-12-17T02:43:26Z",
+      "readmeSha256": "a5b2e11f852f52a5ab2b3aa5aa48ce9407d7ab6115453bbc114e645c6f63367c",
+      "pushedAt": "2026-12-28T20:51:51Z",
       "reason": "no_dot_signal",
-      "at": "2026-12-17"
+      "at": "2026-12-28"
     },
     "FARTOFALOS/dinosaur": {
       "readmeSha256": "bb367699d54aea90dfdc8ace9dde2442d0ef9ee6212871f428612e2857eb2544",
@@ -6619,7 +6619,7 @@
     },
     "AdamAbd/duckbot": {
       "readmeSha256": "b94e5144c6cbe42cbd53384fa2fa8608c9ab29666d2c919aebb2c2b704ef0fa0",
-      "pushedAt": "2026-12-28T06:28:33Z",
+      "pushedAt": "2026-12-28T22:27:22Z",
       "reason": "low_prominence:0",
       "at": "2026-12-28"
     },
@@ -6666,10 +6666,10 @@
       "at": "2026-12-17"
     },
     "Vladimir-Human/Vladimir-Human": {
-      "readmeSha256": "2b9db4053829eb09c8e2d6e6e67666b7cd2fe57fdaf6f4ed14a9d1c7e494f594",
-      "pushedAt": "2026-12-18T16:50:52Z",
+      "readmeSha256": "72d099771b954a4381a12aa22db7ecdb76a453a52252c18c2e4bb502dd1eeea5",
+      "pushedAt": "2026-12-28T16:45:25Z",
       "reason": "low_prominence:1",
-      "at": "2026-12-18"
+      "at": "2026-12-28"
     },
     "A7reus/OmniPay": {
       "readmeSha256": "44af8367b84b985503f7a88b4d41ac31e1e2b4f0c2d6de0ee0e5bdf584b4feac",
@@ -6745,7 +6745,7 @@
     },
     "bzumik1/opendot": {
       "readmeSha256": "cab5549b12893cf7b2faad73c3185fef898080da4a673ffacb6bad0e3e78d0a9",
-      "pushedAt": "2026-12-28T05:53:00Z",
+      "pushedAt": "2026-12-28T22:24:38Z",
       "reason": "no_dot_signal",
       "at": "2026-12-27"
     },
@@ -6840,10 +6840,10 @@
       "at": "2026-12-19"
     },
     "hudaniere-hue/nexus": {
-      "readmeSha256": "63b0d68a2b03745a2106e22ffbc165a268f9c66e31d44868df2e93ca0ea15bf7",
-      "pushedAt": "2026-12-22T18:36:43Z",
+      "readmeSha256": "ea1cceae417af5e5529653c69df671c7e0dc3d529b11974cb2469fd67a31d06c",
+      "pushedAt": "2026-12-28T22:20:49Z",
       "reason": "no_dot_signal",
-      "at": "2026-12-22"
+      "at": "2026-12-28"
     },
     "1917669648-collab/YouyuQin": {
       "readmeSha256": "c2bd7cf378a46a4e4b9d10f10f3fa6137fe97ecf308ef20579ec1ef90cd9cd84",
@@ -6888,10 +6888,10 @@
       "at": "2026-12-21"
     },
     "ju-li/automata-mcp": {
-      "readmeSha256": "46867e8415da5a0678d881fb75598a92e02d073a7d68ad9f69f44519a3418240",
-      "pushedAt": "2026-12-27T05:27:57Z",
+      "readmeSha256": "36ece04cf24d1f7ad2b3a53c075c6aea5e6515b532433030beb7f099062b9f82",
+      "pushedAt": "2026-12-28T19:21:42Z",
       "reason": "low_prominence:0",
-      "at": "2026-12-27"
+      "at": "2026-12-28"
     },
     "Affan0786isOP/TALLY-See-where-your-time-goes": {
       "readmeSha256": "ad8bf85ee9a6375ea84e4073ecd1b642c3f3dd6b29760ae34fb1e0750807e725",
@@ -6942,10 +6942,10 @@
       "at": "2026-12-21"
     },
     "ganguydhrubo/Sahkarmi": {
-      "readmeSha256": "0089130dec08699b082a0b8a9355c45724561f043da03daa0ab00f55e941dd20",
-      "pushedAt": "2026-12-21T05:26:42Z",
+      "readmeSha256": "0efff81d06b4180375d59ca41b7776d0c1bb467f83a4fab8465e8a9762f770d1",
+      "pushedAt": "2026-12-28T20:04:16Z",
       "reason": "low_prominence:0",
-      "at": "2026-12-21"
+      "at": "2026-12-28"
     },
     "kernel-14/ChronoFence": {
       "readmeSha256": "755847089a78666711aeed7b662d256f8c7c8f00105abef9bd8214b0e4054c56",
@@ -6979,7 +6979,7 @@
     },
     "darknight11ish/Epic-Jarvis": {
       "readmeSha256": "32209d5f154281f5014fe50cb6508b77637ad053022948728cd1171a257025fb",
-      "pushedAt": "2026-12-28T06:31:12Z",
+      "pushedAt": "2026-12-28T22:22:32Z",
       "reason": "low_prominence:1",
       "at": "2026-12-28"
     },
@@ -7051,7 +7051,7 @@
     },
     "vips725/OpenDots": {
       "readmeSha256": "5a0153e0ebd4662a090995c0137b71ea11a44b51c123b5b615b0a68606cc98d2",
-      "pushedAt": "2026-12-23T12:02:11Z",
+      "pushedAt": "2026-12-28T08:49:43Z",
       "reason": "no_dot_signal",
       "at": "2026-12-22"
     },
@@ -7069,7 +7069,7 @@
     },
     "ziyixi/todofy": {
       "readmeSha256": "294481df3483f44b9575ae789f07eaae8a2d0a3abaf7abb91fc754d3c30073d2",
-      "pushedAt": "2026-12-27T05:24:28Z",
+      "pushedAt": "2026-12-28T21:27:43Z",
       "reason": "no_dot_signal",
       "at": "2026-12-27"
     },
@@ -7291,7 +7291,7 @@
     },
     "xmrr4t/multi-account-manager": {
       "readmeSha256": "d0134b29c42f74cdbfbe9e4e4bd9800aa963ab06f75374c86ab7da3ff067d15f",
-      "pushedAt": "2026-12-28T05:35:22Z",
+      "pushedAt": "2026-12-28T20:34:26Z",
       "reason": "low_prominence:1",
       "at": "2026-12-24"
     },
@@ -7387,7 +7387,7 @@
     },
     "Alexander-Ettl/Clanker-Controller": {
       "readmeSha256": "2d0c4da557969175e67480e4a4380f16651e22af64c902d3163e0f374d442b2c",
-      "pushedAt": "2026-12-28T02:13:45Z",
+      "pushedAt": "2026-12-28T17:51:21Z",
       "reason": "low_prominence:0",
       "at": "2026-12-27"
     },
@@ -7441,7 +7441,7 @@
     },
     "moysesinsan23/clickup-full-bajaren": {
       "readmeSha256": "9404a12a701efd54bb2023b09b31c67991c26a7631bf6c565caa321061e9bb7b",
-      "pushedAt": "2026-12-28T01:48:00Z",
+      "pushedAt": "2026-12-28T19:51:04Z",
       "reason": "no_dot_signal",
       "at": "2026-12-25"
     },
@@ -7465,7 +7465,7 @@
     },
     "MMaia-jr/digitap": {
       "readmeSha256": "b7a76cc9c32de6dec19cfd2f6c2c3faa268a41abd31bce226437d846b3b23c9a",
-      "pushedAt": "2026-12-27T05:21:43Z",
+      "pushedAt": "2026-12-28T22:27:34Z",
       "reason": "no_dot_signal",
       "at": "2026-12-27"
     },
@@ -7506,10 +7506,10 @@
       "at": "2026-12-27"
     },
     "tdonadei/switchboard": {
-      "readmeSha256": "935625cfab0e8088656307c3696caa809bc5c313f7f2f98b253b823a945de7a4",
-      "pushedAt": "2026-12-27T02:41:54Z",
+      "readmeSha256": "9f12d2382b80f5f25814c3b61469531a8fd241178c1893826a67b10b56adcbee",
+      "pushedAt": "2026-12-28T21:42:59Z",
       "reason": "no_dot_signal",
-      "at": "2026-12-27"
+      "at": "2026-12-28"
     },
     "hallzyx/chisme-channel": {
       "readmeSha256": "20d5e40d72d33e4fc562cc140f7d1f804297852b0ae40252461ccbe2a98711f0",
@@ -7524,16 +7524,16 @@
       "at": "2026-12-27"
     },
     "Kapusta3/AI-Mate": {
-      "readmeSha256": "ff0b115c91c434ab025f48a9388787eb08e0b442b8a21cce38193fb66d965858",
-      "pushedAt": "2026-12-27T17:29:46Z",
+      "readmeSha256": "d5d8c41e36342f90a59c3fbb1879e1bfba51648ab15504a66429f10dc823df10",
+      "pushedAt": "2026-12-28T22:28:28Z",
       "reason": "low_prominence:1",
-      "at": "2026-12-27"
+      "at": "2026-12-28"
     },
     "lst92991-eng/openai_dot_trans_book": {
-      "readmeSha256": "8db943712f59578bbd7c98cbdfae824168b789da9d5c07f6b1ca5432a82ef03d",
-      "pushedAt": "2026-12-27T18:04:02Z",
+      "readmeSha256": "b59bee213417abe72d4db1606212f1c62072fd73ad59f484e32e05f857fe1bb8",
+      "pushedAt": "2026-12-28T22:20:13Z",
       "reason": "no_dot_signal",
-      "at": "2026-12-27"
+      "at": "2026-12-28"
     },
     "freezinlove/days-with-miku": {
       "readmeSha256": "efb7b5b5df520fdda7083cf5e5707495b4b21d22a6088dca72c6f128bb437c7f",
@@ -7644,8 +7644,8 @@
       "at": "2026-12-27"
     },
     "jon890/fos-assistant": {
-      "readmeSha256": "e0106ede062a2a9d5aeabbfbb2127411de7450b023dc94d7bef3d15b2c9e6d40",
-      "pushedAt": "2026-12-28T06:29:55Z",
+      "readmeSha256": "4ddc6c982782690d94ad9f647ac51058618ccc5ba8285476c284fa9e8f08255f",
+      "pushedAt": "2026-12-28T22:25:23Z",
       "reason": "low_prominence:1",
       "at": "2026-12-28"
     },
@@ -7656,14 +7656,14 @@
       "at": "2026-12-28"
     },
     "bizen/bizencore-os": {
-      "readmeSha256": "2c61a0565a0c8e3279258a569c2c5419b8a83b1ac0f042615a3ec9457c8423b2",
-      "pushedAt": "2026-12-28T06:14:04Z",
+      "readmeSha256": "41ad5c94796989a82cc2f433c72039d1fc19b37cf31eaa9a13faa260790ab087",
+      "pushedAt": "2026-12-28T20:43:33Z",
       "reason": "low_prominence:1",
       "at": "2026-12-28"
     },
     "infoxicator/private-pod": {
-      "readmeSha256": "b961af76fd48df8557e99567f258588c0dbc827b8eb7ec207c0deea8b3b406da",
-      "pushedAt": "2026-12-28T05:25:25Z",
+      "readmeSha256": "4860b0f7ca4fe14ff0afc54683719e70dda724789990abe0bd083e1d71bcf58c",
+      "pushedAt": "2026-12-28T21:44:16Z",
       "reason": "no_dot_signal",
       "at": "2026-12-28"
     },
@@ -7702,6 +7702,84 @@
       "pushedAt": "2026-12-28T06:30:26Z",
       "reason": "no_dot_signal",
       "at": "2026-12-28"
+    },
+    "neomjs/neo-agent-brain": {
+      "readmeSha256": "5f314db7cd0ca48b2b0d58d815d37aae46e4825d572db63790a31a6ee8c9222c",
+      "pushedAt": "2026-12-28T22:04:17Z",
+      "reason": "low_prominence:0",
+      "at": "2026-12-28"
+    },
+    "laurahp00/AI-chat-navigator": {
+      "readmeSha256": null,
+      "pushedAt": "2026-12-28T20:10:18Z",
+      "reason": "no_readme",
+      "at": "2026-12-28"
+    },
+    "KavelaAI/kavela-mcp": {
+      "readmeSha256": "3f4e799820f4e00c53128023cd2a5153895791b066c326e3c2679b8c64890319",
+      "pushedAt": "2026-12-28T18:21:11Z",
+      "reason": "low_prominence:0",
+      "at": "2026-12-28"
+    },
+    "Svyable/snowball": {
+      "readmeSha256": "05541561bfa1c270f080ce7ee2d6c11196d2abbd24ce7c11c5f4c74198a460d6",
+      "pushedAt": "2026-12-28T22:28:24Z",
+      "reason": "low_prominence:0",
+      "at": "2026-12-28"
+    },
+    "drupadh90/Orchestrator": {
+      "readmeSha256": "a4cbe0803bb3b83eef7672d8cd34512e622b07bb98ff7d4743990e2a408fa75c",
+      "pushedAt": "2026-12-28T21:55:02Z",
+      "reason": "low_prominence:0",
+      "at": "2026-12-28"
+    },
+    "lee-lou2/bot-hub": {
+      "readmeSha256": "d387700d0ef1928d81f9bb5eb9bc6db702c82ddd6a470651ca699444f2c3f838",
+      "pushedAt": "2026-12-28T21:37:57Z",
+      "reason": "no_dot_signal",
+      "at": "2026-12-28"
+    },
+    "tsdevfrostyts/agenty-buddy": {
+      "readmeSha256": "b45c6b410f50fefd1e6ca70764c8ff20e92e651efbe793faf911693694d245e6",
+      "pushedAt": "2026-12-28T21:15:09Z",
+      "reason": "no_dot_signal",
+      "at": "2026-12-28"
+    },
+    "BeanTendril/boboclaude": {
+      "readmeSha256": "4b4c948b6ef4b728298852578beafa975815ef6d4fb362f90d908c0d2739f411",
+      "pushedAt": "2026-12-28T21:10:22Z",
+      "reason": "low_prominence:0",
+      "at": "2026-12-28"
+    },
+    "taibenvenuti/tinstring": {
+      "readmeSha256": "d8b8087dae95689d2946adcf61fdc7e1063e01466d4cc8c580bc43dcf315c0fe",
+      "pushedAt": "2026-12-28T22:13:33Z",
+      "reason": "low_prominence:1",
+      "at": "2026-12-28"
+    },
+    "Rutvij97/Perseva": {
+      "readmeSha256": "9b2bec91381a7ad3479d7d572c4f36d2912ce664b3cdfc53eff17929cfcb4d53",
+      "pushedAt": "2026-12-28T22:22:03Z",
+      "reason": "low_prominence:0",
+      "at": "2026-12-28"
+    },
+    "macedonga/visor": {
+      "readmeSha256": "75cd9336e1f1df75e194a54d97589c5e46d8128e697fd67d0f52b80a5a8bc53a",
+      "pushedAt": "2026-12-28T19:33:40Z",
+      "reason": "low_prominence:1",
+      "at": "2026-12-28"
+    },
+    "Davorin940720/ChatGPT-Dot-Borg": {
+      "readmeSha256": "09d59cb3c24faf6ceaf9b07658abbfda65f32427190be65435aedacd2e167114",
+      "pushedAt": "2026-12-28T20:47:15Z",
+      "reason": "no_dot_signal",
+      "at": "2026-12-28"
+    },
+    "intrepion/clean-room-Microsoft-Excel-rust-OpenAI-ChatGPT-dot": {
+      "readmeSha256": "c0833b170f4aff510317219b00d179afadecada53a8d8d135d429bbc57b468b5",
+      "pushedAt": "2026-12-28T22:15:06Z",
+      "reason": "no_dot_signal",
+      "at": "2026-12-28"
     }
   },
   "reported": {
@@ -7726,9 +7804,9 @@
       "at": "2026-10-13"
     },
     "tykimos/ai-whatchelin": {
-      "readmeSha256": "f4bce3ed4d53a58eb6a18f6adcd90fce3da714a2c7a0d59eaa6bd84a3ec02055",
+      "readmeSha256": "4847ce1b3e945ea24ce6d3ab8edc4180318d99079f91b0bbebc6959a66938175",
       "score": 2,
-      "at": "2026-12-27"
+      "at": "2026-12-28"
     },
     "hongsw/clawfit": {
       "readmeSha256": "2135b35caa40ac95e2b5c3f3fbc239576d83f00ba9c72f934317fe4ccf302368",
@@ -8261,9 +8339,9 @@
       "at": "2026-10-07"
     },
     "elie222/rakazo": {
-      "readmeSha256": "32ec4575ba8d8eadd9c0402fd692872cc9cb4294c06401ccd833733b5254d4e1",
+      "readmeSha256": "61369be25b56f17f4bec9f6e55ef27db1d4992b1445ba411b8b3ba4a4f690633",
       "score": 2,
-      "at": "2026-12-27"
+      "at": "2026-12-28"
     },
     "diggofun/LowBot": {
       "readmeSha256": "c8d107b11ab0eaa4b3213a3ee9a2e80df72fd57232b6352bc9e8599949b4ca3f",
@@ -8451,7 +8529,7 @@
       "at": "2026-10-10"
     },
     "jekajeka2/crosswalk.to": {
-      "readmeSha256": "5385164075e6518a0e510d39cb3a72f34388fc1ced30b1423cd40293b7a18ac9",
+      "readmeSha256": "d891413d42bd0f4cdfe0dc6a3253cc85c377eebe3bf10cd33ea79dfa7fd59e6a",
       "score": 3,
       "at": "2026-12-28"
     },
@@ -8971,9 +9049,9 @@
       "at": "2026-10-21"
     },
     "weijt606/ai-agent-map": {
-      "readmeSha256": "d986cb71090b326f5fdfd4fb477e92837a7714aabf9fe9944a307aa6825dc73b",
+      "readmeSha256": "530e9c325f52f64ba50ce8fa7f610f120fe217d0c4ea897b7551d01fa351ca62",
       "score": 2,
-      "at": "2026-12-27"
+      "at": "2026-12-28"
     },
     "chorned/golem": {
       "readmeSha256": "46b6fbd96d116fdc2796f696a3ad881e75e148d3c85b2ce0f121caac0db16b21",
@@ -10116,9 +10194,9 @@
       "at": "2026-11-17"
     },
     "gmpetrov/brigade": {
-      "readmeSha256": "3072094cf4a67d0c82bc1fd71300013c6a50405c8d6e06b56fa2e81d4e933518",
+      "readmeSha256": "bec1ff2d34e05360fcd9bd02a14b4e2815c4f9a42d53f3372b77da2972d105bd",
       "score": 3,
-      "at": "2026-12-08"
+      "at": "2026-12-28"
     },
     "ultradyn/vecnet": {
       "readmeSha256": "449425a13d4aad96b92714a3540f3b3f2956b59f8635db5a07d813caea279d41",
@@ -11106,9 +11184,9 @@
       "at": "2026-12-13"
     },
     "jspierre/agentline_events": {
-      "readmeSha256": "2e081eb4a1065d5db1737a8b7aaf2f4a2519cd3ff2e035ff38182ddde9c767ef",
+      "readmeSha256": "08488a9c48786bb8eed6dcf17953bdaa0f5b12627e3fd68d699e4ee814b6477d",
       "score": 2,
-      "at": "2026-12-22"
+      "at": "2026-12-28"
     },
     "taniyaki1979-creator/pocket-worker": {
       "readmeSha256": "35391fb6c52261023d1d6ba9d11040be7199e574974e4f16ee2ff653f53cc987",
@@ -11436,9 +11514,9 @@
       "at": "2026-12-18"
     },
     "uppifyagency/TaskForce-platform": {
-      "readmeSha256": "31bacb59739d83c22d2a5cf362e9f1a2f7f967bbb0d025b5e5f9a3d051a4001f",
+      "readmeSha256": "159b86952951c48ca6f557eb7eafccb44ab31026fb0a2dd8f41caf41a7fcf582",
       "score": 2,
-      "at": "2026-12-17"
+      "at": "2026-12-28"
     },
     "riderdecade/topp-73-reflection-gap": {
       "readmeSha256": "825c3d4317b36a8611bc0774dcdfeefcce1c46eb42014f196223d741474d47d0",
@@ -11516,14 +11594,14 @@
       "at": "2026-12-18"
     },
     "MakePrisms/maxplayerai": {
-      "readmeSha256": "ce609d2eeb4c45ba639fdc342c7b5fb5b02217b030a838410488519c9898fbc1",
+      "readmeSha256": "b963b5ac7ae431686652005f2fa96c32482f95c77dcffa8a8e76d8192f1078bc",
       "score": 2,
-      "at": "2026-12-18"
+      "at": "2026-12-28"
     },
     "ajufeng/rakazo-copy": {
-      "readmeSha256": "32ec4575ba8d8eadd9c0402fd692872cc9cb4294c06401ccd833733b5254d4e1",
+      "readmeSha256": "61369be25b56f17f4bec9f6e55ef27db1d4992b1445ba411b8b3ba4a4f690633",
       "score": 2,
-      "at": "2026-12-27"
+      "at": "2026-12-28"
     },
     "KnowAI-club/let-them-talk-claude-plugin": {
       "readmeSha256": "7e41b8bd71c1cda3e85e2308c75f04909ce1575d2b83f5374af3c5781f2fea57",
@@ -11556,7 +11634,7 @@
       "at": "2026-12-18"
     },
     "mohhh-ok/tomarigi-desktop": {
-      "readmeSha256": "aadc9ee372dd26eca25400ac98f19850b599dfc5b3f063d41bc39254e31fa1c2",
+      "readmeSha256": "4d6efaaedda99eca43008f3d0660b223464ffde19549fa55c091c59957bfa7cc",
       "score": 3,
       "at": "2026-12-28"
     },
@@ -11606,9 +11684,9 @@
       "at": "2026-12-25"
     },
     "firejune/AgentBridge": {
-      "readmeSha256": "0c3e40e9a0da5e58870c7bbf153e328ffff0606c0c62b17b903ac9fd1c76340a",
+      "readmeSha256": "06a278e16817492f65253d98a756eb75b605ecbaaa802528669c9fe56e45d3a9",
       "score": 2,
-      "at": "2026-12-22"
+      "at": "2026-12-28"
     },
     "ayush-tiwari26/shared-memory-mcp": {
       "readmeSha256": "78bd877fceca40ec8e84bd76569edfea9f6f1fd2e0fce1250f7ca2f7728faa15",
@@ -11636,9 +11714,9 @@
       "at": "2026-12-23"
     },
     "lian-yue/foreman": {
-      "readmeSha256": "60aaf2d4986fe130ccb2e3b1e4af425fadbe2ee8988e9b45a393064941e7d539",
+      "readmeSha256": "65fa02d8414f43e59280025526fd2bcd7a12ca00597935d7e38cb2f519c51602",
       "score": 3,
-      "at": "2026-12-20"
+      "at": "2026-12-28"
     },
     "ddddyyyy/dot-auto-continue": {
       "readmeSha256": "633ffe487c236c510cc14b2f6d2f5aa65384b044edb9492fde48224c723c1a22",
@@ -11990,11 +12068,6 @@
       "score": 3,
       "at": "2026-12-27"
     },
-    "KB01111/agent-desktop": {
-      "readmeSha256": "2588bc6bfa730544d96c6d39c491c3f6c5cbe8041e896273ad9c0259977358e8",
-      "score": 3,
-      "at": "2026-12-25"
-    },
     "uberfap/uberfap": {
       "readmeSha256": "bf5354258c10919330586bb1c3c48c5475b0d148a5017fa5183537503f01ae3a",
       "score": 2,
@@ -12026,9 +12099,9 @@
       "at": "2026-12-27"
     },
     "Jpdelal/estudio-web-v3": {
-      "readmeSha256": "5540e81b726b2c8c7c68fa073da771e44a7d4721d86e9ecf8b82e5a021a2ebd2",
+      "readmeSha256": "dec265c3de6af87e3e0cbf1fbec9bb1238a9c59c06f67c16f8db1ce9b6fb1dc8",
       "score": 2,
-      "at": "2026-12-27"
+      "at": "2026-12-28"
     },
     "steveyeow/atrium-connect": {
       "readmeSha256": "30f8fa5341a55de63206c2545f16f7a03f0716c87585e44aa22842f1c97bfa70",
@@ -12097,6 +12170,46 @@
     },
     "dy12021/DotBridge": {
       "readmeSha256": "81c441fd95717b6c0d914ec31689954eb9e178f367d1a6daff34d2d0d6b00485",
+      "score": 2,
+      "at": "2026-12-28"
+    },
+    "DemocracyEarth/utopia": {
+      "readmeSha256": "cf433e0189a4ed7c0f30b541a5c3fa01edc4ae729341f86e56dd9d595e25b375",
+      "score": 3,
+      "at": "2026-12-28"
+    },
+    "SuspiciouSt3w/dugerior": {
+      "readmeSha256": "ad39c7f0eb54369b6bfa74094eeaccfce1f24fe594023bfefb9a05f50f244691",
+      "score": 3,
+      "at": "2026-12-28"
+    },
+    "neomjs/neo": {
+      "readmeSha256": "6de93294cc39d9c299c76de28793d091fce4682e498b986e0cc0a1e346a897f2",
+      "score": 2,
+      "at": "2026-12-28"
+    },
+    "sirdeaz/Parley": {
+      "readmeSha256": "8dc8af96e4dc481ac993b6ccfbc2e412ef87b4b81a4a6050fb014d994beab956",
+      "score": 2,
+      "at": "2026-12-28"
+    },
+    "elegancemath/spectrum-lean": {
+      "readmeSha256": "9063c117c1acb043f7301551f9a8e0daa67fee19e3c787130e3950334880c677",
+      "score": 2,
+      "at": "2026-12-28"
+    },
+    "Justintunsday/dots-bridge-client": {
+      "readmeSha256": "edb58a92006ed96db1a9192c17a04f6ce266ae4c56c52a76ff8f5e4369251876",
+      "score": 2,
+      "at": "2026-12-28"
+    },
+    "jspaul2003/outlook_reader": {
+      "readmeSha256": "e42d51f59cb22d9a6d57a448ec86a95b44b253d751b1eb6348f3659beb0acd04",
+      "score": 2,
+      "at": "2026-12-28"
+    },
+    "amnotwallas/spool-mcp": {
+      "readmeSha256": "3198dfa1900405ad275d11bead21ec626b6b0b5ebfe151da1ee1fbdfff21ced2",
       "score": 2,
       "at": "2026-12-28"
     }

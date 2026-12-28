@@ -2624,3 +2624,31 @@
 - README: https://github.com/PHous/voice-key-gamebrick/blob/f375f3b51696facfb5ef2747ae86aa6b6a4056c4/README.md
 - Inspected paths: README only; no code review
 - Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## KB01111/agent-desktop
+
+- Commit: `ccf7c3938e6b8e5af1c6b06f65698fa5f77cb08f`
+- README: https://github.com/KB01111/agent-desktop/blob/ccf7c3938e6b8e5af1c6b06f65698fa5f77cb08f/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## morozhenko-apps/Epops
+
+- Commit: `c01ef4bf60642a75d97c05b07f4e2b5292b7223e`
+- README: https://github.com/morozhenko-apps/Epops/blob/c01ef4bf60642a75d97c05b07f4e2b5292b7223e/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## koosoli/Dotty
+
+- Commit: `9b69a22020d4fa010b8d70593a28b52f8c37d02c`
+- README: https://github.com/koosoli/Dotty/blob/9b69a22020d4fa010b8d70593a28b52f8c37d02c/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## dalton-hq/semper
+
+- Commit: `45cbd2f034bcec25e4d82ee7094fe21dc82a015f`
+- README: https://github.com/dalton-hq/semper/blob/45cbd2f034bcec25e4d82ee7094fe21dc82a015f/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.

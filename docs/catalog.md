@@ -1,6 +1,6 @@
 # Awesome Dot 收录清单
 
-更新日期：2026-12-28。共 396 条。
+更新日期：2026-12-28。共 400 条。
 
 | 名称 | 类型 | Dot 的具体角色 | 出处 |
 | --- | --- | --- | --- |
@@ -400,3 +400,7 @@
 | dot-video-transcript | community_project | 为 ChatGPT Dot 提供视频逐字稿和按时间码问答的 Skill。使用本机 Whisper，无需付费转写 API。 | [来源](https://github.com/09w09/dot-video-transcript) |
 | Dot-Meme | building_block | 为个人 ChatGPT Dot 部署只读表情图库。基于 giugame/GPT-Meme，支持 OpenAI Secure MCP Tunnel、按语境检索、原图核验与 Windows 部署。 | [来源](https://github.com/Mrack2333/Dot-Meme) |
 | voice-key-gamebrick | community_project | 以「↑ 打开 ChatGPT Dot」为例，暂停映射，点 ↑ 旁边的「设置动作」（已有绑定时点当前动作），选「AI 助手 → ChatGPT Dot」，保存并启用映射。按一下实体 ↑，默认浏览器会打开 Dot。第一次可能要登录、选择工作区或设置 Dot。看到输入框后可以点入并用 A/B 听写，实时通话请在 Dot 页面点电话按钮并按提示授权。打开网页不会自动开麦、发送或挂断。 | [来源](https://github.com/PHous/voice-key-gamebrick) |
+| agent-desktop | community_project | A Windows-first chat workspace for Helios PiHarness, hosted coding agents, ChatGPT Dot and Meta Muse. | [来源](https://github.com/KB01111/agent-desktop) |
+| Epops | building_block | Self-hosted Telegram bridge for ChatGPT Dots using MCP Events | [来源](https://github.com/morozhenko-apps/Epops) |
+| Dotty | community_project | Dotty A tiny pixel-art desktop companion for your own ChatGPT Dot. | [来源](https://github.com/koosoli/Dotty) |
+| semper | community_project | Soon: Claude Duet, OpenAI dots and Meta Muse. | [来源](https://github.com/dalton-hq/semper) |

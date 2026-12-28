@@ -5506,6 +5506,62 @@
       "readmeUrl": "https://github.com/PHous/voice-key-gamebrick/blob/f375f3b51696facfb5ef2747ae86aa6b6a4056c4/README.md",
       "readmeSha256": "156b11d8282d9221c9f8fb3dbf6e5c0b4e81a0856fcc06af72278181d1a65012",
       "files": []
+    },
+    {
+      "repository": "KB01111/agent-desktop",
+      "repositoryId": 1511376015,
+      "description": "Native Lynxtron desktop workspace for ChatGPT Dot, Muse and other proactive agents.",
+      "url": "https://github.com/KB01111/agent-desktop",
+      "stars": 0,
+      "updatedAt": "2026-12-28T21:38:58Z",
+      "license": "MIT",
+      "commit": "ccf7c3938e6b8e5af1c6b06f65698fa5f77cb08f",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/KB01111/agent-desktop/blob/ccf7c3938e6b8e5af1c6b06f65698fa5f77cb08f/README.md",
+      "readmeSha256": "48ab79f026af9e36474fcdcdf92dcdb28fd1657c79ac01cd910018b327abf407",
+      "files": []
+    },
+    {
+      "repository": "morozhenko-apps/Epops",
+      "repositoryId": 1515636280,
+      "description": "Self-hosted Telegram bridge for ChatGPT Dots using MCP Events",
+      "url": "https://github.com/morozhenko-apps/Epops",
+      "stars": 0,
+      "updatedAt": "2026-12-28T22:28:27Z",
+      "license": "NOASSERTION",
+      "commit": "c01ef4bf60642a75d97c05b07f4e2b5292b7223e",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/morozhenko-apps/Epops/blob/c01ef4bf60642a75d97c05b07f4e2b5292b7223e/README.md",
+      "readmeSha256": "4ead022bb1bb69d2f698ccc753eb83b98ac2569fe3cfa05087a130353a20a54c",
+      "files": []
+    },
+    {
+      "repository": "koosoli/Dotty",
+      "repositoryId": 1514530640,
+      "description": "A tiny pixel-art desktop companion for your own ChatGPT Dot",
+      "url": "https://github.com/koosoli/Dotty",
+      "stars": 0,
+      "updatedAt": "2026-12-28T19:54:36Z",
+      "license": "NOASSERTION",
+      "commit": "9b69a22020d4fa010b8d70593a28b52f8c37d02c",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/koosoli/Dotty/blob/9b69a22020d4fa010b8d70593a28b52f8c37d02c/README.md",
+      "readmeSha256": "2fd531dfffb2792baa298741ee8d0f8e3c8e2f89c7e82cf843f960999a71ef9b",
+      "files": []
+    },
+    {
+      "repository": "dalton-hq/semper",
+      "repositoryId": 1515494430,
+      "description": "One place for all your bots: see what they do, answer what they ask, give them work. Runs on your computer. Open source.",
+      "url": "https://github.com/dalton-hq/semper",
+      "stars": 0,
+      "updatedAt": "2026-12-28T17:49:14Z",
+      "license": "Apache-2.0",
+      "commit": "45cbd2f034bcec25e4d82ee7094fe21dc82a015f",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/dalton-hq/semper/blob/45cbd2f034bcec25e4d82ee7094fe21dc82a015f/README.md",
+      "readmeSha256": "d88289410dcd89627237cea7a25509c093b98f973096437b2f14a2ce1a8b3cae",
+      "files": []
     }
   ]
 }
