@@ -5450,6 +5450,62 @@
       "readmeUrl": "https://github.com/fakelog/Conclave/blob/d4db850cc719f679b574fdec082e68b22bf9bbbd/README.md",
       "readmeSha256": "a664065d823de65a67658c2cbb5a5a7442ce66f51bc3f5197eaa8bd0b1ffb9f9",
       "files": []
+    },
+    {
+      "repository": "incago/DotSpecs",
+      "repositoryId": 1514426178,
+      "description": "Dotcha — Your Dot just got eyes. Call your personal ChatGPT Dot from Ray-Ban Meta glasses and ask about what you see, hands-free. Unofficial iOS app.",
+      "url": "https://github.com/incago/DotSpecs",
+      "stars": 0,
+      "updatedAt": "2026-12-28T06:21:10Z",
+      "license": "NOASSERTION",
+      "commit": "a01af7c1da83b73dfca87c0854fb42713a3ae3aa",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/incago/DotSpecs/blob/a01af7c1da83b73dfca87c0854fb42713a3ae3aa/README.md",
+      "readmeSha256": "8dbd68facef33adf337829657c2dab7786268c301a9c93e6de03832a1529beb1",
+      "files": []
+    },
+    {
+      "repository": "09w09/dot-video-transcript",
+      "repositoryId": 1514520895,
+      "description": "为 ChatGPT Dot 提供视频逐字稿和时间码问答的 Skill。使用本地 Whisper，支持 B 站、YouTube、本地音视频与字幕，抖音实验支持。",
+      "url": "https://github.com/09w09/dot-video-transcript",
+      "stars": 0,
+      "updatedAt": "2026-12-28T05:10:11Z",
+      "license": "MIT",
+      "commit": "2cb658788695d3649617548039da6005c7642cfd",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/09w09/dot-video-transcript/blob/2cb658788695d3649617548039da6005c7642cfd/README.md",
+      "readmeSha256": "df0577fbcc69d3be51cf037a9dcba5fc765590217b1ada506d040299f953dbe5",
+      "files": []
+    },
+    {
+      "repository": "Mrack2333/Dot-Meme",
+      "repositoryId": 1514625236,
+      "description": "为个人 ChatGPT Dot 部署只读表情图库。基于 giugame/GPT-Meme，支持 OpenAI Secure MCP Tunnel、按语境检索、原图核验与 Windows 部署。",
+      "url": "https://github.com/Mrack2333/Dot-Meme",
+      "stars": 0,
+      "updatedAt": "2026-12-28T04:45:50Z",
+      "license": "MIT",
+      "commit": "73cf62c047384c4fdb7769298189a34be1c3b54a",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/Mrack2333/Dot-Meme/blob/73cf62c047384c4fdb7769298189a34be1c3b54a/README.md",
+      "readmeSha256": "9408c08927f6becdf9aee28528248fb2d38afa9e4d51cadc96263c122e85a089",
+      "files": []
+    },
+    {
+      "repository": "PHous/voice-key-gamebrick",
+      "repositoryId": 1514518220,
+      "description": "用良值 GameBrick 控制 Mac 输入法的语音快捷键 · Swift · macOS 14+",
+      "url": "https://github.com/PHous/voice-key-gamebrick",
+      "stars": 0,
+      "updatedAt": "2026-12-28T05:50:53Z",
+      "license": "MIT",
+      "commit": "f375f3b51696facfb5ef2747ae86aa6b6a4056c4",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/PHous/voice-key-gamebrick/blob/f375f3b51696facfb5ef2747ae86aa6b6a4056c4/README.md",
+      "readmeSha256": "156b11d8282d9221c9f8fb3dbf6e5c0b4e81a0856fcc06af72278181d1a65012",
+      "files": []
     }
   ]
 }

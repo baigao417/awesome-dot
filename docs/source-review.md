@@ -2596,3 +2596,31 @@
 - README: https://github.com/fakelog/Conclave/blob/d4db850cc719f679b574fdec082e68b22bf9bbbd/README.md
 - Inspected paths: README only; no code review
 - Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## incago/DotSpecs
+
+- Commit: `a01af7c1da83b73dfca87c0854fb42713a3ae3aa`
+- README: https://github.com/incago/DotSpecs/blob/a01af7c1da83b73dfca87c0854fb42713a3ae3aa/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## 09w09/dot-video-transcript
+
+- Commit: `2cb658788695d3649617548039da6005c7642cfd`
+- README: https://github.com/09w09/dot-video-transcript/blob/2cb658788695d3649617548039da6005c7642cfd/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## Mrack2333/Dot-Meme
+
+- Commit: `73cf62c047384c4fdb7769298189a34be1c3b54a`
+- README: https://github.com/Mrack2333/Dot-Meme/blob/73cf62c047384c4fdb7769298189a34be1c3b54a/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## PHous/voice-key-gamebrick
+
+- Commit: `f375f3b51696facfb5ef2747ae86aa6b6a4056c4`
+- README: https://github.com/PHous/voice-key-gamebrick/blob/f375f3b51696facfb5ef2747ae86aa6b6a4056c4/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
