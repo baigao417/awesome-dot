@@ -5562,6 +5562,34 @@
       "readmeUrl": "https://github.com/dalton-hq/semper/blob/45cbd2f034bcec25e4d82ee7094fe21dc82a015f/README.md",
       "readmeSha256": "d88289410dcd89627237cea7a25509c093b98f973096437b2f14a2ce1a8b3cae",
       "files": []
+    },
+    {
+      "repository": "zitao4588-create/wechat-ai-memory",
+      "repositoryId": 1516133537,
+      "description": "Turn macOS WeChat 4.x history (voice, images, files, transfers) into an inline Markdown AI memory base for Obsidian, local Agents, ChatGPT Dot & Gemini — 0 MB idle RAM",
+      "url": "https://github.com/zitao4588-create/wechat-ai-memory",
+      "stars": 0,
+      "updatedAt": "2026-12-29T06:12:44Z",
+      "license": "GPL-3.0",
+      "commit": "5e843bbf8e405ab3462b9f8d57f4f44e09bdf780",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/zitao4588-create/wechat-ai-memory/blob/5e843bbf8e405ab3462b9f8d57f4f44e09bdf780/README.md",
+      "readmeSha256": "5666b4ec86b8a9960ccf5c1bb3ca056ffc9d409ca129a20252509ba23c47109f",
+      "files": []
+    },
+    {
+      "repository": "Wslc1222/Tether",
+      "repositoryId": 1464982157,
+      "description": "把云端大脑安全锚定到本机电脑的极简原生 Rust + GPUI 多 Agent 指挥台",
+      "url": "https://github.com/Wslc1222/Tether",
+      "stars": 0,
+      "updatedAt": "2026-12-29T06:50:01Z",
+      "license": "NOASSERTION",
+      "commit": "4ddb0c65eacfe56e257a8733eb2f9aee73f0319b",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/Wslc1222/Tether/blob/4ddb0c65eacfe56e257a8733eb2f9aee73f0319b/README.md",
+      "readmeSha256": "0b9250ae4343ccede14641a79164074a50b4c608338dad8dfde33c49c61a84ce",
+      "files": []
     }
   ]
 }
