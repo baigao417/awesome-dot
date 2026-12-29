@@ -2666,3 +2666,17 @@
 - README: https://github.com/Wslc1222/Tether/blob/4ddb0c65eacfe56e257a8733eb2f9aee73f0319b/README.md
 - Inspected paths: README only; no code review
 - Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## JNathan34/Dotcha-Android
+
+- Commit: `91967c1c8a86c0c430f933243db0f2069594e7d8`
+- README: https://github.com/JNathan34/Dotcha-Android/blob/91967c1c8a86c0c430f933243db0f2069594e7d8/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## mangeshraut712/mangeshs-merge-guide
+
+- Commit: `dee536f6a68a99189d8676ee1864f7d26724a905`
+- README: https://github.com/mangeshraut712/mangeshs-merge-guide/blob/dee536f6a68a99189d8676ee1864f7d26724a905/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.

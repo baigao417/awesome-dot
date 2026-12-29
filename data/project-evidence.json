@@ -5590,6 +5590,34 @@
       "readmeUrl": "https://github.com/Wslc1222/Tether/blob/4ddb0c65eacfe56e257a8733eb2f9aee73f0319b/README.md",
       "readmeSha256": "0b9250ae4343ccede14641a79164074a50b4c608338dad8dfde33c49c61a84ce",
       "files": []
+    },
+    {
+      "repository": "JNathan34/Dotcha-Android",
+      "repositoryId": 1516755158,
+      "description": "Native Android port of Dotcha for Ray-Ban Meta glasses and the Galaxy S24 Ultra. Call a ChatGPT Dot and ask about photos from your glasses.",
+      "url": "https://github.com/JNathan34/Dotcha-Android",
+      "stars": 1,
+      "updatedAt": "2026-12-29T17:33:04Z",
+      "license": "NOASSERTION",
+      "commit": "91967c1c8a86c0c430f933243db0f2069594e7d8",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/JNathan34/Dotcha-Android/blob/91967c1c8a86c0c430f933243db0f2069594e7d8/README.md",
+      "readmeSha256": "148e5c7c37c9a1ce2930c2f0c740e097a79738f0e9ea3c8df51d5b507de7d0d6",
+      "files": []
+    },
+    {
+      "repository": "mangeshraut712/mangeshs-merge-guide",
+      "repositoryId": 1454932044,
+      "description": "Open-source PR skill for Codex, Claude Code & Cursor: triage open PRs, classify CI bottlenecks, verify exact-head merge readiness, and ship real fixes.",
+      "url": "https://github.com/mangeshraut712/mangeshs-merge-guide",
+      "stars": 0,
+      "updatedAt": "2026-12-29T19:57:21Z",
+      "license": "MIT",
+      "commit": "dee536f6a68a99189d8676ee1864f7d26724a905",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/mangeshraut712/mangeshs-merge-guide/blob/dee536f6a68a99189d8676ee1864f7d26724a905/README.md",
+      "readmeSha256": "176a81b6429eb80462fcd47e75f444a4a4451fd4310faf7fd4df8457a878704c",
+      "files": []
     }
   ]
 }

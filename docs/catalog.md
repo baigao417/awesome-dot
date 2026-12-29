@@ -1,6 +1,6 @@
 # Awesome Dot 收录清单
 
-更新日期：2026-12-29。共 402 条。
+更新日期：2026-12-29。共 404 条。
 
 | 名称 | 类型 | Dot 的具体角色 | 出处 |
 | --- | --- | --- | --- |
@@ -406,3 +406,5 @@
 | semper | community_project | Soon: Claude Duet, OpenAI dots and Meta Muse. | [来源](https://github.com/dalton-hq/semper) |
 | wechat-ai-memory | community_project | 每天自动同步最新消息与待办：每 15 分钟自动增量更新近 48 小时动态与逐日流水，每天凌晨 03:30 自动追更活跃会话；配合 ChatGPT Dot、Gemini App 或本地 Agent，早晚自动告诉你“哪个私聊忘了回、周几约了什么事”。 | [来源](https://github.com/zitao4588-create/wechat-ai-memory) |
 | Tether | community_project | M2 OpenAI Dot 桥接。通过 tunnel-client 接入统一会话，支持远程派活、查询和本地续聊。 | [来源](https://github.com/Wslc1222/Tether) |
+| Dotcha-Android | community_project | Dotcha for Android Call your ChatGPT Dot from your Ray-Ban Meta glasses. | [来源](https://github.com/JNathan34/Dotcha-Android) |
+| mangeshs-merge-guide | tutorial | Install and invoke · ChatGPT dots · Grok Bot · Grok Build and Cursor · Claude Code · Codex · Other agents | [来源](https://github.com/mangeshraut712/mangeshs-merge-guide) |
