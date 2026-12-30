@@ -2212,6 +2212,24 @@
       "file": "nyan-dev.jpg",
       "source": "https://avatars.githubusercontent.com/u/58811142?s=96",
       "sha256": "1e4e2634aca2f86eb21a557451ef5e3333d53d76e3b94729c3b4355ff5aa626c"
+    },
+    {
+      "owner": "ValentinSeyl-sys",
+      "file": "valentinseyl-sys.png",
+      "source": "https://avatars.githubusercontent.com/u/362273889?s=96",
+      "sha256": "e865e22864a937a4c7a4695ffdfe7c3187b7dc97f46a7808264f605359cf8b1e"
+    },
+    {
+      "owner": "Wyront",
+      "file": "wyront.png",
+      "source": "https://avatars.githubusercontent.com/u/170944893?s=96",
+      "sha256": "2d16549cb0867f3099a7e19bb9dd213737b2d408e0204bc4821b71c5d5609185"
+    },
+    {
+      "owner": "darylbwickham-design",
+      "file": "darylbwickham-design.png",
+      "source": "https://avatars.githubusercontent.com/u/247491397?s=96",
+      "sha256": "eb09ff94fd3d6c44461240d9c293c5d3d5413a8e4d6960f213f624943496d802"
     }
   ]
 }

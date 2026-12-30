@@ -5674,6 +5674,48 @@
       "readmeUrl": "https://github.com/nyan-dev/chat-archive/blob/3abda0508fad13dbdda707a1f5f725621c5c721c/README.md",
       "readmeSha256": "a0eb566816033277726718ff16fdd21ac126c24645eef5974513da2768a7d796",
       "files": []
+    },
+    {
+      "repository": "ValentinSeyl-sys/ai-inbox-guide",
+      "repositoryId": 1518401838,
+      "description": "Free no-code guide to connect Grok Bot and ChatGPT Dot so your AI assistants can exchange tasks through a private GitHub repo. In English and German.",
+      "url": "https://github.com/ValentinSeyl-sys/ai-inbox-guide",
+      "stars": 0,
+      "updatedAt": "2026-12-30T18:00:36Z",
+      "license": "NOASSERTION",
+      "commit": "615e7874ce4e7b171ae24b6edd9f604300f16607",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/ValentinSeyl-sys/ai-inbox-guide/blob/615e7874ce4e7b171ae24b6edd9f604300f16607/README.md",
+      "readmeSha256": "64187cc6c6e92b1ad7c67094f44aef675f94748683658e76226fb552b9f0df70",
+      "files": []
+    },
+    {
+      "repository": "Wyront/openai-dot-bridge-opencode",
+      "repositoryId": 1518087725,
+      "description": "Connect OpenAI Dot agents to OpenCode through authenticated HTTP MCP, with native tools, subagents, multimodal results, and context tracking.",
+      "url": "https://github.com/Wyront/openai-dot-bridge-opencode",
+      "stars": 1,
+      "updatedAt": "2026-12-30T17:14:26Z",
+      "license": "MIT",
+      "commit": "6fe8f4ce9016afa5132d5c44c140e6dddce2b3b9",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/Wyront/openai-dot-bridge-opencode/blob/6fe8f4ce9016afa5132d5c44c140e6dddce2b3b9/README.md",
+      "readmeSha256": "8e6d13fce7cdac6245b6033924d492dfb20416cdfc2cc282c2abadf0dcf3e98a",
+      "files": []
+    },
+    {
+      "repository": "darylbwickham-design/dot-lumia-bridge",
+      "repositoryId": 1518302661,
+      "description": "Windows proof of concept for private OpenAI Dot event wakes, Twitch bot replies and owner-approved Lumia Stream effects. MIT licensed.",
+      "url": "https://github.com/darylbwickham-design/dot-lumia-bridge",
+      "stars": 0,
+      "updatedAt": "2026-12-30T15:48:41Z",
+      "license": "MIT",
+      "commit": "c84fc713d1409de67a1d72a675f7e4280248b72d",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/darylbwickham-design/dot-lumia-bridge/blob/c84fc713d1409de67a1d72a675f7e4280248b72d/README.md",
+      "readmeSha256": "3ac858b112452129a9d0bbfcab9b50b37b3ee60431e3945326ef82a733363bf2",
+      "files": []
     }
   ]
 }

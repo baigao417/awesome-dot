@@ -1,6 +1,6 @@
 # Awesome Dot 收录清单
 
-更新日期：2026-12-30。共 408 条。
+更新日期：2026-12-30。共 411 条。
 
 | 名称 | 类型 | Dot 的具体角色 | 出处 |
 | --- | --- | --- | --- |
@@ -412,3 +412,6 @@
 | openband-mcp | building_block | Meta Muse · OpenAI Dots · Claude · Google Gemini · Codex / Claude Code | [来源](https://github.com/openhd-labs/openband-mcp) |
 | im-dot | building_block | Talk to your existing ChatGPT Dot from WeChat. | [来源](https://github.com/farmcan/im-dot) |
 | chat-archive | community_project | Initial Google Drive Markdown/PNG upload and in-place raw file update were demonstrated in a ChatGPT Dot workflow. | [来源](https://github.com/nyan-dev/chat-archive) |
+| ai-inbox-guide | tutorial | Grok Bot sends a task to ChatGPT Dot through your own private GitHub repository, and Dot replies there. | [来源](https://github.com/ValentinSeyl-sys/ai-inbox-guide) |
+| openai-dot-bridge-opencode | building_block | Connect OpenAI Dot agents to OpenCode through authenticated HTTP MCP, with native tools, subagents, multimodal results, and context tracking. | [来源](https://github.com/Wyront/openai-dot-bridge-opencode) |
+| dot-lumia-bridge | community_project | Let your OpenAI Dot hear a Twitch message that starts with Hey Dot. | [来源](https://github.com/darylbwickham-design/dot-lumia-bridge) |

@@ -2708,3 +2708,24 @@
 - README: https://github.com/nyan-dev/chat-archive/blob/3abda0508fad13dbdda707a1f5f725621c5c721c/README.md
 - Inspected paths: README only; no code review
 - Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## ValentinSeyl-sys/ai-inbox-guide
+
+- Commit: `615e7874ce4e7b171ae24b6edd9f604300f16607`
+- README: https://github.com/ValentinSeyl-sys/ai-inbox-guide/blob/615e7874ce4e7b171ae24b6edd9f604300f16607/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## Wyront/openai-dot-bridge-opencode
+
+- Commit: `6fe8f4ce9016afa5132d5c44c140e6dddce2b3b9`
+- README: https://github.com/Wyront/openai-dot-bridge-opencode/blob/6fe8f4ce9016afa5132d5c44c140e6dddce2b3b9/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## darylbwickham-design/dot-lumia-bridge
+
+- Commit: `c84fc713d1409de67a1d72a675f7e4280248b72d`
+- README: https://github.com/darylbwickham-design/dot-lumia-bridge/blob/c84fc713d1409de67a1d72a675f7e4280248b72d/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
