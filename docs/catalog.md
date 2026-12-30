@@ -1,6 +1,6 @@
 # Awesome Dot 收录清单
 
-更新日期：2026-12-29。共 404 条。
+更新日期：2026-12-30。共 408 条。
 
 | 名称 | 类型 | Dot 的具体角色 | 出处 |
 | --- | --- | --- | --- |
@@ -408,3 +408,7 @@
 | Tether | community_project | M2 OpenAI Dot 桥接。通过 tunnel-client 接入统一会话，支持远程派活、查询和本地续聊。 | [来源](https://github.com/Wslc1222/Tether) |
 | Dotcha-Android | community_project | Dotcha for Android Call your ChatGPT Dot from your Ray-Ban Meta glasses. | [来源](https://github.com/JNathan34/Dotcha-Android) |
 | mangeshs-merge-guide | tutorial | Install and invoke · ChatGPT dots · Grok Bot · Grok Build and Cursor · Claude Code · Codex · Other agents | [来源](https://github.com/mangeshraut712/mangeshs-merge-guide) |
+| all-the-bots | community_project | Bring Grok Bot, Muse, Devin and ChatGPT dots into Hermes Conduit over a private network such as Tailscale. | [来源](https://github.com/MindDragonAI/all-the-bots) |
+| openband-mcp | building_block | Meta Muse · OpenAI Dots · Claude · Google Gemini · Codex / Claude Code | [来源](https://github.com/openhd-labs/openband-mcp) |
+| im-dot | building_block | Talk to your existing ChatGPT Dot from WeChat. | [来源](https://github.com/farmcan/im-dot) |
+| chat-archive | community_project | Initial Google Drive Markdown/PNG upload and in-place raw file update were demonstrated in a ChatGPT Dot workflow. | [来源](https://github.com/nyan-dev/chat-archive) |

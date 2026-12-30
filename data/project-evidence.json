@@ -5618,6 +5618,62 @@
       "readmeUrl": "https://github.com/mangeshraut712/mangeshs-merge-guide/blob/dee536f6a68a99189d8676ee1864f7d26724a905/README.md",
       "readmeSha256": "176a81b6429eb80462fcd47e75f444a4a4451fd4310faf7fd4df8457a878704c",
       "files": []
+    },
+    {
+      "repository": "MindDragonAI/all-the-bots",
+      "repositoryId": 1517434943,
+      "description": "All the Bots! connects Grok Bot, Muse, Devin and ChatGPT dots to Hermes Conduit over a private network such as Tailscale, with memory and group discussions.",
+      "url": "https://github.com/MindDragonAI/all-the-bots",
+      "stars": 0,
+      "updatedAt": "2026-12-30T03:17:39Z",
+      "license": "MIT",
+      "commit": "3bc60803893541234754fd977675e6e78c8e7d09",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/MindDragonAI/all-the-bots/blob/3bc60803893541234754fd977675e6e78c8e7d09/README.md",
+      "readmeSha256": "9aec8f9daf8689fd5980cf70436a81a59bbb6aa8a838e3418bd85aa3140fe086",
+      "files": []
+    },
+    {
+      "repository": "openhd-labs/openband-mcp",
+      "repositoryId": 1490984979,
+      "description": "Local-first MCP server, CLI and Agent Skill for OpenBand Pro S1. Connect your wearable data to Meta Muse · OpenAI Dots · Claude · Google Gemini · Codex / Claude Code.",
+      "url": "https://github.com/openhd-labs/openband-mcp",
+      "stars": 2,
+      "updatedAt": "2026-12-30T03:39:33Z",
+      "license": "MIT",
+      "commit": "21a9432e981d404d6efbf9c76a7c736914054599",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/openhd-labs/openband-mcp/blob/21a9432e981d404d6efbf9c76a7c736914054599/README.md",
+      "readmeSha256": "411e3388c1f06c60273628f366b64d26e52aa59a22505ddacddbd9a7b23361dd",
+      "files": []
+    },
+    {
+      "repository": "farmcan/im-dot",
+      "repositoryId": 1517560637,
+      "description": "Message your ChatGPT Dot from WeChat. Self-host on Cloudflare Workers or run locally. 微信私聊你的 Dot。",
+      "url": "https://github.com/farmcan/im-dot",
+      "stars": 0,
+      "updatedAt": "2026-12-30T05:51:19Z",
+      "license": "MIT",
+      "commit": "0d3615be3d8b6562c22c8ec8c4feced3da11a243",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/farmcan/im-dot/blob/0d3615be3d8b6562c22c8ec8c4feced3da11a243/README.md",
+      "readmeSha256": "7a803c6011e4997153295130ded2196886e806c590c097cdcb51758f189951b8",
+      "files": []
+    },
+    {
+      "repository": "nyan-dev/chat-archive",
+      "repositoryId": 1517590351,
+      "description": null,
+      "url": "https://github.com/nyan-dev/chat-archive",
+      "stars": 0,
+      "updatedAt": "2026-12-30T04:47:43Z",
+      "license": "MIT",
+      "commit": "3abda0508fad13dbdda707a1f5f725621c5c721c",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/nyan-dev/chat-archive/blob/3abda0508fad13dbdda707a1f5f725621c5c721c/README.md",
+      "readmeSha256": "a0eb566816033277726718ff16fdd21ac126c24645eef5974513da2768a7d796",
+      "files": []
     }
   ]
 }

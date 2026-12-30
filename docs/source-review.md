@@ -2680,3 +2680,31 @@
 - README: https://github.com/mangeshraut712/mangeshs-merge-guide/blob/dee536f6a68a99189d8676ee1864f7d26724a905/README.md
 - Inspected paths: README only; no code review
 - Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## MindDragonAI/all-the-bots
+
+- Commit: `3bc60803893541234754fd977675e6e78c8e7d09`
+- README: https://github.com/MindDragonAI/all-the-bots/blob/3bc60803893541234754fd977675e6e78c8e7d09/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## openhd-labs/openband-mcp
+
+- Commit: `21a9432e981d404d6efbf9c76a7c736914054599`
+- README: https://github.com/openhd-labs/openband-mcp/blob/21a9432e981d404d6efbf9c76a7c736914054599/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## farmcan/im-dot
+
+- Commit: `0d3615be3d8b6562c22c8ec8c4feced3da11a243`
+- README: https://github.com/farmcan/im-dot/blob/0d3615be3d8b6562c22c8ec8c4feced3da11a243/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## nyan-dev/chat-archive
+
+- Commit: `3abda0508fad13dbdda707a1f5f725621c5c721c`
+- README: https://github.com/nyan-dev/chat-archive/blob/3abda0508fad13dbdda707a1f5f725621c5c721c/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
