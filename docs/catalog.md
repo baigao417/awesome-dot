@@ -1,6 +1,6 @@
 # Awesome Dot 收录清单
 
-更新日期：2026-12-31。共 417 条。
+更新日期：2026-12-31。共 419 条。
 
 | 名称 | 类型 | Dot 的具体角色 | 出处 |
 | --- | --- | --- | --- |
@@ -421,3 +421,5 @@
 | botschool | task_template | 有 ChatGPT Dot 或 Meta Muse 的账号，还能不加钱扩团队： | [来源](https://github.com/shiyimingcqu/botschool) |
 | ai-link | tutorial | 多代理桌面工作台 BotArk 發布：支援多 Agent 協同會議室、Slack 無伺服器連線與 MCP 審批（BotArk / GitHub）— 開源個人代理桌面應用 BotArk（原 BotHub）推出重大更新，整合 Grok Bot、ChatGPT Dots、Meta Muse 與 Hermes 等多平台個人代理，新增多代理圓桌自動交接（Autonomous @mention handoffs）、Slack Socket Mode 連線與本機 MCP 審批抽屜。 | [来源](https://github.com/lokidea/ai-link) |
 | get-what-you-want | community_project | ChatGPT Dots, Grok Bot, or any other | [来源](https://github.com/coach-hype/get-what-you-want) |
+| AAPhone | building_block | ChatGPT Dots can open an app, follow steps on the screen, check the result and report back. | [来源](https://github.com/TimothyZhang023/AAPhone) |
+| dot-wechat-bridge | tutorial | 用 Cloudflare Workers 和私有 ChatGPT Sites 插件连接 OpenAI Dot 与微信。支持双向文字、主动提醒、图片、小型文档与可选语音处理。 | [来源](https://github.com/SNGlory/dot-wechat-bridge) |

@@ -2771,3 +2771,17 @@
 - README: https://github.com/coach-hype/get-what-you-want/blob/0bfb68865c099815f7714ebc12d9b775fd577ed2/README.md
 - Inspected paths: README only; no code review
 - Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## TimothyZhang023/AAPhone
+
+- Commit: `84485ebda09ff1b0891a8f8ad5e2162a6761b8c2`
+- README: https://github.com/TimothyZhang023/AAPhone/blob/84485ebda09ff1b0891a8f8ad5e2162a6761b8c2/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## SNGlory/dot-wechat-bridge
+
+- Commit: `955e749ba715c7dd144a6dce11c56b2aa0accc77`
+- README: https://github.com/SNGlory/dot-wechat-bridge/blob/955e749ba715c7dd144a6dce11c56b2aa0accc77/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.

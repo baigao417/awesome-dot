@@ -5800,6 +5800,34 @@
       "readmeUrl": "https://github.com/coach-hype/get-what-you-want/blob/0bfb68865c099815f7714ebc12d9b775fd577ed2/README.md",
       "readmeSha256": "fb574986d74f2639b370ad023b22c1b5ad8982b12f9284a7ffb7eb71f08297c7",
       "files": []
+    },
+    {
+      "repository": "TimothyZhang023/AAPhone",
+      "repositoryId": 1512286429,
+      "description": "Build your own Android cloud phone for ChatGPT Dots. Let your personal agent operate a real phone through an authorized Windows PC, or use WebRTC for high-performance remote control in your browser. 给 Dots 搭一台自己的云手机，用 Personal Agent 托管安卓真机，支持 WebRTC 高性能远程控制。",
+      "url": "https://github.com/TimothyZhang023/AAPhone",
+      "stars": 0,
+      "updatedAt": "2026-12-31T18:35:58Z",
+      "license": "Apache-2.0",
+      "commit": "84485ebda09ff1b0891a8f8ad5e2162a6761b8c2",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/TimothyZhang023/AAPhone/blob/84485ebda09ff1b0891a8f8ad5e2162a6761b8c2/README.md",
+      "readmeSha256": "456b4c9a668193c78f56be6e5e83199302103c3cd73cf55addd7ea63b0919876",
+      "files": []
+    },
+    {
+      "repository": "SNGlory/dot-wechat-bridge",
+      "repositoryId": 1519637972,
+      "description": "利用Cloudflare作为后端，将 OpenAI Dot 接入微信的云端桥接项目，支持双向即时消息、主动提醒、图片与小型文档传输、语音处理，并提供完整部署指南、工程经验复盘及自动化测试。完全使用白嫖额度，无需个人电脑持续在线。",
+      "url": "https://github.com/SNGlory/dot-wechat-bridge",
+      "stars": 0,
+      "updatedAt": "2026-12-31T15:48:07Z",
+      "license": "MIT",
+      "commit": "955e749ba715c7dd144a6dce11c56b2aa0accc77",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/SNGlory/dot-wechat-bridge/blob/955e749ba715c7dd144a6dce11c56b2aa0accc77/README.md",
+      "readmeSha256": "7e941794511066153e8243999674ac2a8a5ec891c83373287a1c968c448e2d59",
+      "files": []
     }
   ]
 }
