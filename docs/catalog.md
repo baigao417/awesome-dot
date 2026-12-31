@@ -1,6 +1,6 @@
 # Awesome Dot 收录清单
 
-更新日期：2026-12-30。共 411 条。
+更新日期：2026-12-31。共 417 条。
 
 | 名称 | 类型 | Dot 的具体角色 | 出处 |
 | --- | --- | --- | --- |
@@ -415,3 +415,9 @@
 | ai-inbox-guide | tutorial | Grok Bot sends a task to ChatGPT Dot through your own private GitHub repository, and Dot replies there. | [来源](https://github.com/ValentinSeyl-sys/ai-inbox-guide) |
 | openai-dot-bridge-opencode | building_block | Connect OpenAI Dot agents to OpenCode through authenticated HTTP MCP, with native tools, subagents, multimodal results, and context tracking. | [来源](https://github.com/Wyront/openai-dot-bridge-opencode) |
 | dot-lumia-bridge | community_project | Let your OpenAI Dot hear a Twitch message that starts with Hey Dot. | [来源](https://github.com/darylbwickham-design/dot-lumia-bridge) |
+| YourTurnBar | community_project | Read and reply to ChatGPT Dot, Meta Muse, Google Gemini and Claude Duet from one menu bar panel. | [来源](https://github.com/peterlololsss/YourTurnBar) |
+| dsh-plugin-dot-use-dsh | building_block | 在 ChatGPT Dots 里交办工作，在自己的 DeepSeek Harness 工作区里执行。 | [来源](https://github.com/irideas/dsh-plugin-dot-use-dsh) |
+| DotQQBridge | community_project | 只需要一个 ChatGPT Dot 和一个 QQ 官方机器人，其余的部署工作交给 Dot 就好啦。 | [来源](https://github.com/3031637853/DotQQBridge) |
+| botschool | task_template | 有 ChatGPT Dot 或 Meta Muse 的账号，还能不加钱扩团队： | [来源](https://github.com/shiyimingcqu/botschool) |
+| ai-link | tutorial | 多代理桌面工作台 BotArk 發布：支援多 Agent 協同會議室、Slack 無伺服器連線與 MCP 審批（BotArk / GitHub）— 開源個人代理桌面應用 BotArk（原 BotHub）推出重大更新，整合 Grok Bot、ChatGPT Dots、Meta Muse 與 Hermes 等多平台個人代理，新增多代理圓桌自動交接（Autonomous @mention handoffs）、Slack Socket Mode 連線與本機 MCP 審批抽屜。 | [来源](https://github.com/lokidea/ai-link) |
+| get-what-you-want | community_project | ChatGPT Dots, Grok Bot, or any other | [来源](https://github.com/coach-hype/get-what-you-want) |
