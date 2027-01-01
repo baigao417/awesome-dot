@@ -1,6 +1,6 @@
 # Awesome Dot 收录清单
 
-更新日期：2027-01-01。共 420 条。
+更新日期：2027-01-01。共 421 条。
 
 | 名称 | 类型 | Dot 的具体角色 | 出处 |
 | --- | --- | --- | --- |
@@ -424,3 +424,4 @@
 | AAPhone | building_block | ChatGPT Dots can open an app, follow steps on the screen, check the result and report back. | [来源](https://github.com/TimothyZhang023/AAPhone) |
 | dot-wechat-bridge | tutorial | 用 Cloudflare Workers 和私有 ChatGPT Sites 插件连接 OpenAI Dot 与微信。支持双向文字、主动提醒、图片、小型文档与可选语音处理。 | [来源](https://github.com/SNGlory/dot-wechat-bridge) |
 | Guide_for_OpenAI_Dots | tutorial | A guide to getting useful work from OpenAI Dots at minimal cost and maximum effectiveness. | [来源](https://github.com/PurpleIndustriesAI/Guide_for_OpenAI_Dots) |
+| alma-dot-plugin | building_block | Bring ChatGPT Dot directly into Alma as a native OpenAI-compatible provider and dedicated personal bot — and let Dot dispatch, inspect, and auto-review local Alma / H | [来源](https://github.com/TheEarlyWinter/alma-dot-plugin) |

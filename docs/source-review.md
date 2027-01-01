@@ -2792,3 +2792,10 @@
 - README: https://github.com/PurpleIndustriesAI/Guide_for_OpenAI_Dots/blob/5da744c2a3869b0812a2528190ad510c45ae5f83/README.md
 - Inspected paths: README only; no code review
 - Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## TheEarlyWinter/alma-dot-plugin
+
+- Commit: `42b88b81555ad9f0cb584382e91437f6c7937331`
+- README: https://github.com/TheEarlyWinter/alma-dot-plugin/blob/42b88b81555ad9f0cb584382e91437f6c7937331/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.

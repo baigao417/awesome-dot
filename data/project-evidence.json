@@ -5842,6 +5842,20 @@
       "readmeUrl": "https://github.com/PurpleIndustriesAI/Guide_for_OpenAI_Dots/blob/5da744c2a3869b0812a2528190ad510c45ae5f83/README.md",
       "readmeSha256": "a7203a433c565a008f33c6fee5310b14ea7351b3dadbbd5f832371781b3192ce",
       "files": []
+    },
+    {
+      "repository": "TheEarlyWinter/alma-dot-plugin",
+      "repositoryId": 1518622353,
+      "description": "Connect ChatGPT Dot directly into Alma as a native OpenAI-compatible provider and orchestrate local Alma/Herdr agents via official OAuth 2.1 + MCP Events",
+      "url": "https://github.com/TheEarlyWinter/alma-dot-plugin",
+      "stars": 0,
+      "updatedAt": "2027-01-01T16:34:04Z",
+      "license": "MIT",
+      "commit": "42b88b81555ad9f0cb584382e91437f6c7937331",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/TheEarlyWinter/alma-dot-plugin/blob/42b88b81555ad9f0cb584382e91437f6c7937331/README.md",
+      "readmeSha256": "e820da6ec4619b6af8acc2df2520c698c2605b4bfea4a26ffa54d3192a9ad02a",
+      "files": []
     }
   ]
 }
