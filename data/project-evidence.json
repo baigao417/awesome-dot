@@ -5828,6 +5828,20 @@
       "readmeUrl": "https://github.com/SNGlory/dot-wechat-bridge/blob/955e749ba715c7dd144a6dce11c56b2aa0accc77/README.md",
       "readmeSha256": "7e941794511066153e8243999674ac2a8a5ec891c83373287a1c968c448e2d59",
       "files": []
+    },
+    {
+      "repository": "PurpleIndustriesAI/Guide_for_OpenAI_Dots",
+      "repositoryId": 1516047456,
+      "description": "A guide to getting useful work from OpenAI Dots at minimal cost and maximum effectiveness.",
+      "url": "https://github.com/PurpleIndustriesAI/Guide_for_OpenAI_Dots",
+      "stars": 0,
+      "updatedAt": "2027-01-01T06:55:16Z",
+      "license": "MIT",
+      "commit": "5da744c2a3869b0812a2528190ad510c45ae5f83",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/PurpleIndustriesAI/Guide_for_OpenAI_Dots/blob/5da744c2a3869b0812a2528190ad510c45ae5f83/README.md",
+      "readmeSha256": "a7203a433c565a008f33c6fee5310b14ea7351b3dadbbd5f832371781b3192ce",
+      "files": []
     }
   ]
 }

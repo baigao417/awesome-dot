@@ -2785,3 +2785,10 @@
 - README: https://github.com/SNGlory/dot-wechat-bridge/blob/955e749ba715c7dd144a6dce11c56b2aa0accc77/README.md
 - Inspected paths: README only; no code review
 - Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## PurpleIndustriesAI/Guide_for_OpenAI_Dots
+
+- Commit: `5da744c2a3869b0812a2528190ad510c45ae5f83`
+- README: https://github.com/PurpleIndustriesAI/Guide_for_OpenAI_Dots/blob/5da744c2a3869b0812a2528190ad510c45ae5f83/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
