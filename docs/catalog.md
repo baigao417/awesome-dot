@@ -1,6 +1,6 @@
 # Awesome Dot 收录清单
 
-更新日期：2027-01-02。共 424 条。
+更新日期：2027-01-02。共 430 条。
 
 | 名称 | 类型 | Dot 的具体角色 | 出处 |
 | --- | --- | --- | --- |
@@ -428,3 +428,9 @@
 | dot-helper | community_project | I built a wrapper for openai dot. | [来源](https://github.com/ErwannMillon/dot-helper) |
 | dots-nexus-club | tutorial | Nexus Club for OpenAI Dots — preview installer and setup guide. Hosted service pending. | [来源](https://github.com/scm0199/dots-nexus-club) |
 | gd-dot-bridge | building_block | 零外部依赖（Node 22 ESM）的 Task + Image MCP Bridge，通过 OpenAI Secure MCP Tunnel 与 MCP Events 将 GD-商品运营（Orca Bot） 和 ChatGPT Dot（你只管许愿） 直接连接，支持真实 PNG/JPEG 原图读取与分块 SHA-256 校验回传。 | [来源](https://github.com/tengjiaozhai/gd-dot-bridge) |
+| dot-omni | building_block | Ultra-lightweight local MCP &amp; OpenAI-compatible gateway for OpenAI ChatGPT Dots. | [来源](https://github.com/HexCine/dot-omni) |
+| wechat-dot-slack-bridge | building_block | Bring your existing personal ChatGPT Dot into WeChat, via private Slack. | [来源](https://github.com/ykkk17/wechat-dot-slack-bridge) |
+| DotDock | community_project | Call your ChatGPT Dot hands-free from a spare Android phone. | [来源](https://github.com/Granze/DotDock) |
+| benvi-mcp | building_block | Enter and complete OAuth sign-in — connected plugins are automatically available in ChatGPT, OpenAI Dots (chatgpt.com/dots), and Codex. | [来源](https://github.com/benvi-labs/benvi-mcp) |
+| Basyouni-Desktop | building_block | With no Dot saved, a click opens your existing ordinary conversation or ChatGPT Dots. | [来源](https://github.com/IbrahimShaheen103/Basyouni-Desktop) |
+| pearline | building_block | On December 29, 2026, my own ChatGPT Dot (an ordinary Plus account, no connector) and a Hermes met on the public server. | [来源](https://github.com/InfoSystemic/pearline) |

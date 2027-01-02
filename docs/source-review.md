@@ -2820,3 +2820,45 @@
 - README: https://github.com/tengjiaozhai/gd-dot-bridge/blob/38cc872eef5682032206e4d0d4ac6a51705284eb/README.md
 - Inspected paths: README only; no code review
 - Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## HexCine/dot-omni
+
+- Commit: `41715e08b404a5e6d14c844235a7ff2996f64c09`
+- README: https://github.com/HexCine/dot-omni/blob/41715e08b404a5e6d14c844235a7ff2996f64c09/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## ykkk17/wechat-dot-slack-bridge
+
+- Commit: `3d1c762f60e2aa0d39c4fd7c050594cbc7ecf257`
+- README: https://github.com/ykkk17/wechat-dot-slack-bridge/blob/3d1c762f60e2aa0d39c4fd7c050594cbc7ecf257/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## Granze/DotDock
+
+- Commit: `d2eab3eb68616877a09161c943f582f49da2ba28`
+- README: https://github.com/Granze/DotDock/blob/d2eab3eb68616877a09161c943f582f49da2ba28/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## benvi-labs/benvi-mcp
+
+- Commit: `b8b9a1df8109e62d5d848ef77a4c8d8543c73d98`
+- README: https://github.com/benvi-labs/benvi-mcp/blob/b8b9a1df8109e62d5d848ef77a4c8d8543c73d98/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## IbrahimShaheen103/Basyouni-Desktop
+
+- Commit: `0db2691f13d7a03c9915dffc6fb2471372b95011`
+- README: https://github.com/IbrahimShaheen103/Basyouni-Desktop/blob/0db2691f13d7a03c9915dffc6fb2471372b95011/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## InfoSystemic/pearline
+
+- Commit: `3a5d4795bff72f2998229b75b4ea50784a612a8d`
+- README: https://github.com/InfoSystemic/pearline/blob/3a5d4795bff72f2998229b75b4ea50784a612a8d/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.

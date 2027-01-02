@@ -2308,6 +2308,42 @@
       "file": "tengjiaozhai.png",
       "source": "https://avatars.githubusercontent.com/u/85268289?s=96",
       "sha256": "9032182a0cc9c6872bc7b20b816f2067a5241ae7687da87e294216d606774ce4"
+    },
+    {
+      "owner": "HexCine",
+      "file": "hexcine.png",
+      "source": "https://avatars.githubusercontent.com/u/107116623?s=96",
+      "sha256": "e139a0273cf0aea243d1a908c3c0c3c03e3765d10cbc6b8feab2ade6c66605ea"
+    },
+    {
+      "owner": "ykkk17",
+      "file": "ykkk17.png",
+      "source": "https://avatars.githubusercontent.com/u/339537247?s=96",
+      "sha256": "d1a3c5af8e485a5da5e78c3216a10d35f0e5cb2f276a26e4f1e5f468b64610f0"
+    },
+    {
+      "owner": "Granze",
+      "file": "granze.png",
+      "source": "https://avatars.githubusercontent.com/u/1193298?s=96",
+      "sha256": "1d8ac22a6827924d1855afecac7708a9c19aac9bb8065e3142e3ffed4d22b9cc"
+    },
+    {
+      "owner": "benvi-labs",
+      "file": "benvi-labs.png",
+      "source": "https://avatars.githubusercontent.com/u/376273390?s=96",
+      "sha256": "25f2643cb9a0315cac4b6fd6b702a6f14c3cc50148240c7377f5421d06e0d356"
+    },
+    {
+      "owner": "IbrahimShaheen103",
+      "file": "ibrahimshaheen103.jpg",
+      "source": "https://avatars.githubusercontent.com/u/60969931?s=96",
+      "sha256": "f542cfc537ea7ae4a25ae7873477a99a4d0352bf7db8f279b03a4e563fcb6e14"
+    },
+    {
+      "owner": "InfoSystemic",
+      "file": "infosystemic.png",
+      "source": "https://avatars.githubusercontent.com/u/328314051?s=96",
+      "sha256": "1ffc217973a20295cf54afa9ca337df22757b05a936fac30e9943a69347bf75a"
     }
   ]
 }
