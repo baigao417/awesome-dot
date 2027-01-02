@@ -5856,6 +5856,48 @@
       "readmeUrl": "https://github.com/TheEarlyWinter/alma-dot-plugin/blob/42b88b81555ad9f0cb584382e91437f6c7937331/README.md",
       "readmeSha256": "e820da6ec4619b6af8acc2df2520c698c2605b4bfea4a26ffa54d3192a9ad02a",
       "files": []
+    },
+    {
+      "repository": "ErwannMillon/dot-helper",
+      "repositoryId": 1514594700,
+      "description": "Send voice notes to your OpenAI Dot from any Mac or iPhone app. A personal tool that needs some setup.",
+      "url": "https://github.com/ErwannMillon/dot-helper",
+      "stars": 0,
+      "updatedAt": "2027-01-02T05:05:21Z",
+      "license": "Apache-2.0",
+      "commit": "fa3d3e0d67a78fb6bf6aab00a79f1fb6aa97693b",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/ErwannMillon/dot-helper/blob/fa3d3e0d67a78fb6bf6aab00a79f1fb6aa97693b/README.md",
+      "readmeSha256": "b6fdc78c7b7bd1ff9024fa674dea6abb846c728f50981c62c6002cd08378b31f",
+      "files": []
+    },
+    {
+      "repository": "scm0199/dots-nexus-club",
+      "repositoryId": 1521274932,
+      "description": "Nexus Club for OpenAI Dots — preview installer and setup guide. Hosted service pending.",
+      "url": "https://github.com/scm0199/dots-nexus-club",
+      "stars": 0,
+      "updatedAt": "2027-01-02T03:36:29Z",
+      "license": "NOASSERTION",
+      "commit": "7b474e4c92fa6d627f84d54e2d566768b9336d13",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/scm0199/dots-nexus-club/blob/7b474e4c92fa6d627f84d54e2d566768b9336d13/README.md",
+      "readmeSha256": "277135ca66694db5fbcdf8899f4b6b41cb8cac037aebcd011543c3e93e7e93b0",
+      "files": []
+    },
+    {
+      "repository": "tengjiaozhai/gd-dot-bridge",
+      "repositoryId": 1519169627,
+      "description": "Zero-dependency Task + Image MCP Bridge connecting Orca bots and ChatGPT Dots via OpenAI Secure MCP Tunnel and MCP Events",
+      "url": "https://github.com/tengjiaozhai/gd-dot-bridge",
+      "stars": 0,
+      "updatedAt": "2027-01-02T04:21:04Z",
+      "license": "NOASSERTION",
+      "commit": "38cc872eef5682032206e4d0d4ac6a51705284eb",
+      "readmePath": "README.md",
+      "readmeUrl": "https://github.com/tengjiaozhai/gd-dot-bridge/blob/38cc872eef5682032206e4d0d4ac6a51705284eb/README.md",
+      "readmeSha256": "8db7c8db8c9099ed7260c4477b478c0a96ebbb5f82c359231383ba7d7b60c545",
+      "files": []
     }
   ]
 }

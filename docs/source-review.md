@@ -2799,3 +2799,24 @@
 - README: https://github.com/TheEarlyWinter/alma-dot-plugin/blob/42b88b81555ad9f0cb584382e91437f6c7937331/README.md
 - Inspected paths: README only; no code review
 - Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## ErwannMillon/dot-helper
+
+- Commit: `fa3d3e0d67a78fb6bf6aab00a79f1fb6aa97693b`
+- README: https://github.com/ErwannMillon/dot-helper/blob/fa3d3e0d67a78fb6bf6aab00a79f1fb6aa97693b/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## scm0199/dots-nexus-club
+
+- Commit: `7b474e4c92fa6d627f84d54e2d566768b9336d13`
+- README: https://github.com/scm0199/dots-nexus-club/blob/7b474e4c92fa6d627f84d54e2d566768b9336d13/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.
+
+## tengjiaozhai/gd-dot-bridge
+
+- Commit: `38cc872eef5682032206e4d0d4ac6a51705284eb`
+- README: https://github.com/tengjiaozhai/gd-dot-bridge/blob/38cc872eef5682032206e4d0d4ac6a51705284eb/README.md
+- Inspected paths: README only; no code review
+- Scope: bounded excerpts only; not installed, executed or security-audited.

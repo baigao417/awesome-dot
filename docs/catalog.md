@@ -1,6 +1,6 @@
 # Awesome Dot 收录清单
 
-更新日期：2027-01-01。共 421 条。
+更新日期：2027-01-02。共 424 条。
 
 | 名称 | 类型 | Dot 的具体角色 | 出处 |
 | --- | --- | --- | --- |
@@ -425,3 +425,6 @@
 | dot-wechat-bridge | tutorial | 用 Cloudflare Workers 和私有 ChatGPT Sites 插件连接 OpenAI Dot 与微信。支持双向文字、主动提醒、图片、小型文档与可选语音处理。 | [来源](https://github.com/SNGlory/dot-wechat-bridge) |
 | Guide_for_OpenAI_Dots | tutorial | A guide to getting useful work from OpenAI Dots at minimal cost and maximum effectiveness. | [来源](https://github.com/PurpleIndustriesAI/Guide_for_OpenAI_Dots) |
 | alma-dot-plugin | building_block | Bring ChatGPT Dot directly into Alma as a native OpenAI-compatible provider and dedicated personal bot — and let Dot dispatch, inspect, and auto-review local Alma / H | [来源](https://github.com/TheEarlyWinter/alma-dot-plugin) |
+| dot-helper | community_project | I built a wrapper for openai dot. | [来源](https://github.com/ErwannMillon/dot-helper) |
+| dots-nexus-club | tutorial | Nexus Club for OpenAI Dots — preview installer and setup guide. Hosted service pending. | [来源](https://github.com/scm0199/dots-nexus-club) |
+| gd-dot-bridge | building_block | 零外部依赖（Node 22 ESM）的 Task + Image MCP Bridge，通过 OpenAI Secure MCP Tunnel 与 MCP Events 将 GD-商品运营（Orca Bot） 和 ChatGPT Dot（你只管许愿） 直接连接，支持真实 PNG/JPEG 原图读取与分块 SHA-256 校验回传。 | [来源](https://github.com/tengjiaozhai/gd-dot-bridge) |
